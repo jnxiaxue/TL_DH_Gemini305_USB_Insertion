@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/tl_driver.dir/src/arm_client.cpp.o"
+  "CMakeFiles/tl_driver.dir/src/arm_client.cpp.o.d"
+  "CMakeFiles/tl_driver.dir/src/arm_session.cpp.o"
+  "CMakeFiles/tl_driver.dir/src/arm_session.cpp.o.d"
+  "CMakeFiles/tl_driver.dir/src/convert/msg_convert.cpp.o"
+  "CMakeFiles/tl_driver.dir/src/convert/msg_convert.cpp.o.d"
+  "CMakeFiles/tl_driver.dir/src/convert/state_frame.cpp.o"
+  "CMakeFiles/tl_driver.dir/src/convert/state_frame.cpp.o.d"
+  "CMakeFiles/tl_driver.dir/src/kinematics_local.cpp.o"
+  "CMakeFiles/tl_driver.dir/src/kinematics_local.cpp.o.d"
+  "CMakeFiles/tl_driver.dir/src/kinematics_status.cpp.o"
+  "CMakeFiles/tl_driver.dir/src/kinematics_status.cpp.o.d"
+  "CMakeFiles/tl_driver.dir/src/node/actions_motion.cpp.o"
+  "CMakeFiles/tl_driver.dir/src/node/actions_motion.cpp.o.d"
+  "CMakeFiles/tl_driver.dir/src/node/driver_node.cpp.o"
+  "CMakeFiles/tl_driver.dir/src/node/driver_node.cpp.o.d"
+  "CMakeFiles/tl_driver.dir/src/node/publishers.cpp.o"
+  "CMakeFiles/tl_driver.dir/src/node/publishers.cpp.o.d"
+  "CMakeFiles/tl_driver.dir/src/node/services_config.cpp.o"
+  "CMakeFiles/tl_driver.dir/src/node/services_config.cpp.o.d"
+  "CMakeFiles/tl_driver.dir/src/node/services_io.cpp.o"
+  "CMakeFiles/tl_driver.dir/src/node/services_io.cpp.o.d"
+  "CMakeFiles/tl_driver.dir/src/node/services_motion.cpp.o"
+  "CMakeFiles/tl_driver.dir/src/node/services_motion.cpp.o.d"
+  "CMakeFiles/tl_driver.dir/src/node/services_session.cpp.o"
+  "CMakeFiles/tl_driver.dir/src/node/services_session.cpp.o.d"
+  "CMakeFiles/tl_driver.dir/src/node/services_state.cpp.o"
+  "CMakeFiles/tl_driver.dir/src/node/services_state.cpp.o.d"
+  "CMakeFiles/tl_driver.dir/src/node/services_transform.cpp.o"
+  "CMakeFiles/tl_driver.dir/src/node/services_transform.cpp.o.d"
+  "CMakeFiles/tl_driver.dir/src/node/topics.cpp.o"
+  "CMakeFiles/tl_driver.dir/src/node/topics.cpp.o.d"
+  "CMakeFiles/tl_driver.dir/src/tl_driver_main.cpp.o"
+  "CMakeFiles/tl_driver.dir/src/tl_driver_main.cpp.o.d"
+  "tl_driver"
+  "tl_driver.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/tl_driver.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

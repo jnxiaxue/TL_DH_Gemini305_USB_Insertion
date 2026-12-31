@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/GetPosTransform.srv
+// generated code does not contain a copyright notice
+
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "位姿转换（四元数 / 欧拉角 / 旋转矩阵互转）" "\n"
+      "本接口不含长度量：输入输出均为姿态量，欧拉角 单位: rad，四元数与旋转矩阵分量为无量纲。")
+    struct GetPosTransform_Request {
+      @verbatim (language="comment", text=
+        "输入姿态量：欧拉角 单位: rad；四元数/旋转矩阵分量 无量纲")
+      sequence<double> input;
+    };
+    struct GetPosTransform_Response {
+      boolean success;
+
+      string message;
+
+      @verbatim (language="comment", text=
+        "输出姿态量：欧拉角 单位: rad；四元数/旋转矩阵分量 无量纲")
+      sequence<double> output;
+    };
+  };
+};

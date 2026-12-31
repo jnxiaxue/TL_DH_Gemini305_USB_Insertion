@@ -1,0 +1,5 @@
+source;share/tl_ros2_interface/local_setup.bash
+source;share/tl_ros2_interface/local_setup.dsv
+source;share/tl_ros2_interface/local_setup.ps1
+source;share/tl_ros2_interface/local_setup.sh
+source;share/tl_ros2_interface/local_setup.zsh

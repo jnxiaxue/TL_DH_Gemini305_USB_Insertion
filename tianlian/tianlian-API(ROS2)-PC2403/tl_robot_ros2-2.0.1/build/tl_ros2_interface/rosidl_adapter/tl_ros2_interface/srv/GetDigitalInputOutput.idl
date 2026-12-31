@@ -1,0 +1,23 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/GetDigitalInputOutput.srv
+// generated code does not contain a copyright notice
+
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "获取所有数字输入输出")
+    struct GetDigitalInputOutput_Request {
+      uint8 structure_needs_at_least_one_member;
+    };
+    struct GetDigitalInputOutput_Response {
+      boolean success;
+
+      string message;
+
+      sequence<int32> input;
+
+      sequence<int32> output;
+    };
+  };
+};

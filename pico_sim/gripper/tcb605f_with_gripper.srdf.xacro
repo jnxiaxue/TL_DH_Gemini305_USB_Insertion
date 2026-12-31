@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<robot name="tl_tcb605f" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:include filename="$(find tl_tcb605f_config)/config/tl_tcb605f.srdf"/>
+  <!-- Fixed assembly interfaces and the designed finger-to-housing contacts. -->
+  <disable_collisions link1="link6" link2="pge_flange" reason="Adjacent"/>
+  <disable_collisions link1="link6" link2="pge_flange_outer" reason="Adjacent"/>
+  <disable_collisions link1="pge_flange" link2="pge_flange_outer" reason="Adjacent"/>
+  <disable_collisions link1="pge_flange" link2="pge_body" reason="Adjacent"/>
+  <disable_collisions link1="pge_flange_outer" link2="pge_body" reason="Adjacent"/>
+  <disable_collisions link1="pge_body" link2="pge_left_finger" reason="Adjacent"/>
+  <disable_collisions link1="pge_body" link2="pge_right_finger" reason="Adjacent"/>
+</robot>

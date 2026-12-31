@@ -1,0 +1,797 @@
+[0.062s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--parallel-workers', '2']
+[0.062s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=2, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x70d186ba14e0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x70d186c9aef0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x70d186c9aef0>>)
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.139s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['ignore', 'ignore_ament_install']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'ignore'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'ignore_ament_install'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['colcon_pkg']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'colcon_pkg'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['colcon_meta']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'colcon_meta'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['ros']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'ros'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['cmake', 'python']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'cmake'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'python'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['python_setup_py']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'python_setup_py'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extensions ['ignore', 'ignore_ament_install']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extension 'ignore'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extension 'ignore_ament_install'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extensions ['colcon_pkg']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extension 'colcon_pkg'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extensions ['colcon_meta']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extension 'colcon_meta'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extensions ['ros']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extension 'ros'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extensions ['cmake', 'python']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extension 'cmake'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extension 'python'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extensions ['python_setup_py']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extension 'python_setup_py'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_bringup) by extension 'ignore'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_bringup) by extension 'ignore_ament_install'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_bringup) by extensions ['colcon_pkg']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_bringup) by extension 'colcon_pkg'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_bringup) by extensions ['colcon_meta']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_bringup) by extension 'colcon_meta'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_bringup) by extensions ['ros']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_bringup) by extension 'ros'
+[0.157s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_bringup' with type 'ros.ament_cmake' and name 'tl_bringup'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_description) by extensions ['ignore', 'ignore_ament_install']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_description) by extension 'ignore'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_description) by extension 'ignore_ament_install'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_description) by extensions ['colcon_pkg']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_description) by extension 'colcon_pkg'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_description) by extensions ['colcon_meta']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_description) by extension 'colcon_meta'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_description) by extensions ['ros']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_description) by extension 'ros'
+[0.157s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_description' with type 'ros.ament_cmake' and name 'tl_description'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_driver) by extensions ['ignore', 'ignore_ament_install']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_driver) by extension 'ignore'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_driver) by extension 'ignore_ament_install'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_driver) by extensions ['colcon_pkg']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_driver) by extension 'colcon_pkg'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_driver) by extensions ['colcon_meta']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_driver) by extension 'colcon_meta'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_driver) by extensions ['ros']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_driver) by extension 'ros'
+[0.158s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_driver' with type 'ros.ament_cmake' and name 'tl_driver'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_example) by extensions ['ignore', 'ignore_ament_install']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_example) by extension 'ignore'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_example) by extension 'ignore_ament_install'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_example) by extensions ['colcon_pkg']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_example) by extension 'colcon_pkg'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_example) by extensions ['colcon_meta']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_example) by extension 'colcon_meta'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_example) by extensions ['ros']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_example) by extension 'ros'
+[0.158s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_example' with type 'ros.ament_cmake' and name 'tl_example'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_gazebo) by extension 'ignore'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_gazebo) by extension 'ignore_ament_install'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_gazebo) by extensions ['colcon_pkg']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_gazebo) by extension 'colcon_pkg'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_gazebo) by extensions ['colcon_meta']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_gazebo) by extension 'colcon_meta'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_gazebo) by extensions ['ros']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_gazebo) by extension 'ros'
+[0.159s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_gazebo' with type 'ros.ament_cmake' and name 'tl_gazebo'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_hardware) by extensions ['ignore', 'ignore_ament_install']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_hardware) by extension 'ignore'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_hardware) by extension 'ignore_ament_install'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_hardware) by extensions ['colcon_pkg']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_hardware) by extension 'colcon_pkg'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_hardware) by extensions ['colcon_meta']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_hardware) by extension 'colcon_meta'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_hardware) by extensions ['ros']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_hardware) by extension 'ros'
+[0.160s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_hardware' with type 'ros.ament_cmake' and name 'tl_hardware'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extensions ['ignore', 'ignore_ament_install']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extension 'ignore'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extension 'ignore_ament_install'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extensions ['colcon_pkg']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extension 'colcon_pkg'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extensions ['colcon_meta']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extension 'colcon_meta'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extensions ['ros']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extension 'ros'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extensions ['cmake', 'python']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extension 'cmake'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extension 'python'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extensions ['python_setup_py']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extension 'python_setup_py'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extensions ['ignore', 'ignore_ament_install']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extension 'ignore'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extension 'ignore_ament_install'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extensions ['colcon_pkg']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extension 'colcon_pkg'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extensions ['colcon_meta']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extension 'colcon_meta'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extensions ['ros']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extension 'ros'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extensions ['cmake', 'python']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extension 'cmake'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extension 'python'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extensions ['python_setup_py']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extension 'python_setup_py'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605_config) by extensions ['ignore', 'ignore_ament_install']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605_config) by extension 'ignore'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605_config) by extension 'ignore_ament_install'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605_config) by extensions ['colcon_pkg']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605_config) by extension 'colcon_pkg'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605_config) by extensions ['colcon_meta']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605_config) by extension 'colcon_meta'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605_config) by extensions ['ros']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605_config) by extension 'ros'
+[0.161s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb605_config' with type 'ros.ament_cmake' and name 'tl_tcb605_config'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605f_config) by extensions ['ignore', 'ignore_ament_install']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605f_config) by extension 'ignore'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605f_config) by extension 'ignore_ament_install'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605f_config) by extensions ['colcon_pkg']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605f_config) by extension 'colcon_pkg'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605f_config) by extensions ['colcon_meta']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605f_config) by extension 'colcon_meta'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605f_config) by extensions ['ros']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605f_config) by extension 'ros'
+[0.161s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb605f_config' with type 'ros.ament_cmake' and name 'tl_tcb605f_config'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605l_config) by extensions ['ignore', 'ignore_ament_install']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605l_config) by extension 'ignore'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605l_config) by extension 'ignore_ament_install'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605l_config) by extensions ['colcon_pkg']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605l_config) by extension 'colcon_pkg'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605l_config) by extensions ['colcon_meta']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605l_config) by extension 'colcon_meta'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605l_config) by extensions ['ros']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605l_config) by extension 'ros'
+[0.162s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb605l_config' with type 'ros.ament_cmake' and name 'tl_tcb605l_config'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605lv_config) by extensions ['ignore', 'ignore_ament_install']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605lv_config) by extension 'ignore'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605lv_config) by extension 'ignore_ament_install'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605lv_config) by extensions ['colcon_pkg']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605lv_config) by extension 'colcon_pkg'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605lv_config) by extensions ['colcon_meta']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605lv_config) by extension 'colcon_meta'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605lv_config) by extensions ['ros']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605lv_config) by extension 'ros'
+[0.162s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb605lv_config' with type 'ros.ament_cmake' and name 'tl_tcb605lv_config'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605v_config) by extensions ['ignore', 'ignore_ament_install']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605v_config) by extension 'ignore'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605v_config) by extension 'ignore_ament_install'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605v_config) by extensions ['colcon_pkg']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605v_config) by extension 'colcon_pkg'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605v_config) by extensions ['colcon_meta']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605v_config) by extension 'colcon_meta'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605v_config) by extensions ['ros']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605v_config) by extension 'ros'
+[0.163s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb605v_config' with type 'ros.ament_cmake' and name 'tl_tcb605v_config'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610_config) by extensions ['ignore', 'ignore_ament_install']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610_config) by extension 'ignore'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610_config) by extension 'ignore_ament_install'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610_config) by extensions ['colcon_pkg']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610_config) by extension 'colcon_pkg'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610_config) by extensions ['colcon_meta']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610_config) by extension 'colcon_meta'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610_config) by extensions ['ros']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610_config) by extension 'ros'
+[0.163s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb610_config' with type 'ros.ament_cmake' and name 'tl_tcb610_config'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610v_config) by extensions ['ignore', 'ignore_ament_install']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610v_config) by extension 'ignore'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610v_config) by extension 'ignore_ament_install'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610v_config) by extensions ['colcon_pkg']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610v_config) by extension 'colcon_pkg'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610v_config) by extensions ['colcon_meta']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610v_config) by extension 'colcon_meta'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610v_config) by extensions ['ros']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610v_config) by extension 'ros'
+[0.164s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb610v_config' with type 'ros.ament_cmake' and name 'tl_tcb610v_config'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705_config) by extensions ['ignore', 'ignore_ament_install']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705_config) by extension 'ignore'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705_config) by extension 'ignore_ament_install'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705_config) by extensions ['colcon_pkg']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705_config) by extension 'colcon_pkg'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705_config) by extensions ['colcon_meta']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705_config) by extension 'colcon_meta'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705_config) by extensions ['ros']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705_config) by extension 'ros'
+[0.164s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb705_config' with type 'ros.ament_cmake' and name 'tl_tcb705_config'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705f_config) by extensions ['ignore', 'ignore_ament_install']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705f_config) by extension 'ignore'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705f_config) by extension 'ignore_ament_install'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705f_config) by extensions ['colcon_pkg']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705f_config) by extension 'colcon_pkg'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705f_config) by extensions ['colcon_meta']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705f_config) by extension 'colcon_meta'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705f_config) by extensions ['ros']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705f_config) by extension 'ros'
+[0.165s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb705f_config' with type 'ros.ament_cmake' and name 'tl_tcb705f_config'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705l_config) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705l_config) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705l_config) by extension 'ignore_ament_install'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705l_config) by extensions ['colcon_pkg']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705l_config) by extension 'colcon_pkg'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705l_config) by extensions ['colcon_meta']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705l_config) by extension 'colcon_meta'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705l_config) by extensions ['ros']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705l_config) by extension 'ros'
+[0.165s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb705l_config' with type 'ros.ament_cmake' and name 'tl_tcb705l_config'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705lv_config) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705lv_config) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705lv_config) by extension 'ignore_ament_install'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705lv_config) by extensions ['colcon_pkg']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705lv_config) by extension 'colcon_pkg'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705lv_config) by extensions ['colcon_meta']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705lv_config) by extension 'colcon_meta'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705lv_config) by extensions ['ros']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705lv_config) by extension 'ros'
+[0.166s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb705lv_config' with type 'ros.ament_cmake' and name 'tl_tcb705lv_config'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705v_config) by extensions ['ignore', 'ignore_ament_install']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705v_config) by extension 'ignore'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705v_config) by extension 'ignore_ament_install'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705v_config) by extensions ['colcon_pkg']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705v_config) by extension 'colcon_pkg'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705v_config) by extensions ['colcon_meta']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705v_config) by extension 'colcon_meta'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705v_config) by extensions ['ros']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705v_config) by extension 'ros'
+[0.166s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb705v_config' with type 'ros.ament_cmake' and name 'tl_tcb705v_config'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710_config) by extensions ['ignore', 'ignore_ament_install']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710_config) by extension 'ignore'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710_config) by extension 'ignore_ament_install'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710_config) by extensions ['colcon_pkg']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710_config) by extension 'colcon_pkg'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710_config) by extensions ['colcon_meta']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710_config) by extension 'colcon_meta'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710_config) by extensions ['ros']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710_config) by extension 'ros'
+[0.167s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb710_config' with type 'ros.ament_cmake' and name 'tl_tcb710_config'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710v_config) by extensions ['ignore', 'ignore_ament_install']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710v_config) by extension 'ignore'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710v_config) by extension 'ignore_ament_install'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710v_config) by extensions ['colcon_pkg']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710v_config) by extension 'colcon_pkg'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710v_config) by extensions ['colcon_meta']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710v_config) by extension 'colcon_meta'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710v_config) by extensions ['ros']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710v_config) by extension 'ros'
+[0.167s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb710v_config' with type 'ros.ament_cmake' and name 'tl_tcb710v_config'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_ros2_interface) by extensions ['ignore', 'ignore_ament_install']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_ros2_interface) by extension 'ignore'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_ros2_interface) by extension 'ignore_ament_install'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_ros2_interface) by extensions ['colcon_pkg']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_ros2_interface) by extension 'colcon_pkg'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_ros2_interface) by extensions ['colcon_meta']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_ros2_interface) by extension 'colcon_meta'
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_ros2_interface) by extensions ['ros']
+[0.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_ros2_interface) by extension 'ros'
+[0.168s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_ros2_interface' with type 'ros.ament_cmake' and name 'tl_ros2_interface'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop) by extensions ['ignore', 'ignore_ament_install']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop) by extension 'ignore'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop) by extension 'ignore_ament_install'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop) by extensions ['colcon_pkg']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop) by extension 'colcon_pkg'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop) by extensions ['colcon_meta']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop) by extension 'colcon_meta'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop) by extensions ['ros']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop) by extension 'ros'
+[0.168s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_teleop' with type 'ros.ament_cmake' and name 'tl_teleop'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop_f710) by extensions ['ignore', 'ignore_ament_install']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop_f710) by extension 'ignore'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop_f710) by extension 'ignore_ament_install'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop_f710) by extensions ['colcon_pkg']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop_f710) by extension 'colcon_pkg'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop_f710) by extensions ['colcon_meta']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop_f710) by extension 'colcon_meta'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop_f710) by extensions ['ros']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop_f710) by extension 'ros'
+[0.169s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_teleop_f710' with type 'ros.ament_cmake' and name 'tl_teleop_f710'
+[0.169s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.169s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.169s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.169s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.169s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.183s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 21 installed packages in /home/robot/learn_ws/install
+[0.184s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 388 installed packages in /opt/ros/humble
+[0.184s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.202s] Level 5:colcon.colcon_core.verb:set package 'tl_bringup' build argument 'cmake_args' from command line to 'None'
+[0.202s] Level 5:colcon.colcon_core.verb:set package 'tl_bringup' build argument 'cmake_target' from command line to 'None'
+[0.202s] Level 5:colcon.colcon_core.verb:set package 'tl_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.202s] Level 5:colcon.colcon_core.verb:set package 'tl_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.202s] Level 5:colcon.colcon_core.verb:set package 'tl_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.202s] Level 5:colcon.colcon_core.verb:set package 'tl_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.202s] Level 5:colcon.colcon_core.verb:set package 'tl_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.202s] Level 5:colcon.colcon_core.verb:set package 'tl_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.202s] Level 5:colcon.colcon_core.verb:set package 'tl_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.202s] DEBUG:colcon.colcon_core.verb:Building package 'tl_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_bringup', 'symlink_install': False, 'test_result_base': None}
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_description' build argument 'cmake_args' from command line to 'None'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_description' build argument 'cmake_target' from command line to 'None'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.203s] DEBUG:colcon.colcon_core.verb:Building package 'tl_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_description', 'symlink_install': False, 'test_result_base': None}
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_ros2_interface' build argument 'cmake_args' from command line to 'None'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_ros2_interface' build argument 'cmake_target' from command line to 'None'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_ros2_interface' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_ros2_interface' build argument 'cmake_clean_cache' from command line to 'False'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_ros2_interface' build argument 'cmake_clean_first' from command line to 'False'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_ros2_interface' build argument 'cmake_force_configure' from command line to 'False'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_ros2_interface' build argument 'ament_cmake_args' from command line to 'None'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_ros2_interface' build argument 'catkin_cmake_args' from command line to 'None'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_ros2_interface' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.203s] DEBUG:colcon.colcon_core.verb:Building package 'tl_ros2_interface' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_ros2_interface', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_ros2_interface', 'symlink_install': False, 'test_result_base': None}
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_driver' build argument 'cmake_args' from command line to 'None'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_driver' build argument 'cmake_target' from command line to 'None'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_driver' build argument 'cmake_clean_first' from command line to 'False'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_driver' build argument 'cmake_force_configure' from command line to 'False'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_driver' build argument 'ament_cmake_args' from command line to 'None'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.203s] DEBUG:colcon.colcon_core.verb:Building package 'tl_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_driver', 'symlink_install': False, 'test_result_base': None}
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_example' build argument 'cmake_args' from command line to 'None'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_example' build argument 'cmake_target' from command line to 'None'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_example' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_example' build argument 'cmake_clean_cache' from command line to 'False'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_example' build argument 'cmake_clean_first' from command line to 'False'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_example' build argument 'cmake_force_configure' from command line to 'False'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_example' build argument 'ament_cmake_args' from command line to 'None'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_example' build argument 'catkin_cmake_args' from command line to 'None'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_example' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.203s] DEBUG:colcon.colcon_core.verb:Building package 'tl_example' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_example', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_example', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_example', 'symlink_install': False, 'test_result_base': None}
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_gazebo' build argument 'cmake_args' from command line to 'None'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_gazebo' build argument 'cmake_target' from command line to 'None'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[0.203s] Level 5:colcon.colcon_core.verb:set package 'tl_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.204s] DEBUG:colcon.colcon_core.verb:Building package 'tl_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_gazebo', 'symlink_install': False, 'test_result_base': None}
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_hardware' build argument 'cmake_args' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_hardware' build argument 'cmake_target' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_hardware' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_hardware' build argument 'cmake_clean_cache' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_hardware' build argument 'cmake_clean_first' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_hardware' build argument 'cmake_force_configure' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_hardware' build argument 'ament_cmake_args' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_hardware' build argument 'catkin_cmake_args' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_hardware' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.204s] DEBUG:colcon.colcon_core.verb:Building package 'tl_hardware' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_hardware', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_hardware', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_hardware', 'symlink_install': False, 'test_result_base': None}
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_teleop' build argument 'cmake_args' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_teleop' build argument 'cmake_target' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_teleop' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_teleop' build argument 'cmake_clean_cache' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_teleop' build argument 'cmake_clean_first' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_teleop' build argument 'cmake_force_configure' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_teleop' build argument 'ament_cmake_args' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_teleop' build argument 'catkin_cmake_args' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_teleop' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.204s] DEBUG:colcon.colcon_core.verb:Building package 'tl_teleop' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_teleop', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_teleop', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_teleop', 'symlink_install': False, 'test_result_base': None}
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_teleop_f710' build argument 'cmake_args' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_teleop_f710' build argument 'cmake_target' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_teleop_f710' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_teleop_f710' build argument 'cmake_clean_cache' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_teleop_f710' build argument 'cmake_clean_first' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_teleop_f710' build argument 'cmake_force_configure' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_teleop_f710' build argument 'ament_cmake_args' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_teleop_f710' build argument 'catkin_cmake_args' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_teleop_f710' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.204s] DEBUG:colcon.colcon_core.verb:Building package 'tl_teleop_f710' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_teleop_f710', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_teleop_f710', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_teleop_f710', 'symlink_install': False, 'test_result_base': None}
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605_config' build argument 'cmake_args' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605_config' build argument 'cmake_target' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.204s] DEBUG:colcon.colcon_core.verb:Building package 'tl_tcb605_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb605_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb605_config', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_moveit2_config/tl_tcb605_config', 'symlink_install': False, 'test_result_base': None}
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605f_config' build argument 'cmake_args' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605f_config' build argument 'cmake_target' from command line to 'None'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605f_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.204s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605f_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605f_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605f_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605f_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605f_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605f_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.205s] DEBUG:colcon.colcon_core.verb:Building package 'tl_tcb605f_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb605f_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb605f_config', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_moveit2_config/tl_tcb605f_config', 'symlink_install': False, 'test_result_base': None}
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605l_config' build argument 'cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605l_config' build argument 'cmake_target' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605l_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605l_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605l_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605l_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605l_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605l_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605l_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.205s] DEBUG:colcon.colcon_core.verb:Building package 'tl_tcb605l_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb605l_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb605l_config', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_moveit2_config/tl_tcb605l_config', 'symlink_install': False, 'test_result_base': None}
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605lv_config' build argument 'cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605lv_config' build argument 'cmake_target' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605lv_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605lv_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605lv_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605lv_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605lv_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605lv_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605lv_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.205s] DEBUG:colcon.colcon_core.verb:Building package 'tl_tcb605lv_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb605lv_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb605lv_config', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_moveit2_config/tl_tcb605lv_config', 'symlink_install': False, 'test_result_base': None}
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605v_config' build argument 'cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605v_config' build argument 'cmake_target' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605v_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605v_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605v_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605v_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605v_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605v_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb605v_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.205s] DEBUG:colcon.colcon_core.verb:Building package 'tl_tcb605v_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb605v_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb605v_config', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_moveit2_config/tl_tcb605v_config', 'symlink_install': False, 'test_result_base': None}
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb610_config' build argument 'cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb610_config' build argument 'cmake_target' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb610_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb610_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb610_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb610_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb610_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb610_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb610_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.205s] DEBUG:colcon.colcon_core.verb:Building package 'tl_tcb610_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb610_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb610_config', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_moveit2_config/tl_tcb610_config', 'symlink_install': False, 'test_result_base': None}
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb610v_config' build argument 'cmake_args' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb610v_config' build argument 'cmake_target' from command line to 'None'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb610v_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.205s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb610v_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb610v_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb610v_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb610v_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb610v_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb610v_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.206s] DEBUG:colcon.colcon_core.verb:Building package 'tl_tcb610v_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb610v_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb610v_config', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_moveit2_config/tl_tcb610v_config', 'symlink_install': False, 'test_result_base': None}
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705_config' build argument 'cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705_config' build argument 'cmake_target' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.206s] DEBUG:colcon.colcon_core.verb:Building package 'tl_tcb705_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb705_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb705_config', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_moveit2_config/tl_tcb705_config', 'symlink_install': False, 'test_result_base': None}
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705f_config' build argument 'cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705f_config' build argument 'cmake_target' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705f_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705f_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705f_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705f_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705f_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705f_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705f_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.206s] DEBUG:colcon.colcon_core.verb:Building package 'tl_tcb705f_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb705f_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb705f_config', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_moveit2_config/tl_tcb705f_config', 'symlink_install': False, 'test_result_base': None}
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705l_config' build argument 'cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705l_config' build argument 'cmake_target' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705l_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705l_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705l_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705l_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705l_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705l_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705l_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.206s] DEBUG:colcon.colcon_core.verb:Building package 'tl_tcb705l_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb705l_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb705l_config', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_moveit2_config/tl_tcb705l_config', 'symlink_install': False, 'test_result_base': None}
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705lv_config' build argument 'cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705lv_config' build argument 'cmake_target' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705lv_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705lv_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705lv_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705lv_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705lv_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705lv_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705lv_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.206s] DEBUG:colcon.colcon_core.verb:Building package 'tl_tcb705lv_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb705lv_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb705lv_config', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_moveit2_config/tl_tcb705lv_config', 'symlink_install': False, 'test_result_base': None}
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705v_config' build argument 'cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705v_config' build argument 'cmake_target' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705v_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705v_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705v_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705v_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705v_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705v_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb705v_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.207s] DEBUG:colcon.colcon_core.verb:Building package 'tl_tcb705v_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb705v_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb705v_config', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_moveit2_config/tl_tcb705v_config', 'symlink_install': False, 'test_result_base': None}
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb710_config' build argument 'cmake_args' from command line to 'None'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb710_config' build argument 'cmake_target' from command line to 'None'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb710_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb710_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb710_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb710_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb710_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb710_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb710_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.207s] DEBUG:colcon.colcon_core.verb:Building package 'tl_tcb710_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb710_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb710_config', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_moveit2_config/tl_tcb710_config', 'symlink_install': False, 'test_result_base': None}
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb710v_config' build argument 'cmake_args' from command line to 'None'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb710v_config' build argument 'cmake_target' from command line to 'None'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb710v_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb710v_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb710v_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb710v_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb710v_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb710v_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.207s] Level 5:colcon.colcon_core.verb:set package 'tl_tcb710v_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.207s] DEBUG:colcon.colcon_core.verb:Building package 'tl_tcb710v_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb710v_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb710v_config', 'merge_install': False, 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_moveit2_config/tl_tcb710v_config', 'symlink_install': False, 'test_result_base': None}
+[0.207s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.208s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.208s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_ros2_interface' with build type 'ament_cmake'
+[0.208s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_ros2_interface'
+[0.209s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.209s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.209s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.212s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_description' with build type 'ament_cmake'
+[0.212s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_description'
+[0.212s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.212s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.217s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_ros2_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/learn_ws/install/learning_urdf:/home/robot/learn_ws/install/learning_topic:/home/robot/learn_ws/install/learning_tf:/home/robot/learn_ws/install/learning_service:/home/robot/learn_ws/install/learning_qos:/home/robot/learn_ws/install/learning_pkg_python:/home/robot/learn_ws/install/learning_parameter:/home/robot/learn_ws/install/learning_node:/home/robot/learn_ws/install/learning_launch:/home/robot/learn_ws/install/learning_action:/home/robot/learn_ws/install/learning_gazebo_harmonic:/home/robot/learn_ws/install/learning_gazebo:/home/robot/learn_ws/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_ros2_interface -- -j16 -l16
+[0.218s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/learn_ws/install/learning_urdf:/home/robot/learn_ws/install/learning_topic:/home/robot/learn_ws/install/learning_tf:/home/robot/learn_ws/install/learning_service:/home/robot/learn_ws/install/learning_qos:/home/robot/learn_ws/install/learning_pkg_python:/home/robot/learn_ws/install/learning_parameter:/home/robot/learn_ws/install/learning_node:/home/robot/learn_ws/install/learning_launch:/home/robot/learn_ws/install/learning_action:/home/robot/learn_ws/install/learning_gazebo_harmonic:/home/robot/learn_ws/install/learning_gazebo:/home/robot/learn_ws/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_description -- -j16 -l16
+[0.237s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/learn_ws/install/learning_urdf:/home/robot/learn_ws/install/learning_topic:/home/robot/learn_ws/install/learning_tf:/home/robot/learn_ws/install/learning_service:/home/robot/learn_ws/install/learning_qos:/home/robot/learn_ws/install/learning_pkg_python:/home/robot/learn_ws/install/learning_parameter:/home/robot/learn_ws/install/learning_node:/home/robot/learn_ws/install/learning_launch:/home/robot/learn_ws/install/learning_action:/home/robot/learn_ws/install/learning_gazebo_harmonic:/home/robot/learn_ws/install/learning_gazebo:/home/robot/learn_ws/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_description -- -j16 -l16
+[0.242s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/learn_ws/install/learning_urdf:/home/robot/learn_ws/install/learning_topic:/home/robot/learn_ws/install/learning_tf:/home/robot/learn_ws/install/learning_service:/home/robot/learn_ws/install/learning_qos:/home/robot/learn_ws/install/learning_pkg_python:/home/robot/learn_ws/install/learning_parameter:/home/robot/learn_ws/install/learning_node:/home/robot/learn_ws/install/learning_launch:/home/robot/learn_ws/install/learning_action:/home/robot/learn_ws/install/learning_gazebo_harmonic:/home/robot/learn_ws/install/learning_gazebo:/home/robot/learn_ws/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_description
+[0.249s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tl_description)
+[0.256s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description' for CMake module files
+[0.257s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description' for CMake config files
+[0.260s] Level 1:colcon.colcon_core.shell:create_environment_hook('tl_description', 'cmake_prefix_path')
+[0.261s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/share/tl_description/hook/cmake_prefix_path.ps1'
+[0.262s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/share/tl_description/hook/cmake_prefix_path.dsv'
+[0.264s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/share/tl_description/hook/cmake_prefix_path.sh'
+[0.265s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/learn_ws/install/learning_urdf:/home/robot/learn_ws/install/learning_topic:/home/robot/learn_ws/install/learning_tf:/home/robot/learn_ws/install/learning_service:/home/robot/learn_ws/install/learning_qos:/home/robot/learn_ws/install/learning_pkg_python:/home/robot/learn_ws/install/learning_parameter:/home/robot/learn_ws/install/learning_node:/home/robot/learn_ws/install/learning_launch:/home/robot/learn_ws/install/learning_action:/home/robot/learn_ws/install/learning_gazebo_harmonic:/home/robot/learn_ws/install/learning_gazebo:/home/robot/learn_ws/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_description
+[0.266s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/bin'
+[0.266s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/lib/pkgconfig/tl_description.pc'
+[0.266s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/lib/python3.10/site-packages'
+[0.266s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/bin'
+[0.266s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/share/tl_description/package.ps1'
+[0.267s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/share/tl_description/package.dsv'
+[0.267s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/share/tl_description/package.sh'
+[0.268s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/share/tl_description/package.bash'
+[0.268s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/share/tl_description/package.zsh'
+[0.268s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/share/colcon-core/packages/tl_description)
+[0.269s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tl_description)
+[0.269s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description' for CMake module files
+[0.269s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description' for CMake config files
+[0.269s] Level 1:colcon.colcon_core.shell:create_environment_hook('tl_description', 'cmake_prefix_path')
+[0.269s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/share/tl_description/hook/cmake_prefix_path.ps1'
+[0.270s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/share/tl_description/hook/cmake_prefix_path.dsv'
+[0.270s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/share/tl_description/hook/cmake_prefix_path.sh'
+[0.270s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/bin'
+[0.270s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/lib/pkgconfig/tl_description.pc'
+[0.270s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/lib/python3.10/site-packages'
+[0.270s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/bin'
+[0.271s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/share/tl_description/package.ps1'
+[0.271s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/share/tl_description/package.dsv'
+[0.271s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/share/tl_description/package.sh'
+[0.271s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/share/tl_description/package.bash'
+[0.272s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/share/tl_description/package.zsh'
+[0.272s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description/share/colcon-core/packages/tl_description)
+[0.272s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_bringup' with build type 'ament_cmake'
+[0.272s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_bringup'
+[0.272s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.272s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.283s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/learn_ws/install/learning_urdf:/home/robot/learn_ws/install/learning_topic:/home/robot/learn_ws/install/learning_tf:/home/robot/learn_ws/install/learning_service:/home/robot/learn_ws/install/learning_qos:/home/robot/learn_ws/install/learning_pkg_python:/home/robot/learn_ws/install/learning_parameter:/home/robot/learn_ws/install/learning_node:/home/robot/learn_ws/install/learning_launch:/home/robot/learn_ws/install/learning_action:/home/robot/learn_ws/install/learning_gazebo_harmonic:/home/robot/learn_ws/install/learning_gazebo:/home/robot/learn_ws/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_bringup -- -j16 -l16
+[0.312s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/learn_ws/install/learning_urdf:/home/robot/learn_ws/install/learning_topic:/home/robot/learn_ws/install/learning_tf:/home/robot/learn_ws/install/learning_service:/home/robot/learn_ws/install/learning_qos:/home/robot/learn_ws/install/learning_pkg_python:/home/robot/learn_ws/install/learning_parameter:/home/robot/learn_ws/install/learning_node:/home/robot/learn_ws/install/learning_launch:/home/robot/learn_ws/install/learning_action:/home/robot/learn_ws/install/learning_gazebo_harmonic:/home/robot/learn_ws/install/learning_gazebo:/home/robot/learn_ws/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_bringup -- -j16 -l16
+[0.314s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/learn_ws/install/learning_urdf:/home/robot/learn_ws/install/learning_topic:/home/robot/learn_ws/install/learning_tf:/home/robot/learn_ws/install/learning_service:/home/robot/learn_ws/install/learning_qos:/home/robot/learn_ws/install/learning_pkg_python:/home/robot/learn_ws/install/learning_parameter:/home/robot/learn_ws/install/learning_node:/home/robot/learn_ws/install/learning_launch:/home/robot/learn_ws/install/learning_action:/home/robot/learn_ws/install/learning_gazebo_harmonic:/home/robot/learn_ws/install/learning_gazebo:/home/robot/learn_ws/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_bringup
+[0.319s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tl_bringup)
+[0.319s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup' for CMake module files
+[0.321s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup' for CMake config files
+[0.322s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/learn_ws/install/learning_urdf:/home/robot/learn_ws/install/learning_topic:/home/robot/learn_ws/install/learning_tf:/home/robot/learn_ws/install/learning_service:/home/robot/learn_ws/install/learning_qos:/home/robot/learn_ws/install/learning_pkg_python:/home/robot/learn_ws/install/learning_parameter:/home/robot/learn_ws/install/learning_node:/home/robot/learn_ws/install/learning_launch:/home/robot/learn_ws/install/learning_action:/home/robot/learn_ws/install/learning_gazebo_harmonic:/home/robot/learn_ws/install/learning_gazebo:/home/robot/learn_ws/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_bringup
+[0.322s] Level 1:colcon.colcon_core.shell:create_environment_hook('tl_bringup', 'cmake_prefix_path')
+[0.322s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/share/tl_bringup/hook/cmake_prefix_path.ps1'
+[0.323s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/share/tl_bringup/hook/cmake_prefix_path.dsv'
+[0.323s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/share/tl_bringup/hook/cmake_prefix_path.sh'
+[0.323s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/bin'
+[0.323s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/lib/pkgconfig/tl_bringup.pc'
+[0.323s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/lib/python3.10/site-packages'
+[0.323s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/bin'
+[0.324s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/share/tl_bringup/package.ps1'
+[0.324s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/share/tl_bringup/package.dsv'
+[0.324s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/share/tl_bringup/package.sh'
+[0.324s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/share/tl_bringup/package.bash'
+[0.324s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/share/tl_bringup/package.zsh'
+[0.325s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/share/colcon-core/packages/tl_bringup)
+[0.325s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tl_bringup)
+[0.325s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup' for CMake module files
+[0.325s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup' for CMake config files
+[0.325s] Level 1:colcon.colcon_core.shell:create_environment_hook('tl_bringup', 'cmake_prefix_path')
+[0.325s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/share/tl_bringup/hook/cmake_prefix_path.ps1'
+[0.326s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/share/tl_bringup/hook/cmake_prefix_path.dsv'
+[0.326s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/share/tl_bringup/hook/cmake_prefix_path.sh'
+[0.326s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/bin'
+[0.326s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/lib/pkgconfig/tl_bringup.pc'
+[0.326s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/lib/python3.10/site-packages'
+[0.326s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/bin'
+[0.327s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/share/tl_bringup/package.ps1'
+[0.327s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/share/tl_bringup/package.dsv'
+[0.327s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/share/tl_bringup/package.sh'
+[0.327s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/share/tl_bringup/package.bash'
+[0.327s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/share/tl_bringup/package.zsh'
+[0.328s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup/share/colcon-core/packages/tl_bringup)
+[0.328s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_gazebo' with build type 'ament_cmake'
+[0.328s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_gazebo'
+[0.328s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.328s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.337s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_gazebo': AMENT_PREFIX_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description:/home/robot/.local/share/tl-ros2-deps/usr:/home/robot/learn_ws/install/learning_topic_cpp:/home/robot/learn_ws/install/learning_tf_cpp:/home/robot/learn_ws/install/learning_service_cpp:/home/robot/learn_ws/install/learning_pkg_c:/home/robot/learn_ws/install/learning_parameter_cpp:/home/robot/learn_ws/install/learning_node_cpp:/home/robot/learn_ws/install/learning_action_cpp:/home/robot/learn_ws/install/learning_interface:/home/robot/learn_ws/install/learning_urdf:/home/robot/learn_ws/install/learning_topic:/home/robot/learn_ws/install/learning_tf:/home/robot/learn_ws/install/learning_service:/home/robot/learn_ws/install/learning_qos:/home/robot/learn_ws/install/learning_pkg_python:/home/robot/learn_ws/install/learning_parameter:/home/robot/learn_ws/install/learning_node:/home/robot/learn_ws/install/learning_launch:/home/robot/learn_ws/install/learning_action:/home/robot/learn_ws/install/learning_gazebo_harmonic:/home/robot/learn_ws/install/learning_gazebo:/home/robot/learn_ws/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_gazebo -- -j16 -l16
+[0.356s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_gazebo' returned '0': AMENT_PREFIX_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description:/home/robot/.local/share/tl-ros2-deps/usr:/home/robot/learn_ws/install/learning_topic_cpp:/home/robot/learn_ws/install/learning_tf_cpp:/home/robot/learn_ws/install/learning_service_cpp:/home/robot/learn_ws/install/learning_pkg_c:/home/robot/learn_ws/install/learning_parameter_cpp:/home/robot/learn_ws/install/learning_node_cpp:/home/robot/learn_ws/install/learning_action_cpp:/home/robot/learn_ws/install/learning_interface:/home/robot/learn_ws/install/learning_urdf:/home/robot/learn_ws/install/learning_topic:/home/robot/learn_ws/install/learning_tf:/home/robot/learn_ws/install/learning_service:/home/robot/learn_ws/install/learning_qos:/home/robot/learn_ws/install/learning_pkg_python:/home/robot/learn_ws/install/learning_parameter:/home/robot/learn_ws/install/learning_node:/home/robot/learn_ws/install/learning_launch:/home/robot/learn_ws/install/learning_action:/home/robot/learn_ws/install/learning_gazebo_harmonic:/home/robot/learn_ws/install/learning_gazebo:/home/robot/learn_ws/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_gazebo -- -j16 -l16
+[0.359s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_gazebo': AMENT_PREFIX_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description:/home/robot/.local/share/tl-ros2-deps/usr:/home/robot/learn_ws/install/learning_topic_cpp:/home/robot/learn_ws/install/learning_tf_cpp:/home/robot/learn_ws/install/learning_service_cpp:/home/robot/learn_ws/install/learning_pkg_c:/home/robot/learn_ws/install/learning_parameter_cpp:/home/robot/learn_ws/install/learning_node_cpp:/home/robot/learn_ws/install/learning_action_cpp:/home/robot/learn_ws/install/learning_interface:/home/robot/learn_ws/install/learning_urdf:/home/robot/learn_ws/install/learning_topic:/home/robot/learn_ws/install/learning_tf:/home/robot/learn_ws/install/learning_service:/home/robot/learn_ws/install/learning_qos:/home/robot/learn_ws/install/learning_pkg_python:/home/robot/learn_ws/install/learning_parameter:/home/robot/learn_ws/install/learning_node:/home/robot/learn_ws/install/learning_launch:/home/robot/learn_ws/install/learning_action:/home/robot/learn_ws/install/learning_gazebo_harmonic:/home/robot/learn_ws/install/learning_gazebo:/home/robot/learn_ws/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_gazebo
+[0.362s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tl_gazebo)
+[0.363s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo' for CMake module files
+[0.364s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo' for CMake config files
+[0.365s] Level 1:colcon.colcon_core.shell:create_environment_hook('tl_gazebo', 'cmake_prefix_path')
+[0.365s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/share/tl_gazebo/hook/cmake_prefix_path.ps1'
+[0.366s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/share/tl_gazebo/hook/cmake_prefix_path.dsv'
+[0.366s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/share/tl_gazebo/hook/cmake_prefix_path.sh'
+[0.367s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/bin'
+[0.367s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/lib/pkgconfig/tl_gazebo.pc'
+[0.367s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/lib/python3.10/site-packages'
+[0.368s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/bin'
+[0.368s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/share/tl_gazebo/package.ps1'
+[0.369s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/share/tl_gazebo/package.dsv'
+[0.369s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/share/tl_gazebo/package.sh'
+[0.370s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/share/tl_gazebo/package.bash'
+[0.371s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/share/tl_gazebo/package.zsh'
+[0.371s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/share/colcon-core/packages/tl_gazebo)
+[0.372s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tl_gazebo)
+[0.372s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo' for CMake module files
+[0.373s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo' for CMake config files
+[0.374s] Level 1:colcon.colcon_core.shell:create_environment_hook('tl_gazebo', 'cmake_prefix_path')
+[0.374s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/share/tl_gazebo/hook/cmake_prefix_path.ps1'
+[0.375s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/share/tl_gazebo/hook/cmake_prefix_path.dsv'
+[0.375s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/share/tl_gazebo/hook/cmake_prefix_path.sh'
+[0.376s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/bin'
+[0.376s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/lib/pkgconfig/tl_gazebo.pc'
+[0.377s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/lib/python3.10/site-packages'
+[0.377s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/bin'
+[0.377s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_gazebo' returned '0': AMENT_PREFIX_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description:/home/robot/.local/share/tl-ros2-deps/usr:/home/robot/learn_ws/install/learning_topic_cpp:/home/robot/learn_ws/install/learning_tf_cpp:/home/robot/learn_ws/install/learning_service_cpp:/home/robot/learn_ws/install/learning_pkg_c:/home/robot/learn_ws/install/learning_parameter_cpp:/home/robot/learn_ws/install/learning_node_cpp:/home/robot/learn_ws/install/learning_action_cpp:/home/robot/learn_ws/install/learning_interface:/home/robot/learn_ws/install/learning_urdf:/home/robot/learn_ws/install/learning_topic:/home/robot/learn_ws/install/learning_tf:/home/robot/learn_ws/install/learning_service:/home/robot/learn_ws/install/learning_qos:/home/robot/learn_ws/install/learning_pkg_python:/home/robot/learn_ws/install/learning_parameter:/home/robot/learn_ws/install/learning_node:/home/robot/learn_ws/install/learning_launch:/home/robot/learn_ws/install/learning_action:/home/robot/learn_ws/install/learning_gazebo_harmonic:/home/robot/learn_ws/install/learning_gazebo:/home/robot/learn_ws/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_gazebo
+[0.378s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/share/tl_gazebo/package.ps1'
+[0.378s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/share/tl_gazebo/package.dsv'
+[0.379s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/share/tl_gazebo/package.sh'
+[0.379s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/share/tl_gazebo/package.bash'
+[0.379s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/share/tl_gazebo/package.zsh'
+[0.379s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo/share/colcon-core/packages/tl_gazebo)
+[0.439s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_ros2_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/learn_ws/install/learning_urdf:/home/robot/learn_ws/install/learning_topic:/home/robot/learn_ws/install/learning_tf:/home/robot/learn_ws/install/learning_service:/home/robot/learn_ws/install/learning_qos:/home/robot/learn_ws/install/learning_pkg_python:/home/robot/learn_ws/install/learning_parameter:/home/robot/learn_ws/install/learning_node:/home/robot/learn_ws/install/learning_launch:/home/robot/learn_ws/install/learning_action:/home/robot/learn_ws/install/learning_gazebo_harmonic:/home/robot/learn_ws/install/learning_gazebo:/home/robot/learn_ws/install/learning_cv:/opt/ros/humble /usr/bin/cmake --build /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_ros2_interface -- -j16 -l16
+[0.440s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_ros2_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/learn_ws/install/learning_urdf:/home/robot/learn_ws/install/learning_topic:/home/robot/learn_ws/install/learning_tf:/home/robot/learn_ws/install/learning_service:/home/robot/learn_ws/install/learning_qos:/home/robot/learn_ws/install/learning_pkg_python:/home/robot/learn_ws/install/learning_parameter:/home/robot/learn_ws/install/learning_node:/home/robot/learn_ws/install/learning_launch:/home/robot/learn_ws/install/learning_action:/home/robot/learn_ws/install/learning_gazebo_harmonic:/home/robot/learn_ws/install/learning_gazebo:/home/robot/learn_ws/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_ros2_interface
+[0.497s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tl_ros2_interface)
+[0.497s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_ros2_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/robot/learn_ws/install/learning_urdf:/home/robot/learn_ws/install/learning_topic:/home/robot/learn_ws/install/learning_tf:/home/robot/learn_ws/install/learning_service:/home/robot/learn_ws/install/learning_qos:/home/robot/learn_ws/install/learning_pkg_python:/home/robot/learn_ws/install/learning_parameter:/home/robot/learn_ws/install/learning_node:/home/robot/learn_ws/install/learning_launch:/home/robot/learn_ws/install/learning_action:/home/robot/learn_ws/install/learning_gazebo_harmonic:/home/robot/learn_ws/install/learning_gazebo:/home/robot/learn_ws/install/learning_cv:/opt/ros/humble /usr/bin/cmake --install /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_ros2_interface
+[0.497s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface' for CMake module files
+[0.498s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface' for CMake config files
+[0.498s] Level 1:colcon.colcon_core.shell:create_environment_hook('tl_ros2_interface', 'cmake_prefix_path')
+[0.498s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/hook/cmake_prefix_path.ps1'
+[0.499s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/hook/cmake_prefix_path.dsv'
+[0.499s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/hook/cmake_prefix_path.sh'
+[0.499s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/lib'
+[0.499s] Level 1:colcon.colcon_core.shell:create_environment_hook('tl_ros2_interface', 'ld_library_path_lib')
+[0.500s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/hook/ld_library_path_lib.ps1'
+[0.500s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/hook/ld_library_path_lib.dsv'
+[0.500s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/hook/ld_library_path_lib.sh'
+[0.500s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/bin'
+[0.500s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/lib/pkgconfig/tl_ros2_interface.pc'
+[0.500s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/lib/python3.10/site-packages'
+[0.500s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/bin'
+[0.501s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/package.ps1'
+[0.501s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/package.dsv'
+[0.501s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/package.sh'
+[0.501s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/package.bash'
+[0.501s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/package.zsh'
+[0.502s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/colcon-core/packages/tl_ros2_interface)
+[0.502s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tl_ros2_interface)
+[0.502s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface' for CMake module files
+[0.502s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface' for CMake config files
+[0.503s] Level 1:colcon.colcon_core.shell:create_environment_hook('tl_ros2_interface', 'cmake_prefix_path')
+[0.503s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/hook/cmake_prefix_path.ps1'
+[0.503s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/hook/cmake_prefix_path.dsv'
+[0.503s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/hook/cmake_prefix_path.sh'
+[0.504s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/lib'
+[0.504s] Level 1:colcon.colcon_core.shell:create_environment_hook('tl_ros2_interface', 'ld_library_path_lib')
+[0.504s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/hook/ld_library_path_lib.ps1'
+[0.504s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/hook/ld_library_path_lib.dsv'
+[0.504s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/hook/ld_library_path_lib.sh'
+[0.504s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/bin'
+[0.504s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/lib/pkgconfig/tl_ros2_interface.pc'
+[0.504s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/lib/python3.10/site-packages'
+[0.505s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/bin'
+[0.505s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/package.ps1'
+[0.505s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/package.dsv'
+[0.505s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/package.sh'
+[0.505s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/package.bash'
+[0.506s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/tl_ros2_interface/package.zsh'
+[0.506s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/share/colcon-core/packages/tl_ros2_interface)
+[0.506s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_driver' with build type 'ament_cmake'
+[0.506s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_driver'
+[0.506s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.506s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.509s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_example' with build type 'ament_cmake'
+[0.509s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_example'
+[0.509s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.509s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.513s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver': AMENT_PREFIX_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface:/home/robot/.local/share/tl-ros2-deps/usr:/home/robot/learn_ws/install/learning_topic_cpp:/home/robot/learn_ws/install/learning_tf_cpp:/home/robot/learn_ws/install/learning_service_cpp:/home/robot/learn_ws/install/learning_pkg_c:/home/robot/learn_ws/install/learning_parameter_cpp:/home/robot/learn_ws/install/learning_node_cpp:/home/robot/learn_ws/install/learning_action_cpp:/home/robot/learn_ws/install/learning_interface:/home/robot/learn_ws/install/learning_urdf:/home/robot/learn_ws/install/learning_topic:/home/robot/learn_ws/install/learning_tf:/home/robot/learn_ws/install/learning_service:/home/robot/learn_ws/install/learning_qos:/home/robot/learn_ws/install/learning_pkg_python:/home/robot/learn_ws/install/learning_parameter:/home/robot/learn_ws/install/learning_node:/home/robot/learn_ws/install/learning_launch:/home/robot/learn_ws/install/learning_action:/home/robot/learn_ws/install/learning_gazebo_harmonic:/home/robot/learn_ws/install/learning_gazebo:/home/robot/learn_ws/install/learning_cv:/opt/ros/humble LD_LIBRARY_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_driver -DCMAKE_INSTALL_PREFIX=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver
+[0.515s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_example': AMENT_PREFIX_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface:/home/robot/.local/share/tl-ros2-deps/usr:/home/robot/learn_ws/install/learning_topic_cpp:/home/robot/learn_ws/install/learning_tf_cpp:/home/robot/learn_ws/install/learning_service_cpp:/home/robot/learn_ws/install/learning_pkg_c:/home/robot/learn_ws/install/learning_parameter_cpp:/home/robot/learn_ws/install/learning_node_cpp:/home/robot/learn_ws/install/learning_action_cpp:/home/robot/learn_ws/install/learning_interface:/home/robot/learn_ws/install/learning_urdf:/home/robot/learn_ws/install/learning_topic:/home/robot/learn_ws/install/learning_tf:/home/robot/learn_ws/install/learning_service:/home/robot/learn_ws/install/learning_qos:/home/robot/learn_ws/install/learning_pkg_python:/home/robot/learn_ws/install/learning_parameter:/home/robot/learn_ws/install/learning_node:/home/robot/learn_ws/install/learning_launch:/home/robot/learn_ws/install/learning_action:/home/robot/learn_ws/install/learning_gazebo_harmonic:/home/robot/learn_ws/install/learning_gazebo:/home/robot/learn_ws/install/learning_cv:/opt/ros/humble LD_LIBRARY_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_example -- -j16 -l16
+[0.960s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver' returned '0': AMENT_PREFIX_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface:/home/robot/.local/share/tl-ros2-deps/usr:/home/robot/learn_ws/install/learning_topic_cpp:/home/robot/learn_ws/install/learning_tf_cpp:/home/robot/learn_ws/install/learning_service_cpp:/home/robot/learn_ws/install/learning_pkg_c:/home/robot/learn_ws/install/learning_parameter_cpp:/home/robot/learn_ws/install/learning_node_cpp:/home/robot/learn_ws/install/learning_action_cpp:/home/robot/learn_ws/install/learning_interface:/home/robot/learn_ws/install/learning_urdf:/home/robot/learn_ws/install/learning_topic:/home/robot/learn_ws/install/learning_tf:/home/robot/learn_ws/install/learning_service:/home/robot/learn_ws/install/learning_qos:/home/robot/learn_ws/install/learning_pkg_python:/home/robot/learn_ws/install/learning_parameter:/home/robot/learn_ws/install/learning_node:/home/robot/learn_ws/install/learning_launch:/home/robot/learn_ws/install/learning_action:/home/robot/learn_ws/install/learning_gazebo_harmonic:/home/robot/learn_ws/install/learning_gazebo:/home/robot/learn_ws/install/learning_cv:/opt/ros/humble LD_LIBRARY_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_driver -DCMAKE_INSTALL_PREFIX=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver
+[0.962s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver': AMENT_PREFIX_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface:/home/robot/.local/share/tl-ros2-deps/usr:/home/robot/learn_ws/install/learning_topic_cpp:/home/robot/learn_ws/install/learning_tf_cpp:/home/robot/learn_ws/install/learning_service_cpp:/home/robot/learn_ws/install/learning_pkg_c:/home/robot/learn_ws/install/learning_parameter_cpp:/home/robot/learn_ws/install/learning_node_cpp:/home/robot/learn_ws/install/learning_action_cpp:/home/robot/learn_ws/install/learning_interface:/home/robot/learn_ws/install/learning_urdf:/home/robot/learn_ws/install/learning_topic:/home/robot/learn_ws/install/learning_tf:/home/robot/learn_ws/install/learning_service:/home/robot/learn_ws/install/learning_qos:/home/robot/learn_ws/install/learning_pkg_python:/home/robot/learn_ws/install/learning_parameter:/home/robot/learn_ws/install/learning_node:/home/robot/learn_ws/install/learning_launch:/home/robot/learn_ws/install/learning_action:/home/robot/learn_ws/install/learning_gazebo_harmonic:/home/robot/learn_ws/install/learning_gazebo:/home/robot/learn_ws/install/learning_cv:/opt/ros/humble LD_LIBRARY_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver -- -j16 -l16
+[7.547s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_example' returned '2': AMENT_PREFIX_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface:/home/robot/.local/share/tl-ros2-deps/usr:/home/robot/learn_ws/install/learning_topic_cpp:/home/robot/learn_ws/install/learning_tf_cpp:/home/robot/learn_ws/install/learning_service_cpp:/home/robot/learn_ws/install/learning_pkg_c:/home/robot/learn_ws/install/learning_parameter_cpp:/home/robot/learn_ws/install/learning_node_cpp:/home/robot/learn_ws/install/learning_action_cpp:/home/robot/learn_ws/install/learning_interface:/home/robot/learn_ws/install/learning_urdf:/home/robot/learn_ws/install/learning_topic:/home/robot/learn_ws/install/learning_tf:/home/robot/learn_ws/install/learning_service:/home/robot/learn_ws/install/learning_qos:/home/robot/learn_ws/install/learning_pkg_python:/home/robot/learn_ws/install/learning_parameter:/home/robot/learn_ws/install/learning_node:/home/robot/learn_ws/install/learning_launch:/home/robot/learn_ws/install/learning_action:/home/robot/learn_ws/install/learning_gazebo_harmonic:/home/robot/learn_ws/install/learning_gazebo:/home/robot/learn_ws/install/learning_cv:/opt/ros/humble LD_LIBRARY_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_example -- -j16 -l16
+[7.548s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tl_example)
+[7.548s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_example' for CMake module files
+[7.548s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_example' for CMake config files
+[7.548s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_example/bin'
+[7.548s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_example/lib/pkgconfig/tl_example.pc'
+[7.549s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_example/lib/python3.10/site-packages'
+[7.549s] Level 1:colcon.colcon_core.environment:checking '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_example/bin'
+[7.549s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_example/share/tl_example/package.ps1'
+[7.549s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_example/share/tl_example/package.dsv'
+[7.550s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_example/share/tl_example/package.sh'
+[7.550s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_example/share/tl_example/package.bash'
+[7.550s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_example/share/tl_example/package.zsh'
+[7.550s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_example/share/colcon-core/packages/tl_example)
+[9.020s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[9.020s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[9.020s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '2'
+[9.020s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[9.030s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[9.030s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[9.030s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[9.039s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[9.040s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/local_setup.ps1'
+[9.042s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/_local_setup_util_ps1.py'
+[9.044s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/setup.ps1'
+[9.048s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/local_setup.sh'
+[9.049s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/_local_setup_util_sh.py'
+[9.051s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/setup.sh'
+[9.054s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/local_setup.bash'
+[9.055s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/setup.bash'
+[9.057s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/local_setup.zsh'
+[9.058s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/setup.zsh'

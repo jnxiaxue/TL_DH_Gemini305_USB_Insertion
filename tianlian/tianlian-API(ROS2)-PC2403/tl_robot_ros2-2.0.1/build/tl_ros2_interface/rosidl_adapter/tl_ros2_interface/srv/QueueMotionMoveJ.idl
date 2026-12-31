@@ -1,0 +1,25 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/QueueMotionMoveJ.srv
+// generated code does not contain a copyright notice
+
+#include "tl_ros2_interface/msg/MoveCommand.idl"
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "MoveJ队列运动模式" "\n"
+      "cmd 内字段单位见 tl_ros2_interface/MoveCommand（笛卡尔位置 mm、姿态 rad、关节角 度、速度 % 或 mm/s）")
+    struct QueueMotionMoveJ_Request {
+      boolean is_continue;
+
+      @verbatim (language="comment", text=
+        "单位见 MoveCommand.msg")
+      tl_ros2_interface::msg::MoveCommand cmd;
+    };
+    struct QueueMotionMoveJ_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

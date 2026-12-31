@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/SetToolParam.srv
+// generated code does not contain a copyright notice
+
+#include "tl_ros2_interface/msg/ToolParam.idl"
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "设置工具参数")
+    struct SetToolParam_Request {
+      @verbatim (language="comment", text=
+        "工具手编号")
+      int32 tool_num;
+
+      @verbatim (language="comment", text=
+        "工具参数（位置 m、旋转 rad、质量 kg，见 ToolParam.msg）")
+      tl_ros2_interface::msg::ToolParam param;
+    };
+    struct SetToolParam_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

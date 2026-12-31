@@ -1,0 +1,207 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from tl_ros2_interface/msg/RobotDHParam.msg
+// generated code does not contain a copyright notice
+
+
+module tl_ros2_interface {
+  module msg {
+    @verbatim (language="comment", text=
+      "机器人DH参数" "\n"
+      "单位约定：l1..l20、pitch、sliding_lead_value、uplift_lead_value、spray_distance、sp[3]/tl[3] 为 mm；" "\n"
+      "couple_coe_*、*convertion_ratio*、amplification_ratio、upside_down 无量纲；" "\n"
+      "其余字段 SDK 头未标注单位，以控制器手册 / 现场核对为准。")
+    struct RobotDHParam {
+      @verbatim (language="comment", text=
+        "单位: mm（DH / 连杆长度参数）")
+      double l1;
+
+      @verbatim (language="comment", text=
+        "单位: mm（DH / 连杆长度参数）")
+      double l2;
+
+      @verbatim (language="comment", text=
+        "单位: mm（DH / 连杆长度参数）")
+      double l3;
+
+      @verbatim (language="comment", text=
+        "单位: mm（DH / 连杆长度参数）")
+      double l4;
+
+      @verbatim (language="comment", text=
+        "单位: mm（DH / 连杆长度参数）")
+      double l5;
+
+      @verbatim (language="comment", text=
+        "单位: mm（DH / 连杆长度参数）")
+      double l6;
+
+      @verbatim (language="comment", text=
+        "单位: mm（DH / 连杆长度参数）")
+      double l7;
+
+      @verbatim (language="comment", text=
+        "单位: mm（DH / 连杆长度参数）")
+      double l8;
+
+      @verbatim (language="comment", text=
+        "单位: mm（DH / 连杆长度参数）")
+      double l9;
+
+      @verbatim (language="comment", text=
+        "单位: mm（DH / 连杆长度参数）")
+      double l10;
+
+      @verbatim (language="comment", text=
+        "单位: mm（DH / 连杆长度参数）")
+      double l11;
+
+      @verbatim (language="comment", text=
+        "单位: mm（DH / 连杆长度参数）")
+      double l12;
+
+      @verbatim (language="comment", text=
+        "单位: mm（DH / 连杆长度参数）")
+      double l13;
+
+      @verbatim (language="comment", text=
+        "单位: mm（DH / 连杆长度参数）")
+      double l14;
+
+      @verbatim (language="comment", text=
+        "单位: mm（DH / 连杆长度参数）")
+      double l15;
+
+      @verbatim (language="comment", text=
+        "单位: mm（DH / 连杆长度参数）")
+      double l16;
+
+      @verbatim (language="comment", text=
+        "单位: mm（DH / 连杆长度参数）")
+      double l17;
+
+      @verbatim (language="comment", text=
+        "单位: mm（DH / 连杆长度参数）")
+      double l18;
+
+      @verbatim (language="comment", text=
+        "单位: mm（DH / 连杆长度参数）")
+      double l19;
+
+      @verbatim (language="comment", text=
+        "单位: mm（DH / 连杆长度参数）")
+      double l20;
+
+      @verbatim (language="comment", text=
+        "无量纲（耦合系数）")
+      double couple_coe_1_2;
+
+      @verbatim (language="comment", text=
+        "无量纲（耦合系数）")
+      double couple_coe_2_3;
+
+      @verbatim (language="comment", text=
+        "无量纲（耦合系数）")
+      double couple_coe_3_2;
+
+      @verbatim (language="comment", text=
+        "无量纲（耦合系数）")
+      double couple_coe_3_4;
+
+      @verbatim (language="comment", text=
+        "无量纲（耦合系数）")
+      double couple_coe_4_5;
+
+      @verbatim (language="comment", text=
+        "无量纲（耦合系数）")
+      double couple_coe_4_6;
+
+      @verbatim (language="comment", text=
+        "无量纲（耦合系数）")
+      double couple_coe_5_6;
+
+      @verbatim (language="comment", text=
+        "动态限位上限（SDK 头未标注单位）")
+      double dynamic_limit_max;
+
+      @verbatim (language="comment", text=
+        "动态限位下限（SDK 头未标注单位）")
+      double dynamic_limit_min;
+
+      @verbatim (language="comment", text=
+        "单位: mm（螺距）")
+      double pitch;
+
+      @verbatim (language="comment", text=
+        "单位: mm（滑动电动缸导程，酒槽机型用）")
+      double sliding_lead_value;
+
+      @verbatim (language="comment", text=
+        "单位: mm（顶升电动缸导程，酒槽机型用）")
+      double uplift_lead_value;
+
+      @verbatim (language="comment", text=
+        "单位: mm（喷料距离，酒槽机型用）")
+      double spray_distance;
+
+      @verbatim (language="comment", text=
+        "3轴方向（SDK 头未标注单位）")
+      double three_axis_direction;
+
+      @verbatim (language="comment", text=
+        "五轴方向（SDK 头未标注单位）")
+      double five_axis_direction;
+
+      @verbatim (language="comment", text=
+        "无量纲（转换比）")
+      double two_axis_convertion_ratio;
+
+      @verbatim (language="comment", text=
+        "无量纲（转换比）")
+      double three_axis_convertion_ratio;
+
+      @verbatim (language="comment", text=
+        "无量纲（放大比）")
+      double amplification_ratio;
+
+      @verbatim (language="comment", text=
+        "无量纲（转换比）")
+      double convertion_ratio_x;
+
+      @verbatim (language="comment", text=
+        "无量纲（转换比）")
+      double convertion_ratio_y;
+
+      @verbatim (language="comment", text=
+        "无量纲（转换比）")
+      double convertion_ratio_z;
+
+      @verbatim (language="comment", text=
+        "无量纲（转换比，五轴混动）")
+      double convertion_ratio_j1;
+
+      @verbatim (language="comment", text=
+        "无量纲（转换比，五轴混动）")
+      double convertion_ratio_j2;
+
+      @verbatim (language="comment", text=
+        "无量纲（转换比，五轴混动）")
+      double convertion_ratio_j3;
+
+      @verbatim (language="comment", text=
+        "无量纲（是否倒装：0/1）")
+      int32 upside_down;
+
+      @verbatim (language="comment", text=
+        "汉禹(HanYu)机型参数 PC（SDK 头未标注单位）")
+      double pc;
+
+      @verbatim (language="comment", text=
+        "汉禹机型 SP 点 X,Y,Z（长度 3），单位: mm")
+      sequence<double> sp;
+
+      @verbatim (language="comment", text=
+        "汉禹机型 TL 点 X,Y,Z（长度 3），单位: mm")
+      sequence<double> tl;
+    };
+  };
+};

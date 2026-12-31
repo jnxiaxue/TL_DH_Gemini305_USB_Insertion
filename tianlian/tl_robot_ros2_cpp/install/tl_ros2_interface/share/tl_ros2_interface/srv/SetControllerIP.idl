@@ -1,0 +1,33 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/SetControllerIP.srv
+// generated code does not contain a copyright notice
+
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "配置控制器有线网口IP")
+    struct SetControllerIP_Request {
+      @verbatim (language="comment", text=
+        "网口名称（如 \"eth0\"）")
+      string name;
+
+      @verbatim (language="comment", text=
+        "IP 地址")
+      string addr;
+
+      @verbatim (language="comment", text=
+        "网关地址")
+      string gateway;
+
+      @verbatim (language="comment", text=
+        "DNS 地址")
+      string dns;
+    };
+    struct SetControllerIP_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

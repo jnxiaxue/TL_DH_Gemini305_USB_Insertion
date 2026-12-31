@@ -1,0 +1,14 @@
+{
+  "connection": {
+    "port": "/dev/ttyACM0",
+    "unit": 1,
+    "baudrate": 115200,
+    "parity": "N",
+    "stopbits": 1
+  },
+  "setpoints": {
+    "position": 649,
+    "force": 58,
+    "speed": 90
+  }
+}

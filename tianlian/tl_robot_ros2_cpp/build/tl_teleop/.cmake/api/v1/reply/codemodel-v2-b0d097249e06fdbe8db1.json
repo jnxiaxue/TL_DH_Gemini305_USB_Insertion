@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-5dfe8562521b4f267488.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "tl_teleop",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "tl_teleop::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tl_teleop-270e4fc9837583c57513.json",
+					"name" : "tl_teleop",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tl_teleop_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tl_teleop_uninstall-a6765fa7dfae8f1717dc.json",
+					"name" : "tl_teleop_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-bfdd1c1a18193fdfe4aa.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_teleop",
+		"source" : "/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_teleop"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

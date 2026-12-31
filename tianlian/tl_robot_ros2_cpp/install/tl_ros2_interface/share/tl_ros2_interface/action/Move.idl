@@ -1,0 +1,47 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from tl_ros2_interface/action/Move.action
+// generated code does not contain a copyright notice
+
+#include "tl_ros2_interface/msg/CartesianPose.idl"
+#include "tl_ros2_interface/msg/MoveCommand.idl"
+
+module tl_ros2_interface {
+  module action {
+    @verbatim (language="comment", text=
+      "一次性运动 action（/tl_driver/move_joint、/tl_driver/move_linear）" "\n"
+      "一次性运动统一通过 action 下发；话题层只保留 servoJ 目标位置。" "\n"
+      "控制器 SDK 没有通用运动停止接口，cancel 请求会被显式拒绝，不会伪装成取消成功。")
+    struct Move_Goal {
+      @verbatim (language="comment", text=
+        "Goal" "\n"
+        "运动指令；target_pos_value 必须为 14 维")
+      tl_ros2_interface::msg::MoveCommand command;
+
+      @verbatim (language="comment", text=
+        "超时秒数；<=0 时使用节点参数 motion_action_timeout")
+      double timeout_sec;
+    };
+    @verbatim (language="comment", text=
+      "Result")
+    struct Move_Result {
+      boolean success;
+
+      string message;
+    };
+    @verbatim (language="comment", text=
+      "Feedback")
+    struct Move_Feedback {
+      @verbatim (language="comment", text=
+        "0.0–1.0；-1 表示当前坐标系无法计算")
+      double progress;
+
+      @verbatim (language="comment", text=
+        "来自 MCS 状态流；无流时为零值")
+      tl_ros2_interface::msg::CartesianPose current_pose;
+
+      @verbatim (language="comment", text=
+        "RUNNING / STOP / PAUSE")
+      string state;
+    };
+  };
+};

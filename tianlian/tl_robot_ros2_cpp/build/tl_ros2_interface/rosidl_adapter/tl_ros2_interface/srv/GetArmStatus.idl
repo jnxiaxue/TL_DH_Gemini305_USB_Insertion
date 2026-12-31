@@ -1,0 +1,23 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/GetArmStatus.srv
+// generated code does not contain a copyright notice
+
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "获取机械臂运行状态（STOP / PAUSE / RUNNING / UNKNOWN），不再通过话题周期发布")
+    struct GetArmStatus_Request {
+      uint8 structure_needs_at_least_one_member;
+    };
+    struct GetArmStatus_Response {
+      boolean success;
+
+      string message;
+
+      @verbatim (language="comment", text=
+        "\"STOP\" / \"PAUSE\" / \"RUNNING\" / \"UNKNOWN\"；查询失败时 success=false 且 run_state=\"UNKNOWN\"")
+      string run_state;
+    };
+  };
+};

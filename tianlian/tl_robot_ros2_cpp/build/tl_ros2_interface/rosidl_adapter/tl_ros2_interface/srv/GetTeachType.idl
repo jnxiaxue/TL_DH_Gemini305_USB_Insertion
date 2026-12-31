@@ -1,0 +1,23 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/GetTeachType.srv
+// generated code does not contain a copyright notice
+
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "获取示教模式类型")
+    struct GetTeachType_Request {
+      uint8 structure_needs_at_least_one_member;
+    };
+    @verbatim (language="comment", text=
+      "type: 0=点动 1=拖拽")
+    struct GetTeachType_Response {
+      int32 type;
+
+      boolean success;
+
+      string message;
+    };
+  };
+};

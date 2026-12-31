@@ -1,0 +1,258 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-36765ea39a233580b10c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "tl_ros2_interface__py",
+					"jsonFile" : "directory-tl_ros2_interface__py-9521b81d6f2ab828faf7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tianlian-API(ROS2)-PC2403/tl_robot_ros2-2.0.1/build/tl_ros2_interface/tl_ros2_interface__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "tl_ros2_interface__rs",
+					"jsonFile" : "directory-tl_ros2_interface__rs-2b0e7eaf9db3de231c98.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tianlian-API(ROS2)-PC2403/tl_robot_ros2-2.0.1/build/tl_ros2_interface/tl_ros2_interface__rs",
+					"targetIndexes" : 
+					[
+						16
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "tl_ros2_interface",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_tl_ros2_interface_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_tl_ros2_interface_egg-44406a0cd82b15f24e95.json",
+					"name" : "ament_cmake_python_build_tl_ros2_interface_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_tl_ros2_interface::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_tl_ros2_interface-1f63028a637eefe1b995.json",
+					"name" : "ament_cmake_python_copy_tl_ros2_interface",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tl_ros2_interface::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tl_ros2_interface-5c72d2b6ea1bb4ca305e.json",
+					"name" : "tl_ros2_interface",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tl_ros2_interface__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tl_ros2_interface__cpp-a04eff776cf17cd93955.json",
+					"name" : "tl_ros2_interface__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "tl_ros2_interface__py::@836ab4ee531b5a4a4f48",
+					"jsonFile" : "target-tl_ros2_interface__py-790ad0eb7b0f1b19d2ff.json",
+					"name" : "tl_ros2_interface__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tl_ros2_interface__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tl_ros2_interface__rosidl_generator_c-4963604b34a0452f527d.json",
+					"name" : "tl_ros2_interface__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tl_ros2_interface__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tl_ros2_interface__rosidl_generator_py-5f0f712d9149e1b0a2ee.json",
+					"name" : "tl_ros2_interface__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tl_ros2_interface__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tl_ros2_interface__rosidl_typesupport_c-b0efdf219af641cef613.json",
+					"name" : "tl_ros2_interface__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tl_ros2_interface__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tl_ros2_interface__rosidl_typesupport_c__pyext-f6e1a467d339b90a8cc3.json",
+					"name" : "tl_ros2_interface__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tl_ros2_interface__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tl_ros2_interface__rosidl_typesupport_cpp-21476fd5b89fac5fa3c0.json",
+					"name" : "tl_ros2_interface__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tl_ros2_interface__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tl_ros2_interface__rosidl_typesupport_fastrtps_c-4a50054a674f1db3e02e.json",
+					"name" : "tl_ros2_interface__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tl_ros2_interface__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tl_ros2_interface__rosidl_typesupport_fastrtps_c__pyext-2346a2f22121a4ca0b47.json",
+					"name" : "tl_ros2_interface__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tl_ros2_interface__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tl_ros2_interface__rosidl_typesupport_fastrtps_cpp-3cc02c03573771fb6ac0.json",
+					"name" : "tl_ros2_interface__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tl_ros2_interface__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tl_ros2_interface__rosidl_typesupport_introspection_c-0ae7fa34cae05b7c6125.json",
+					"name" : "tl_ros2_interface__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tl_ros2_interface__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tl_ros2_interface__rosidl_typesupport_introspection_c__pyext-837b327849732c00561d.json",
+					"name" : "tl_ros2_interface__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tl_ros2_interface__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tl_ros2_interface__rosidl_typesupport_introspection_cpp-0e48b1e1d9a56d37d1e4.json",
+					"name" : "tl_ros2_interface__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "tl_ros2_interface__rs::@381432c2872136e61b87",
+					"jsonFile" : "target-tl_ros2_interface__rs-6d7fcc680fb3ba565780.json",
+					"name" : "tl_ros2_interface__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tl_ros2_interface_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tl_ros2_interface_uninstall-99ce0635d9429fd9cc4d.json",
+					"name" : "tl_ros2_interface_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-a03df513a5b3fd3dcb6e.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tianlian-API(ROS2)-PC2403/tl_robot_ros2-2.0.1/build/tl_ros2_interface",
+		"source" : "/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tianlian-API(ROS2)-PC2403/tl_robot_ros2-2.0.1/src/tl_ros2_interface"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

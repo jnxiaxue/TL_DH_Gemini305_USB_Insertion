@@ -1,0 +1,59 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from tl_ros2_interface/msg/MoveCommand.msg
+// generated code does not contain a copyright notice
+
+
+module tl_ros2_interface {
+  module msg {
+    typedef double double__14[14];
+    @verbatim (language="comment", text=
+      "运动指令" "\n"
+      "用途：Move action goal 载荷；同时作为 srv 嵌套参数（QueueMotionMoveJ.cmd）。" "\n"
+      "单位遵循 REP 103：关节角 rad、笛卡尔位置 m、姿态 rad；驱动在边界换算到控制器单位。" "\n"
+      "target_pos_value 定长 14 维（与 SDK tl::MoveCmd::targetPosValue 一致：前 7 位本体、后 7 位外部轴）：" "\n"
+      "  coord = 0（关节）：[0..6] 为目标关节角（rad），按轴数填写、其余置 0；" "\n"
+      "  coord = 1/2/3（直角/工具/用户）：[0]X(m) [1]Y(m) [2]Z(m) [3]RX(rad) [4]RY(rad) [5]RZ(rad) [6]冗余臂角(rad)；" "\n"
+      "  [7..13] 为外部轴点位，单位随外部轴类型，按 SDK 原值透传，几轴填几位、其余置 0。")
+    struct MoveCommand {
+      @verbatim (language="comment", text=
+        "目标点位：布局与单位见文件头")
+      double__14 target_pos_value;
+
+      @verbatim (language="comment", text=
+        "坐标系：0=关节（rad）1=直角 2=工具 3=用户（1/2/3 时位置 m、姿态 rad）")
+      int32 coord;
+
+      @verbatim (language="comment", text=
+        "速度：MOVJ 为 %（0<v≤100）；MOVL 为 m/s（0<v≤1）")
+      double velocity;
+
+      @verbatim (language="comment", text=
+        "外部轴同步速度：与 velocity 同口径（MOVJ %；MOVL m/s）")
+      double velocity_sync;
+
+      @verbatim (language="comment", text=
+        "加速度百分比，范围 (0,100]")
+      double acc;
+
+      @verbatim (language="comment", text=
+        "减速度百分比，范围 (0,100]")
+      double dec;
+
+      @verbatim (language="comment", text=
+        "平滑过渡等级：0=精确到达，范围 [0,5]")
+      int32 pl;
+
+      @verbatim (language="comment", text=
+        "工具坐标系编号")
+      int32 tool_num;
+
+      @verbatim (language="comment", text=
+        "用户坐标系编号")
+      int32 user_num;
+
+      @verbatim (language="comment", text=
+        "外部轴是否同步")
+      boolean para_sync;
+    };
+  };
+};

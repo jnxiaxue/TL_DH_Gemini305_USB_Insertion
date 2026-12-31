@@ -1,0 +1,5 @@
+python3 pge-50-26.py --port /dev/ttyACM0 status
+python3 pge-50-26.py --port /dev/ttyACM0 init
+python3 pge-50-26.py --port /dev/ttyACM0 move 500 --force 20 --speed 20
+python3 pge-50-26.py --port /dev/ttyACM0 open --speed 20
+python3 pge-50-26.py --port /dev/ttyACM0 close --force 20 --speed 20

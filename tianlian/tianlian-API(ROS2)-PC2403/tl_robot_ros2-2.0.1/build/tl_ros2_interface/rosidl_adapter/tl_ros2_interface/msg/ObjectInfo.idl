@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from tl_ros2_interface/msg/ObjectInfo.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/PointStamped.idl"
+
+module tl_ros2_interface {
+  module msg {
+    @verbatim (language="comment", text=
+      "目标检测结果")
+    struct ObjectInfo {
+      string type;
+
+      @verbatim (language="comment", text=
+        "目标位置（tl_driver 未接线，单位由发布方定义）")
+      geometry_msgs::msg::PointStamped pos;
+    };
+  };
+};

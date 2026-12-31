@@ -1,0 +1,20 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/SetTeachType.srv
+// generated code does not contain a copyright notice
+
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "设置示教模式类型" "\n"
+      "type: 0=点动 1=拖拽；开启力引导拖拽需先 set_drag_mode(mode=1 力矩拖拽) 再 set_teach_type(1)")
+    struct SetTeachType_Request {
+      int32 type;
+    };
+    struct SetTeachType_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

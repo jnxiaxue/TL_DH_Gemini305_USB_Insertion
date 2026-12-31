@@ -1,0 +1,31 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from tl_ros2_interface/msg/JointMonitor.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module tl_ros2_interface {
+  module msg {
+    typedef double double__7[7];
+    @verbatim (language="comment", text=
+      "关节监测（/tl_driver/joint_monitor，默认 2 Hz，joint_monitor_rate 可配，0=关闭）" "\n"
+      "同一回调内依次查询电流、温度、电压，整帧覆盖，不跨帧复用旧值。" "\n"
+      "数组定长，元素顺序与关节一致；查询失败或数据不足时缺失元素为 NaN（quiet_NaN）。" "\n"
+      "header.stamp 为本帧查询完成后的采样时刻。")
+    struct JointMonitor {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "电机电流，单位：A（SDK 头标 ‰，驱动未换算，沿用现有 ROS 口径）；缺失为 NaN")
+      double__7 motor_current;
+
+      @verbatim (language="comment", text=
+        "关节温度，单位：°C；缺失为 NaN")
+      double__7 temperature;
+
+      @verbatim (language="comment", text=
+        "关节电压，单位：V；缺失为 NaN")
+      double__7 joint_voltage;
+    };
+  };
+};

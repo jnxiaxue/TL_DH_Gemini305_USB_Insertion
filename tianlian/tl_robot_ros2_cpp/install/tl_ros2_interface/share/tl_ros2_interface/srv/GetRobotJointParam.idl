@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/GetRobotJointParam.srv
+// generated code does not contain a copyright notice
+
+#include "tl_ros2_interface/msg/RobotJointParam.idl"
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "查询机械臂关节参数")
+    struct GetRobotJointParam_Request {
+      @verbatim (language="comment", text=
+        "关节轴序号（从 1 开始）")
+      int32 id;
+    };
+    struct GetRobotJointParam_Response {
+      boolean success;
+
+      string message;
+
+      @verbatim (language="comment", text=
+        "关节参数（单位见 RobotJointParam.msg）")
+      tl_ros2_interface::msg::RobotJointParam param;
+    };
+  };
+};

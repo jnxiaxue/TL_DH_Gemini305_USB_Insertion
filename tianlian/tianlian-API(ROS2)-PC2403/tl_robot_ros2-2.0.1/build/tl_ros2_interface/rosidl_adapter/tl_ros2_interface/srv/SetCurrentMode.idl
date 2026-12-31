@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/SetCurrentMode.srv
+// generated code does not contain a copyright notice
+
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "设置当前模式")
+    struct SetCurrentMode_Request {
+      int32 mode;
+    };
+    struct SetCurrentMode_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

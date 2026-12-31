@@ -1,0 +1,42 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/CoordTransform.srv
+// generated code does not contain a copyright notice
+
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "坐标转换" "\n"
+      "单位约定：coord = 0（关节）时点位为关节角，单位 度；coord = 1/2/3（直角/工具/用户）时位置为 mm（本仓库采用 mm，非 ROS 惯例 m）、姿态为 rad。")
+    struct CoordTransform_Request {
+      @verbatim (language="comment", text=
+        "原坐标系：0=关节 1=直角 2=工具 3=用户")
+      int32 origin_coord;
+
+      @verbatim (language="comment", text=
+        "目标坐标系：0=关节 1=直角 2=工具 3=用户")
+      int32 target_coord;
+
+      @verbatim (language="comment", text=
+        "形态")
+      int32 form;
+
+      @verbatim (language="comment", text=
+        "待转换坐标值 [0..6]：origin_coord=0 时为单位 度 的关节角；=1/2/3 时 [0..2] 单位: mm、[3..5] 单位: rad")
+      sequence<double> origin_pos;
+
+      @verbatim (language="comment", text=
+        "参考点（单位口径同 origin_pos）")
+      sequence<double> reference_pos;
+    };
+    struct CoordTransform_Response {
+      boolean success;
+
+      string message;
+
+      @verbatim (language="comment", text=
+        "转换后的坐标值，单位口径同 origin_pos（关节 度 / 位置 mm + 姿态 rad）")
+      sequence<double> target_pos;
+    };
+  };
+};

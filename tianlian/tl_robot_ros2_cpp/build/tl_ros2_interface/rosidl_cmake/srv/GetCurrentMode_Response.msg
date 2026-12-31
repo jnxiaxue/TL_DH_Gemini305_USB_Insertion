@@ -1,0 +1,4 @@
+
+int32 mode        # 当前模式：0=示教 1=远程 2=运行
+bool success
+string message

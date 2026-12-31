@@ -1,0 +1,33 @@
+-- run_test.py: invoking following command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver':
+ - /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_msg_convert --gtest_output=xml:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_msg_convert.gtest.xml
+
+Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+[==========] Running 8 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 8 tests from MsgConvert
+[ RUN      ] MsgConvert.ToMoveCmdMapsAllFields
+[       OK ] MsgConvert.ToMoveCmdMapsAllFields (0 ms)
+[ RUN      ] MsgConvert.ToMoveCmdConvertsJointRadiansToDegrees
+[       OK ] MsgConvert.ToMoveCmdConvertsJointRadiansToDegrees (0 ms)
+[ RUN      ] MsgConvert.ToMoveCmdOnDefaultMessageKeepsZeroTarget
+[       OK ] MsgConvert.ToMoveCmdOnDefaultMessageKeepsZeroTarget (0 ms)
+[ RUN      ] MsgConvert.ModbusTcpTypeIsUpperCasedAndMapped
+[       OK ] MsgConvert.ModbusTcpTypeIsUpperCasedAndMapped (0 ms)
+[ RUN      ] MsgConvert.ModbusRtuTypeIsUpperCasedAndMapped
+[       OK ] MsgConvert.ModbusRtuTypeIsUpperCasedAndMapped (0 ms)
+[ RUN      ] MsgConvert.ModbusUnknownTypeIsRejected
+[       OK ] MsgConvert.ModbusUnknownTypeIsRejected (0 ms)
+[ RUN      ] MsgConvert.DhParamRoundTripKeepsSixJointsAndAngles
+[       OK ] MsgConvert.DhParamRoundTripKeepsSixJointsAndAngles (0 ms)
+[ RUN      ] MsgConvert.DhParamIgnoresJointsBeyondSixth
+[       OK ] MsgConvert.DhParamIgnoresJointsBeyondSixth (0 ms)
+[----------] 8 tests from MsgConvert (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 8 tests.
+
+
+-- run_test.py: return code 0
+-- run_test.py: inject classname prefix into gtest result file '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_msg_convert.gtest.xml'
+-- run_test.py: verify result file '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_msg_convert.gtest.xml'

@@ -1,0 +1,25 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/SetCoordNum.srv
+// generated code does not contain a copyright notice
+
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "设置坐标系编号")
+    struct SetCoordNum_Request {
+      @verbatim (language="comment", text=
+        "工具坐标系编号")
+      int32 tool_num;
+
+      @verbatim (language="comment", text=
+        "用户坐标系编号")
+      int32 user_num;
+    };
+    struct SetCoordNum_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

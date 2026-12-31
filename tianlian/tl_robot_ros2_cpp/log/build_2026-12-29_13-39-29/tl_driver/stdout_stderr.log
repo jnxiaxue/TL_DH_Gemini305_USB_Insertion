@@ -1,0 +1,58 @@
+[ 12%] Built target gtest_main
+[ 12%] Built target gtest
+[35m[1mConsolidate compiler generated dependencies of target tl_driver[0m
+[35m[1mConsolidate compiler generated dependencies of target test_state_frame[0m
+[ 18%] Built target test_units
+[ 27%] Built target test_state_frame
+[ 36%] Built target test_kinematics_status
+[ 45%] Built target test_msg_convert
+[100%] Built target tl_driver
+-- Install configuration: ""
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/lib/tl_driver/tl_driver
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/lib/tl_driver/libtl_host.so
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/config
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/config/tl_tcb710v_config.yaml
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/config/tl_tcb705f_config.yaml
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/config/tl_tcb610_config.yaml
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/config/tl_tcb605lv_config.yaml
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/config/tl_tcb605v_config.yaml
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/config/tl_tcb605f_config.yaml
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/config/tl_tcb605l_config.yaml
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/config/tl_tcb605_config.yaml
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/config/tl_tcb610v_config.yaml
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/config/tl_tcb705lv_config.yaml
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/config/tl_tcb710_config.yaml
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/config/tl_tcb705_config.yaml
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/config/tl_tcb705v_config.yaml
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/config/tl_tcb705l_config.yaml
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/launch
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/launch/tl_tcb705lv_driver.launch.py
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/launch/tl_driver.launch.py
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/launch/tl_tcb610_driver.launch.py
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/launch/tl_tcb710_driver.launch.py
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/launch/tl_tcb705v_driver.launch.py
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/launch/tl_tcb605lv_driver.launch.py
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/launch/tl_tcb605_driver.launch.py
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/launch/tl_tcb710v_driver.launch.py
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/launch/tl_tcb605v_driver.launch.py
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/launch/tl_tcb605l_driver.launch.py
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/launch/tl_tcb705f_driver.launch.py
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/launch/tl_tcb705_driver.launch.py
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/launch/tl_tcb705l_driver.launch.py
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/launch/tl_tcb610v_driver.launch.py
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/launch/tl_tcb605f_driver.launch.py
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/ament_index/resource_index/package_run_dependencies/tl_driver
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/ament_index/resource_index/parent_prefix_path/tl_driver
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/environment/ament_prefix_path.sh
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/environment/path.sh
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/environment/path.dsv
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/local_setup.bash
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/local_setup.sh
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/local_setup.zsh
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/local_setup.dsv
+-- Installing: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/package.dsv
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/ament_index/resource_index/packages/tl_driver
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/cmake/tl_driverConfig.cmake
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/cmake/tl_driverConfig-version.cmake
+-- Up-to-date: /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver/share/tl_driver/package.xml

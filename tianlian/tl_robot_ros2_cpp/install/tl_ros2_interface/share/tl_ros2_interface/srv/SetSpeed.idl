@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/SetSpeed.srv
+// generated code does not contain a copyright notice
+
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "设置速度")
+    struct SetSpeed_Request {
+      @verbatim (language="comment", text=
+        "全局运行速度，单位：%（0<speed≤100）")
+      double speed;
+    };
+    struct SetSpeed_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

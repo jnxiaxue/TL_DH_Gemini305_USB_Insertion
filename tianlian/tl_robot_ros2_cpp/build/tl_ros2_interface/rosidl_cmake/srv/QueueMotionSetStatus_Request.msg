@@ -1,0 +1,2 @@
+# 是否打开MoveJ队列运动模式
+bool status   # true=打开队列模式，false=关闭

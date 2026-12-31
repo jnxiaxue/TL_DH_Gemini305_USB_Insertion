@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/SetCurrentCoord.srv
+// generated code does not contain a copyright notice
+
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "设置当前坐标系")
+    struct SetCurrentCoord_Request {
+      @verbatim (language="comment", text=
+        "坐标系：0=关节 1=基坐标 2=工具 3=用户")
+      int32 coord;
+    };
+    struct SetCurrentCoord_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

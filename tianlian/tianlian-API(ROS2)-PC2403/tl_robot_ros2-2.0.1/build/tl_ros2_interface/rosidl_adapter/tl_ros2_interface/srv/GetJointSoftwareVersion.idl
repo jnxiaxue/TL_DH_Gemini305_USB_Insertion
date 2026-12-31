@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/GetJointSoftwareVersion.srv
+// generated code does not contain a copyright notice
+
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "获取独立轴当前电机电流")
+    struct GetJointSoftwareVersion_Request {
+      int32 axis_num;
+    };
+    struct GetJointSoftwareVersion_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

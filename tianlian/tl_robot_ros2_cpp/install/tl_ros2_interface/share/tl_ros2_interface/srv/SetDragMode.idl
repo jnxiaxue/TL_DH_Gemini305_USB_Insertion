@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/SetDragMode.srv
+// generated code does not contain a copyright notice
+
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "设置拖拽模式（V3.2 SDK 起无 3D 鼠标模式：原 1=3D鼠标 已删除，原 2/3 整体前移为 1/2）")
+    struct SetDragMode_Request {
+      @verbatim (language="comment", text=
+        "拖拽方式：0=无（关闭）1=力矩模式 2=位置模式；其余值返回失败")
+      int32 mode;
+    };
+    struct SetDragMode_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

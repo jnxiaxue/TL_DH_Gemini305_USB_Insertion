@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from tl_ros2_interface/msg/ModbusMasterParam.msg
+// generated code does not contain a copyright notice
+
+#include "tl_ros2_interface/msg/ModbusRTUParam.idl"
+#include "tl_ros2_interface/msg/ModbusTCPParam.idl"
+
+module tl_ros2_interface {
+  module msg {
+    @verbatim (language="comment", text=
+      "Modbus Master参数")
+    struct ModbusMasterParam {
+      string type;
+
+      boolean start_addr;
+
+      tl_ros2_interface::msg::ModbusTCPParam tcp;
+
+      tl_ros2_interface::msg::ModbusRTUParam rtu;
+    };
+  };
+};

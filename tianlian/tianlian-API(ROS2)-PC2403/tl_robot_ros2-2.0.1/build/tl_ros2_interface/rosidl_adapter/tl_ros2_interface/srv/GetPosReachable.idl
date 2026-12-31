@@ -1,0 +1,25 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/GetPosReachable.srv
+// generated code does not contain a copyright notice
+
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "目标是否可达" "\n"
+      "pos 为 14 维点位容器：[0]坐标系(0=关节,1=直角,2=工具,3=用户) [1]单位制(0=度,1=弧度) [2]形态 [3]工具序号 [4]用户序号 [5][6]备用 [7..13]点位信息。" "\n"
+      "笛卡尔点位时 [7..9] 位置为 mm（本仓库采用 mm，非 ROS 惯例 m）、[10..13] 姿态为 rad；关节点位时为关节角 度。")
+    struct GetPosReachable_Request {
+      @verbatim (language="comment", text=
+        "14 维目标点位容器（布局与单位见文件头说明）")
+      sequence<double> pos;
+
+      string move_type;
+    };
+    struct GetPosReachable_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

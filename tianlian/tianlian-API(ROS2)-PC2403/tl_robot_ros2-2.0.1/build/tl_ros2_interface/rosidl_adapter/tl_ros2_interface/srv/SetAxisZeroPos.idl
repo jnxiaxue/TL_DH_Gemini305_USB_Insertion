@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/SetAxisZeroPos.srv
+// generated code does not contain a copyright notice
+
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "设置零位")
+    struct SetAxisZeroPos_Request {
+      int32 axis;
+    };
+    struct SetAxisZeroPos_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="13" failures="0" disabled="0" errors="0" time="0.001" timestamp="2026-12-29T13:22:59" name="AllTests">
+  <testsuite name="StateFrame" tests="13" failures="0" disabled="0" errors="0" time="0.001" timestamp="2026-12-29T13:22:59">
+    <testcase name="ParsesTopLevelAcs" status="run" result="completed" time="0" timestamp="2026-12-29T13:22:59" classname="tl_driver.StateFrame" />
+    <testcase name="ParsesNestedReplyDataMcs" status="run" result="completed" time="0" timestamp="2026-12-29T13:22:59" classname="tl_driver.StateFrame" />
+    <testcase name="AcceptsStringNumbers" status="run" result="completed" time="0" timestamp="2026-12-29T13:22:59" classname="tl_driver.StateFrame" />
+    <testcase name="AcceptsSevenAxes" status="run" result="completed" time="0" timestamp="2026-12-29T13:22:59" classname="tl_driver.StateFrame" />
+    <testcase name="AcceptsMcsWithRedundantArmAngle" status="run" result="completed" time="0" timestamp="2026-12-29T13:22:59" classname="tl_driver.StateFrame" />
+    <testcase name="RejectsMcsBeyondSevenAxes" status="run" result="completed" time="0" timestamp="2026-12-29T13:22:59" classname="tl_driver.StateFrame" />
+    <testcase name="RejectsInvalidChannel" status="run" result="completed" time="0" timestamp="2026-12-29T13:22:59" classname="tl_driver.StateFrame" />
+    <testcase name="RejectsMalformedOrIrrelevantPayload" status="run" result="completed" time="0" timestamp="2026-12-29T13:22:59" classname="tl_driver.StateFrame" />
+    <testcase name="RejectsChannelPayloadMismatch" status="run" result="completed" time="0" timestamp="2026-12-29T13:22:59" classname="tl_driver.StateFrame" />
+    <testcase name="KeepsOnlyMatchingChannelPayload" status="run" result="completed" time="0" timestamp="2026-12-29T13:22:59" classname="tl_driver.StateFrame" />
+    <testcase name="ParsesJointVelAndTorque" status="run" result="completed" time="0" timestamp="2026-12-29T13:22:59" classname="tl_driver.StateFrame" />
+    <testcase name="MissingAuxiliaryFieldsLeaveCountsZero" status="run" result="completed" time="0" timestamp="2026-12-29T13:22:59" classname="tl_driver.StateFrame" />
+    <testcase name="MalformedAuxiliaryFieldsKeepPositionFrame" status="run" result="completed" time="0.001" timestamp="2026-12-29T13:22:59" classname="tl_driver.StateFrame" />
+  </testsuite>
+</testsuites>

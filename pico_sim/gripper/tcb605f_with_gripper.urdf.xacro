@@ -1,0 +1,72 @@
+<?xml version="1.0"?>
+<robot name="tl_tcb605f" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <!-- Keep the arm URDF and its existing mock hardware unchanged. -->
+  <xacro:include filename="$(find tl_tcb605f_config)/config/tl_tcb605f.urdf.xacro"/>
+  <xacro:arg name="gripper_directory" default="."/>
+  <xacro:property name="gripper_dir" value="$(arg gripper_directory)"/>
+  <xacro:property name="gripper" value="${xacro.load_yaml(gripper_dir + '/positions.yaml')}"/>
+  <xacro:property name="mesh_dir" value="file://${gripper_dir}/meshes"/>
+
+  <xacro:macro name="pge_link" params="name visual collision rgba">
+    <link name="${name}">
+      <visual>
+        <geometry><mesh filename="${mesh_dir}/${visual}.stl"/></geometry>
+        <material name="${name}_color"><color rgba="${rgba}"/></material>
+      </visual>
+      <collision>
+        <geometry><mesh filename="${mesh_dir}/${collision}.stl"/></geometry>
+      </collision>
+    </link>
+  </xacro:macro>
+
+  <xacro:pge_link name="pge_flange" visual="flange" collision="flange" rgba="0.61 0.66 0.71 1"/>
+  <joint name="pge_mount" type="fixed">
+    <parent link="link6"/>
+    <child link="pge_flange"/>
+    <origin xyz="${gripper['mount_xyz']}" rpy="${gripper['mount_rpy']}"/>
+  </joint>
+
+  <xacro:pge_link name="pge_flange_outer" visual="flange_outer" collision="flange_outer" rgba="0.45 0.49 0.54 1"/>
+  <joint name="pge_flange_outer_mount" type="fixed">
+    <parent link="pge_flange"/>
+    <child link="pge_flange_outer"/>
+  </joint>
+
+  <xacro:pge_link name="pge_body" visual="body" collision="body" rgba="0.30 0.35 0.39 1"/>
+  <joint name="pge_body_mount" type="fixed">
+    <parent link="pge_flange"/>
+    <child link="pge_body"/>
+    <origin xyz="0 0 0.017"/>
+  </joint>
+
+  <xacro:macro name="pge_finger" params="side x axis">
+    <xacro:pge_link name="pge_${side}_finger"
+                    visual="${side}_finger" collision="${side}_pad_collision" rgba="0.77 0.79 0.81 1"/>
+    <joint name="pge_${side}_finger_joint" type="prismatic">
+      <parent link="pge_body"/>
+      <child link="pge_${side}_finger"/>
+      <origin xyz="${x} 0 0.113"/>
+      <axis xyz="${axis} 0 0"/>
+      <limit lower="0" upper="${gripper['limit_m']}" effort="1" velocity="0.05"/>
+    </joint>
+  </xacro:macro>
+
+  <xacro:pge_finger side="left" x="-0.0205" axis="1"/>
+  <xacro:pge_finger side="right" x="0.0205" axis="-1"/>
+
+  <!-- Independent simulation controller. A trajectory sends the same displacement to both fingers. -->
+  <xacro:macro name="pge_mock_joint" params="side">
+    <joint name="pge_${side}_finger_joint">
+      <command_interface name="position"/>
+      <state_interface name="position">
+        <param name="initial_value">${gripper['open_m']}</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+    </joint>
+  </xacro:macro>
+  <ros2_control name="PgeMockSystem" type="system">
+    <hardware><plugin>mock_components/GenericSystem</plugin></hardware>
+    <xacro:pge_mock_joint side="left"/>
+    <xacro:pge_mock_joint side="right"/>
+  </ros2_control>
+</robot>

@@ -1,0 +1,33 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from tl_ros2_interface/msg/CartesianPose.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Point.idl"
+#include "geometry_msgs/msg/Vector3.idl"
+#include "std_msgs/msg/Header.idl"
+
+module tl_ros2_interface {
+  module msg {
+    @verbatim (language="comment", text=
+      "直角坐标系位姿" "\n"
+      "用途：话题载荷（/tcp_pose 发布）；同时作为 srv 嵌套参数（SetUserCoord.pos）。" "\n"
+      "单位遵循 REP 103：位置 m、姿态 rad。")
+    struct CartesianPose {
+      @verbatim (language="comment", text=
+        "时间戳与参考坐标系（/tcp_pose 为 base_link）")
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "位置，单位：m")
+      geometry_msgs::msg::Point position;
+
+      @verbatim (language="comment", text=
+        "姿态欧拉角，XYZ 外旋，单位：rad")
+      geometry_msgs::msg::Vector3 rpy;
+
+      @verbatim (language="comment", text=
+        "冗余臂角 ψ，单位：rad（6 轴为 0；7 轴无定义时可能为 NaN；逆解约束语义见 Ik.srv；SetUserCoord 未使用）")
+      double arm_angle;
+    };
+  };
+};

@@ -1,0 +1,30 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/OpenServoJ.srv
+// generated code does not contain a copyright notice
+
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "打开ServoJ" "\n"
+      "单位约定（SDK 口径）：vmax 度/s，amax 度/s²，jmax 度/s³")
+    struct OpenServoJ_Request {
+      @verbatim (language="comment", text=
+        "单位: 度/s（速度约束）")
+      sequence<double> vmax;
+
+      @verbatim (language="comment", text=
+        "单位: 度/s²（加速度约束）")
+      sequence<double> amax;
+
+      @verbatim (language="comment", text=
+        "单位: 度/s³（加加速度约束）")
+      sequence<double> jmax;
+    };
+    struct OpenServoJ_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

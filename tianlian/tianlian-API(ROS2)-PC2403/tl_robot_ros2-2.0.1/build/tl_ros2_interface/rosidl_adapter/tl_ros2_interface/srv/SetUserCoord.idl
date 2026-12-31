@@ -1,0 +1,25 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/SetUserCoord.srv
+// generated code does not contain a copyright notice
+
+#include "tl_ros2_interface/msg/CartesianPose.idl"
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "设置用户坐标系" "\n"
+      "单位约定：pos.position 为 mm（本仓库采用 mm，非 ROS 惯例 m）；pos.rpy 为 rad")
+    struct SetUserCoord_Request {
+      int32 user_num;
+
+      @verbatim (language="comment", text=
+        "pos.position 单位: mm，pos.rpy 单位: rad")
+      tl_ros2_interface::msg::CartesianPose pos;
+    };
+    struct SetUserCoord_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

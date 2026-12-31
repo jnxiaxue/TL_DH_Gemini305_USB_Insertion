@@ -1,0 +1,25 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/DragTrajectoryList.srv
+// generated code does not contain a copyright notice
+
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "查询控制器内已保存的拖动轨迹文件名（需控制器固件 24.03 及以上）" "\n"
+      "返回控制器内文件名（含后缀、不含目录）：V3 格式为 .txt，控制器上残留的历史文件可能为 .json。" "\n"
+      "回放 / 删除服务只接受 .txt，.json 条目仅用于展示与外部清理。")
+    struct DragTrajectoryList_Request {
+      uint8 structure_needs_at_least_one_member;
+    };
+    struct DragTrajectoryList_Response {
+      boolean success;
+
+      string message;
+
+      @verbatim (language="comment", text=
+        "轨迹文件名列表；查询成功但控制器无轨迹时为空数组")
+      sequence<string> trajectory_files;
+    };
+  };
+};

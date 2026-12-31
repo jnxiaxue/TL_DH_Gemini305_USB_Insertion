@@ -1,0 +1,1378 @@
+[12/27 15:52:47.008884][info][8102][HostTimestampProvider.cpp:36] Update clock type to: realtime(0)
+[12/27 15:52:47.086662][info][8102][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[12/27 15:52:47.086757][info][8102][DeviceManager.cpp:25] Current found device(s): (1)
+[12/27 15:52:47.086760][info][8102][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 15:52:47.086763][info][8102][DeviceManager.cpp:488] Enable net device enumeration: true
+[12/27 15:52:48.091214][info][8102][DeviceManager.cpp:25] Current device(s) list: (1)
+[12/27 15:52:48.091234][info][8102][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 15:52:48.096937][info][8102][G305Device.cpp:648] UVCAutoRebootOnFault=true for device: Gemini 305
+[12/27 15:52:48.103729][info][8102][DeviceBase.cpp:840] key: AppSlot,value:1
+[12/27 15:52:48.103744][info][8102][DeviceBase.cpp:840] key: HwType,value:S1
+[12/27 15:52:48.103746][info][8102][DeviceBase.cpp:840] key: HwVer,value:V1.3
+[12/27 15:52:48.103748][info][8102][DeviceBase.cpp:840] key: IspFwVer,value:20260424
+[12/27 15:52:48.103750][info][8102][DeviceBase.cpp:840] key: IspNeedVer,value:20250920
+[12/27 15:52:48.103752][info][8102][DeviceBase.cpp:840] key: PresetVer,value:0.0.9
+[12/27 15:52:48.303011][info][8102][DeviceManager.cpp:200] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET FW: 1.0.70
+[12/27 15:53:20.212679][info][8254][HostTimestampProvider.cpp:36] Update clock type to: realtime(0)
+[12/27 15:53:20.288637][info][8254][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[12/27 15:53:20.288650][info][8254][DeviceManager.cpp:25] Current found device(s): (1)
+[12/27 15:53:20.288651][info][8254][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 15:53:20.288653][info][8254][DeviceManager.cpp:488] Enable net device enumeration: true
+[12/27 15:53:21.291465][info][8254][DeviceManager.cpp:25] Current device(s) list: (1)
+[12/27 15:53:21.291479][info][8254][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 15:53:21.292102][info][8254][G305Device.cpp:648] UVCAutoRebootOnFault=true for device: Gemini 305
+[12/27 15:53:21.298377][info][8254][DeviceBase.cpp:840] key: AppSlot,value:1
+[12/27 15:53:21.298385][info][8254][DeviceBase.cpp:840] key: HwType,value:S1
+[12/27 15:53:21.298387][info][8254][DeviceBase.cpp:840] key: HwVer,value:V1.3
+[12/27 15:53:21.298389][info][8254][DeviceBase.cpp:840] key: IspFwVer,value:20260424
+[12/27 15:53:21.298390][info][8254][DeviceBase.cpp:840] key: IspNeedVer,value:20250920
+[12/27 15:53:21.298392][info][8254][DeviceBase.cpp:840] key: PresetVer,value:0.0.9
+[12/27 15:53:21.498622][info][8254][DeviceManager.cpp:200] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET FW: 1.0.70
+[12/27 15:53:21.499629][info][8254][Pipeline.cpp:61] [CV27864000ET] Pipeline created with device: {name: Gemini 305, sn: CV27864000ET}, @0x5D90F8AE4120
+[12/27 15:53:21.611299][info][8254][Pipeline.cpp:271] [CV27864000ET] Check and set config done!
+[12/27 15:53:21.611315][info][8254][Pipeline.cpp:309] [CV27864000ET] Try to start streams!
+[12/27 15:53:21.614408][info][8254][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 15:53:21.614431][info][8254][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Color
+[12/27 15:53:21.614435][info][8254][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 15:53:21.616580][info][8254][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Depth, format: Y16, width: 848, height: 530, fps: 30}
+[12/27 15:53:21.631663][info][8254][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Depth
+[12/27 15:53:21.631678][info][8254][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Depth, format: Z16, width: 848, height: 530, fps: 30}
+[12/27 15:53:21.633750][info][8254][Pipeline.cpp:336] [CV27864000ET] Start streams done!
+[12/27 15:53:21.633755][info][8254][Pipeline.cpp:293] [CV27864000ET] Pipeline start done!
+[12/27 15:53:22.172040][info][8303][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STARTING to STREAMING@Depth
+[12/27 15:53:22.234004][info][8301][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STARTING to STREAMING@Color
+[12/27 15:53:27.198487][info][8303][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.242737fps
+[12/27 15:53:27.198726][info][8348][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.266827fps
+[12/27 15:53:27.263934][info][8301][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.218687fps
+[12/27 15:53:27.264122][info][8350][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.218687fps
+[12/27 15:53:32.228022][info][8303][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 15:53:32.228198][info][8348][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 15:53:32.293567][info][8301][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 15:53:32.293701][info][8350][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 15:53:43.506616][info][8428][HostTimestampProvider.cpp:36] Update clock type to: realtime(0)
+[12/27 15:53:43.583281][info][8428][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[12/27 15:53:43.583298][info][8428][DeviceManager.cpp:25] Current found device(s): (1)
+[12/27 15:53:43.583301][info][8428][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 15:53:43.583304][info][8428][DeviceManager.cpp:488] Enable net device enumeration: true
+[12/27 15:53:44.586826][info][8428][DeviceManager.cpp:25] Current device(s) list: (1)
+[12/27 15:53:44.586848][info][8428][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 15:53:44.587624][info][8428][G305Device.cpp:648] UVCAutoRebootOnFault=true for device: Gemini 305
+[12/27 15:53:44.593789][info][8428][DeviceBase.cpp:840] key: AppSlot,value:1
+[12/27 15:53:44.593794][info][8428][DeviceBase.cpp:840] key: HwType,value:S1
+[12/27 15:53:44.593796][info][8428][DeviceBase.cpp:840] key: HwVer,value:V1.3
+[12/27 15:53:44.593797][info][8428][DeviceBase.cpp:840] key: IspFwVer,value:20260424
+[12/27 15:53:44.593798][info][8428][DeviceBase.cpp:840] key: IspNeedVer,value:20250920
+[12/27 15:53:44.593799][info][8428][DeviceBase.cpp:840] key: PresetVer,value:0.0.9
+[12/27 15:53:44.785015][info][8428][DeviceManager.cpp:200] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET FW: 1.0.70
+[12/27 15:53:44.785037][info][8428][Pipeline.cpp:61] [CV27864000ET] Pipeline created with device: {name: Gemini 305, sn: CV27864000ET}, @0x62320D8ED170
+[12/27 15:53:44.897617][info][8428][Pipeline.cpp:271] [CV27864000ET] Check and set config done!
+[12/27 15:53:44.897631][info][8428][Pipeline.cpp:309] [CV27864000ET] Try to start streams!
+[12/27 15:53:44.897639][info][8428][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 15:53:44.897652][info][8428][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Color
+[12/27 15:53:44.897655][info][8428][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 15:53:44.899945][info][8428][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Depth, format: Y16, width: 848, height: 530, fps: 30}
+[12/27 15:53:44.902667][info][8428][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Depth
+[12/27 15:53:44.902677][info][8428][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Depth, format: Z16, width: 848, height: 530, fps: 30}
+[12/27 15:53:44.904949][info][8428][Pipeline.cpp:336] [CV27864000ET] Start streams done!
+[12/27 15:53:44.904953][info][8428][Pipeline.cpp:293] [CV27864000ET] Pipeline start done!
+[12/27 15:53:45.949291][warning][8428][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000
+[12/27 15:53:48.954390][warning][8428][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**3 logs in 3005ms**]
+[12/27 15:53:54.969860][warning][8428][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**6 logs in 6015ms**]
+[12/27 15:54:07.002567][warning][8428][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**12 logs in 12032ms**]
+[12/27 15:54:15.016300][info][8568][HostTimestampProvider.cpp:36] Update clock type to: realtime(0)
+[12/27 15:54:15.093289][info][8568][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[12/27 15:54:15.093305][info][8568][DeviceManager.cpp:25] Current found device(s): (1)
+[12/27 15:54:15.093307][info][8568][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 15:54:15.093310][info][8568][DeviceManager.cpp:488] Enable net device enumeration: true
+[12/27 15:54:16.097520][info][8568][DeviceManager.cpp:25] Current device(s) list: (1)
+[12/27 15:54:16.097541][info][8568][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 15:54:16.099041][info][8568][G305Device.cpp:648] UVCAutoRebootOnFault=true for device: Gemini 305
+[12/27 15:54:16.105908][info][8568][DeviceBase.cpp:840] key: AppSlot,value:1
+[12/27 15:54:16.105914][info][8568][DeviceBase.cpp:840] key: HwType,value:S1
+[12/27 15:54:16.105915][info][8568][DeviceBase.cpp:840] key: HwVer,value:V1.3
+[12/27 15:54:16.105916][info][8568][DeviceBase.cpp:840] key: IspFwVer,value:20260424
+[12/27 15:54:16.105917][info][8568][DeviceBase.cpp:840] key: IspNeedVer,value:20250920
+[12/27 15:54:16.105918][info][8568][DeviceBase.cpp:840] key: PresetVer,value:0.0.9
+[12/27 15:54:16.300802][info][8568][DeviceManager.cpp:200] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET FW: 1.0.70
+[12/27 15:54:16.300822][info][8568][Pipeline.cpp:61] [CV27864000ET] Pipeline created with device: {name: Gemini 305, sn: CV27864000ET}, @0x56783B570120
+[12/27 15:54:16.413607][info][8568][Pipeline.cpp:271] [CV27864000ET] Check and set config done!
+[12/27 15:54:16.413617][info][8568][Pipeline.cpp:309] [CV27864000ET] Try to start streams!
+[12/27 15:54:16.413624][info][8568][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 15:54:16.413635][info][8568][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Color
+[12/27 15:54:16.413638][info][8568][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 15:54:16.415924][info][8568][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Depth, format: Y16, width: 848, height: 530, fps: 30}
+[12/27 15:54:16.418621][info][8568][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Depth
+[12/27 15:54:16.418633][info][8568][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Depth, format: Z16, width: 848, height: 530, fps: 30}
+[12/27 15:54:16.419712][info][8568][Pipeline.cpp:336] [CV27864000ET] Start streams done!
+[12/27 15:54:16.419713][info][8568][Pipeline.cpp:293] [CV27864000ET] Pipeline start done!
+[12/27 15:54:17.451112][warning][8568][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000
+[12/27 15:54:20.457254][warning][8568][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**3 logs in 3006ms**]
+[12/27 15:54:36.427791][info][8713][HostTimestampProvider.cpp:36] Update clock type to: realtime(0)
+[12/27 15:54:36.503819][info][8713][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[12/27 15:54:36.503831][info][8713][DeviceManager.cpp:25] Current found device(s): (1)
+[12/27 15:54:36.503832][info][8713][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 15:54:36.503834][info][8713][DeviceManager.cpp:488] Enable net device enumeration: true
+[12/27 15:54:37.507158][info][8713][DeviceManager.cpp:25] Current device(s) list: (1)
+[12/27 15:54:37.507169][info][8713][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 15:54:37.508484][info][8713][G305Device.cpp:648] UVCAutoRebootOnFault=true for device: Gemini 305
+[12/27 15:54:37.514934][info][8713][DeviceBase.cpp:840] key: AppSlot,value:1
+[12/27 15:54:37.514941][info][8713][DeviceBase.cpp:840] key: HwType,value:S1
+[12/27 15:54:37.514943][info][8713][DeviceBase.cpp:840] key: HwVer,value:V1.3
+[12/27 15:54:37.514944][info][8713][DeviceBase.cpp:840] key: IspFwVer,value:20260424
+[12/27 15:54:37.514946][info][8713][DeviceBase.cpp:840] key: IspNeedVer,value:20250920
+[12/27 15:54:37.514947][info][8713][DeviceBase.cpp:840] key: PresetVer,value:0.0.9
+[12/27 15:54:37.710077][info][8713][DeviceManager.cpp:200] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET FW: 1.0.70
+[12/27 15:54:44.765757][info][8713][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[12/27 15:54:44.765774][info][8713][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[12/27 15:54:44.822517][info][8713][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[12/27 15:54:44.822526][info][8713][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[12/27 15:54:48.198080][info][8831][HostTimestampProvider.cpp:36] Update clock type to: realtime(0)
+[12/27 15:54:48.276012][info][8831][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[12/27 15:54:48.276032][info][8831][DeviceManager.cpp:25] Current found device(s): (1)
+[12/27 15:54:48.276034][info][8831][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 15:54:48.276038][info][8831][DeviceManager.cpp:488] Enable net device enumeration: true
+[12/27 15:54:49.279074][info][8831][DeviceManager.cpp:25] Current device(s) list: (1)
+[12/27 15:54:49.279097][info][8831][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 15:54:49.282105][info][8831][G305Device.cpp:648] UVCAutoRebootOnFault=true for device: Gemini 305
+[12/27 15:54:49.288730][info][8831][DeviceBase.cpp:840] key: AppSlot,value:1
+[12/27 15:54:49.288739][info][8831][DeviceBase.cpp:840] key: HwType,value:S1
+[12/27 15:54:49.288740][info][8831][DeviceBase.cpp:840] key: HwVer,value:V1.3
+[12/27 15:54:49.288742][info][8831][DeviceBase.cpp:840] key: IspFwVer,value:20260424
+[12/27 15:54:49.288743][info][8831][DeviceBase.cpp:840] key: IspNeedVer,value:20250920
+[12/27 15:54:49.288744][info][8831][DeviceBase.cpp:840] key: PresetVer,value:0.0.9
+[12/27 15:54:49.489539][info][8831][DeviceManager.cpp:200] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET FW: 1.0.70
+[12/27 15:54:49.489582][info][8831][Pipeline.cpp:61] [CV27864000ET] Pipeline created with device: {name: Gemini 305, sn: CV27864000ET}, @0x62C75468C140
+[12/27 15:54:49.636897][info][8831][Pipeline.cpp:271] [CV27864000ET] Check and set config done!
+[12/27 15:54:49.636901][info][8831][Pipeline.cpp:309] [CV27864000ET] Try to start streams!
+[12/27 15:54:49.636904][info][8831][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 15:54:49.636909][info][8831][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Color
+[12/27 15:54:49.636911][info][8831][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 15:54:49.638587][info][8831][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Depth, format: Y16, width: 848, height: 530, fps: 30}
+[12/27 15:54:49.666282][info][8831][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Depth
+[12/27 15:54:49.666293][info][8831][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Depth, format: Z16, width: 848, height: 530, fps: 30}
+[12/27 15:54:49.695502][info][8831][Pipeline.cpp:336] [CV27864000ET] Start streams done!
+[12/27 15:54:49.695507][info][8831][Pipeline.cpp:293] [CV27864000ET] Pipeline start done!
+[12/27 15:54:50.733333][warning][8831][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000
+[12/27 15:54:51.031295][error][8840][ObLibuvcDevicePort.cpp:152] UVC transfer queue exhausted while stream is running usb_path=4-2-3.4
+[12/27 15:54:51.094314][error][8840][ObLibuvcDevicePort.cpp:152] UVC transfer queue exhausted while stream is running usb_path=4-2-3.0
+[12/27 15:54:53.741581][warning][8831][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**3 logs in 3008ms**]
+[12/27 15:54:59.754938][warning][8831][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**6 logs in 6013ms**]
+[12/27 15:55:11.784069][warning][8831][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**12 logs in 12029ms**]
+[12/27 15:55:24.055611][info][9256][HostTimestampProvider.cpp:36] Update clock type to: realtime(0)
+[12/27 15:55:24.132561][info][9256][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[12/27 15:55:24.132585][info][9256][DeviceManager.cpp:25] Current found device(s): (1)
+[12/27 15:55:24.132588][info][9256][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 15:55:24.132592][info][9256][DeviceManager.cpp:488] Enable net device enumeration: true
+[12/27 15:55:25.138128][info][9256][DeviceManager.cpp:25] Current device(s) list: (1)
+[12/27 15:55:25.138148][info][9256][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 15:55:25.139802][info][9256][G305Device.cpp:648] UVCAutoRebootOnFault=true for device: Gemini 305
+[12/27 15:55:25.147102][info][9256][DeviceBase.cpp:840] key: AppSlot,value:1
+[12/27 15:55:25.147110][info][9256][DeviceBase.cpp:840] key: HwType,value:S1
+[12/27 15:55:25.147111][info][9256][DeviceBase.cpp:840] key: HwVer,value:V1.3
+[12/27 15:55:25.147112][info][9256][DeviceBase.cpp:840] key: IspFwVer,value:20260424
+[12/27 15:55:25.147113][info][9256][DeviceBase.cpp:840] key: IspNeedVer,value:20250920
+[12/27 15:55:25.147114][info][9256][DeviceBase.cpp:840] key: PresetVer,value:0.0.9
+[12/27 15:55:25.341463][info][9256][DeviceManager.cpp:200] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET FW: 1.0.70
+[12/27 15:55:25.341477][info][9256][Pipeline.cpp:61] [CV27864000ET] Pipeline created with device: {name: Gemini 305, sn: CV27864000ET}, @0x6125B20F6160
+[12/27 15:55:25.455531][info][9256][Pipeline.cpp:271] [CV27864000ET] Check and set config done!
+[12/27 15:55:25.455541][info][9256][Pipeline.cpp:309] [CV27864000ET] Try to start streams!
+[12/27 15:55:25.455547][info][9256][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 15:55:25.455559][info][9256][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Color
+[12/27 15:55:25.455562][info][9256][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 15:55:25.458427][info][9256][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Depth, format: Y16, width: 848, height: 530, fps: 30}
+[12/27 15:55:25.478612][info][9256][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Depth
+[12/27 15:55:25.478624][info][9256][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Depth, format: Z16, width: 848, height: 530, fps: 30}
+[12/27 15:55:25.507825][info][9256][Pipeline.cpp:336] [CV27864000ET] Start streams done!
+[12/27 15:55:25.507829][info][9256][Pipeline.cpp:293] [CV27864000ET] Pipeline start done!
+[12/27 15:55:26.546572][warning][9256][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000
+[12/27 15:55:26.801516][error][9265][ObLibuvcDevicePort.cpp:152] UVC transfer queue exhausted while stream is running usb_path=4-2-3.4
+[12/27 15:55:26.857600][error][9265][ObLibuvcDevicePort.cpp:152] UVC transfer queue exhausted while stream is running usb_path=4-2-3.0
+[12/27 15:55:29.558298][warning][9256][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**3 logs in 3011ms**]
+[12/27 15:55:51.592112][info][9396][HostTimestampProvider.cpp:36] Update clock type to: realtime(0)
+[12/27 15:55:51.668559][info][9396][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[12/27 15:55:51.668571][info][9396][DeviceManager.cpp:25] Current found device(s): (1)
+[12/27 15:55:51.668572][info][9396][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 15:55:51.668575][info][9396][DeviceManager.cpp:488] Enable net device enumeration: true
+[12/27 15:55:52.673241][info][9396][DeviceManager.cpp:25] Current device(s) list: (1)
+[12/27 15:55:52.673254][info][9396][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 15:55:52.673983][info][9396][G305Device.cpp:648] UVCAutoRebootOnFault=true for device: Gemini 305
+[12/27 15:55:52.680495][info][9396][DeviceBase.cpp:840] key: AppSlot,value:1
+[12/27 15:55:52.680505][info][9396][DeviceBase.cpp:840] key: HwType,value:S1
+[12/27 15:55:52.680507][info][9396][DeviceBase.cpp:840] key: HwVer,value:V1.3
+[12/27 15:55:52.680509][info][9396][DeviceBase.cpp:840] key: IspFwVer,value:20260424
+[12/27 15:55:52.680511][info][9396][DeviceBase.cpp:840] key: IspNeedVer,value:20250920
+[12/27 15:55:52.680512][info][9396][DeviceBase.cpp:840] key: PresetVer,value:0.0.9
+[12/27 15:55:52.873832][info][9396][DeviceManager.cpp:200] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET FW: 1.0.70
+[12/27 15:55:59.419756][info][9396][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[12/27 15:55:59.419764][info][9396][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[12/27 15:55:59.422693][info][9396][ObLibuvcDevicePort.cpp:87] uvc_close done.
+[12/27 15:55:59.422696][info][9396][ObLibuvcDevicePort.cpp:88] ~ObLibuvcDevicePort done
+[12/27 15:55:59.423968][info][9396][G305Device.cpp:648] UVCAutoRebootOnFault=true for device: Gemini 305
+[12/27 15:55:59.481140][info][9396][DeviceBase.cpp:840] key: AppSlot,value:1
+[12/27 15:55:59.481145][info][9396][DeviceBase.cpp:840] key: HwType,value:S1
+[12/27 15:55:59.481145][info][9396][DeviceBase.cpp:840] key: HwVer,value:V1.3
+[12/27 15:55:59.481146][info][9396][DeviceBase.cpp:840] key: IspFwVer,value:20260424
+[12/27 15:55:59.481146][info][9396][DeviceBase.cpp:840] key: IspNeedVer,value:20250920
+[12/27 15:55:59.481147][info][9396][DeviceBase.cpp:840] key: PresetVer,value:0.0.9
+[12/27 15:55:59.672515][info][9396][DeviceManager.cpp:200] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET FW: 1.0.70
+[12/27 15:56:33.794098][info][9636][HostTimestampProvider.cpp:36] Update clock type to: realtime(0)
+[12/27 15:56:33.870544][info][9636][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[12/27 15:56:33.870558][info][9636][DeviceManager.cpp:25] Current found device(s): (1)
+[12/27 15:56:33.870561][info][9636][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 15:56:33.870564][info][9636][DeviceManager.cpp:488] Enable net device enumeration: true
+[12/27 15:56:34.875069][info][9636][DeviceManager.cpp:25] Current device(s) list: (1)
+[12/27 15:56:34.875087][info][9636][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 15:56:34.876900][info][9636][G305Device.cpp:648] UVCAutoRebootOnFault=true for device: Gemini 305
+[12/27 15:56:34.884736][info][9636][DeviceBase.cpp:840] key: AppSlot,value:1
+[12/27 15:56:34.884745][info][9636][DeviceBase.cpp:840] key: HwType,value:S1
+[12/27 15:56:34.884747][info][9636][DeviceBase.cpp:840] key: HwVer,value:V1.3
+[12/27 15:56:34.884748][info][9636][DeviceBase.cpp:840] key: IspFwVer,value:20260424
+[12/27 15:56:34.884749][info][9636][DeviceBase.cpp:840] key: IspNeedVer,value:20250920
+[12/27 15:56:34.884749][info][9636][DeviceBase.cpp:840] key: PresetVer,value:0.0.9
+[12/27 15:56:35.084912][info][9636][DeviceManager.cpp:200] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET FW: 1.0.70
+[12/27 15:56:35.084954][info][9636][Pipeline.cpp:61] [CV27864000ET] Pipeline created with device: {name: Gemini 305, sn: CV27864000ET}, @0x55612B0D8170
+[12/27 15:56:35.238011][info][9636][Pipeline.cpp:271] [CV27864000ET] Check and set config done!
+[12/27 15:56:35.238016][info][9636][Pipeline.cpp:309] [CV27864000ET] Try to start streams!
+[12/27 15:56:35.238020][info][9636][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 15:56:35.238028][info][9636][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Color
+[12/27 15:56:35.238029][info][9636][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 15:56:35.240199][info][9636][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Depth, format: Y16, width: 848, height: 530, fps: 30}
+[12/27 15:56:35.260506][info][9636][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Depth
+[12/27 15:56:35.260516][info][9636][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Depth, format: Z16, width: 848, height: 530, fps: 30}
+[12/27 15:56:35.289657][info][9636][Pipeline.cpp:336] [CV27864000ET] Start streams done!
+[12/27 15:56:35.289661][info][9636][Pipeline.cpp:293] [CV27864000ET] Pipeline start done!
+[12/27 15:56:36.340957][warning][9636][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000
+[12/27 15:56:36.583377][error][9642][ObLibuvcDevicePort.cpp:152] UVC transfer queue exhausted while stream is running usb_path=4-2-3.4
+[12/27 15:56:36.639404][error][9642][ObLibuvcDevicePort.cpp:152] UVC transfer queue exhausted while stream is running usb_path=4-2-3.0
+[12/27 15:56:39.357139][warning][9636][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**3 logs in 3016ms**]
+[12/27 15:56:45.415087][warning][9636][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**6 logs in 6057ms**]
+[12/27 15:56:57.441726][warning][9636][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**12 logs in 12026ms**]
+[12/27 15:57:27.380631][info][9824][HostTimestampProvider.cpp:36] Update clock type to: realtime(0)
+[12/27 15:57:27.459436][info][9824][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[12/27 15:57:27.459452][info][9824][DeviceManager.cpp:25] Current found device(s): (1)
+[12/27 15:57:27.459455][info][9824][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 15:57:27.459458][info][9824][DeviceManager.cpp:488] Enable net device enumeration: true
+[12/27 15:57:28.465496][info][9824][DeviceManager.cpp:25] Current device(s) list: (1)
+[12/27 15:57:28.465526][info][9824][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 15:57:28.467634][info][9824][G305Device.cpp:648] UVCAutoRebootOnFault=true for device: Gemini 305
+[12/27 15:57:28.474929][info][9824][DeviceBase.cpp:840] key: AppSlot,value:1
+[12/27 15:57:28.474937][info][9824][DeviceBase.cpp:840] key: HwType,value:S1
+[12/27 15:57:28.474939][info][9824][DeviceBase.cpp:840] key: HwVer,value:V1.3
+[12/27 15:57:28.474940][info][9824][DeviceBase.cpp:840] key: IspFwVer,value:20260424
+[12/27 15:57:28.474941][info][9824][DeviceBase.cpp:840] key: IspNeedVer,value:20250920
+[12/27 15:57:28.474942][info][9824][DeviceBase.cpp:840] key: PresetVer,value:0.0.9
+[12/27 15:57:28.676429][info][9824][DeviceManager.cpp:200] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET FW: 1.0.70
+[12/27 15:57:28.676470][info][9824][Pipeline.cpp:61] [CV27864000ET] Pipeline created with device: {name: Gemini 305, sn: CV27864000ET}, @0x5F3DB5F38150
+[12/27 15:57:28.695856][info][9824][Pipeline.cpp:271] [CV27864000ET] Check and set config done!
+[12/27 15:57:28.697618][info][9824][Pipeline.cpp:309] [CV27864000ET] Try to start streams!
+[12/27 15:57:28.697642][info][9824][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 15:57:28.697660][info][9824][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Color
+[12/27 15:57:28.697665][info][9824][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 15:57:28.700104][info][9824][Pipeline.cpp:336] [CV27864000ET] Start streams done!
+[12/27 15:57:28.700108][info][9824][Pipeline.cpp:293] [CV27864000ET] Pipeline start done!
+[12/27 15:57:29.399548][error][9833][ObLibuvcDevicePort.cpp:152] UVC transfer queue exhausted while stream is running usb_path=4-2-3.4
+[12/27 15:57:29.772186][warning][9824][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000
+[12/27 15:57:32.785241][warning][9824][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**3 logs in 3013ms**]
+[12/27 15:57:38.799293][warning][9824][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**6 logs in 6014ms**]
+[12/27 16:00:09.919598][info][10150][HostTimestampProvider.cpp:36] Update clock type to: realtime(0)
+[12/27 16:00:09.998185][info][10150][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[12/27 16:00:09.998198][info][10150][DeviceManager.cpp:25] Current found device(s): (1)
+[12/27 16:00:09.998199][info][10150][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 16:00:09.998201][info][10150][DeviceManager.cpp:488] Enable net device enumeration: true
+[12/27 16:00:11.002679][info][10150][DeviceManager.cpp:25] Current device(s) list: (1)
+[12/27 16:00:11.002694][info][10150][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 16:00:11.003834][info][10150][G305Device.cpp:648] UVCAutoRebootOnFault=true for device: Gemini 305
+[12/27 16:00:11.010729][info][10150][DeviceBase.cpp:840] key: AppSlot,value:1
+[12/27 16:00:11.010733][info][10150][DeviceBase.cpp:840] key: HwType,value:S1
+[12/27 16:00:11.010734][info][10150][DeviceBase.cpp:840] key: HwVer,value:V1.3
+[12/27 16:00:11.010734][info][10150][DeviceBase.cpp:840] key: IspFwVer,value:20260424
+[12/27 16:00:11.010735][info][10150][DeviceBase.cpp:840] key: IspNeedVer,value:20250920
+[12/27 16:00:11.010735][info][10150][DeviceBase.cpp:840] key: PresetVer,value:0.0.9
+[12/27 16:00:11.203743][info][10150][DeviceManager.cpp:200] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET FW: 1.0.70
+[12/27 16:00:11.203758][info][10150][Pipeline.cpp:61] [CV27864000ET] Pipeline created with device: {name: Gemini 305, sn: CV27864000ET}, @0x55FD0471D170
+[12/27 16:00:11.308040][info][10150][Pipeline.cpp:271] [CV27864000ET] Check and set config done!
+[12/27 16:00:11.308049][info][10150][Pipeline.cpp:309] [CV27864000ET] Try to start streams!
+[12/27 16:00:11.308054][info][10150][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 16:00:11.308062][info][10150][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Color
+[12/27 16:00:11.308064][info][10150][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 16:00:11.309870][info][10150][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Depth, format: Y16, width: 848, height: 530, fps: 30}
+[12/27 16:00:11.330324][info][10150][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Depth
+[12/27 16:00:11.330336][info][10150][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Depth, format: Z16, width: 848, height: 530, fps: 30}
+[12/27 16:00:11.359470][info][10150][Pipeline.cpp:336] [CV27864000ET] Start streams done!
+[12/27 16:00:11.359473][info][10150][Pipeline.cpp:293] [CV27864000ET] Pipeline start done!
+[12/27 16:00:12.392958][warning][10150][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000
+[12/27 16:00:12.653359][error][10162][ObLibuvcDevicePort.cpp:152] UVC transfer queue exhausted while stream is running usb_path=4-2-3.4
+[12/27 16:00:12.709318][error][10162][ObLibuvcDevicePort.cpp:152] UVC transfer queue exhausted while stream is running usb_path=4-2-3.0
+[12/27 16:00:15.402707][warning][10150][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**3 logs in 3009ms**]
+[12/27 16:00:21.418132][warning][10150][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**6 logs in 6015ms**]
+[12/27 16:01:11.651207][info][10585][HostTimestampProvider.cpp:36] Update clock type to: realtime(0)
+[12/27 16:01:11.726577][info][10585][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[12/27 16:01:11.726596][info][10585][DeviceManager.cpp:25] Current found device(s): (1)
+[12/27 16:01:11.726599][info][10585][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 16:01:11.726602][info][10585][DeviceManager.cpp:488] Enable net device enumeration: true
+[12/27 16:01:12.731092][info][10585][DeviceManager.cpp:25] Current device(s) list: (1)
+[12/27 16:01:12.731112][info][10585][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 16:01:12.732725][info][10585][G305Device.cpp:648] UVCAutoRebootOnFault=true for device: Gemini 305
+[12/27 16:01:12.738857][info][10585][DeviceBase.cpp:840] key: AppSlot,value:1
+[12/27 16:01:12.738870][info][10585][DeviceBase.cpp:840] key: HwType,value:S1
+[12/27 16:01:12.738872][info][10585][DeviceBase.cpp:840] key: HwVer,value:V1.3
+[12/27 16:01:12.738873][info][10585][DeviceBase.cpp:840] key: IspFwVer,value:20260424
+[12/27 16:01:12.738874][info][10585][DeviceBase.cpp:840] key: IspNeedVer,value:20250920
+[12/27 16:01:12.738876][info][10585][DeviceBase.cpp:840] key: PresetVer,value:0.0.9
+[12/27 16:01:12.933221][info][10585][DeviceManager.cpp:200] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET FW: 1.0.70
+[12/27 16:01:12.933248][info][10585][Pipeline.cpp:61] [CV27864000ET] Pipeline created with device: {name: Gemini 305, sn: CV27864000ET}, @0x61462998C140
+[12/27 16:01:13.052124][info][10585][Pipeline.cpp:271] [CV27864000ET] Check and set config done!
+[12/27 16:01:13.052146][info][10585][Pipeline.cpp:309] [CV27864000ET] Try to start streams!
+[12/27 16:01:13.052154][info][10585][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 16:01:13.052168][info][10585][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Color
+[12/27 16:01:13.052171][info][10585][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 16:01:13.054454][info][10585][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Depth, format: Y16, width: 848, height: 530, fps: 30}
+[12/27 16:01:13.069336][info][10585][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Depth
+[12/27 16:01:13.069353][info][10585][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Depth, format: Z16, width: 848, height: 530, fps: 30}
+[12/27 16:01:13.070963][info][10585][Pipeline.cpp:336] [CV27864000ET] Start streams done!
+[12/27 16:01:13.070966][info][10585][Pipeline.cpp:293] [CV27864000ET] Pipeline start done!
+[12/27 16:01:13.608931][info][10650][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STARTING to STREAMING@Depth
+[12/27 16:01:13.672715][info][10648][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STARTING to STREAMING@Color
+[12/27 16:01:18.637044][info][10650][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.236723fps
+[12/27 16:01:18.637497][info][10682][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.254776fps
+[12/27 16:01:18.702358][info][10648][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.218687fps
+[12/27 16:01:18.702401][info][10684][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.224697fps
+[12/27 16:01:22.390684][info][10711][DeviceManager.cpp:354] Device changed! removed: 1, added: 0
+[12/27 16:01:22.390715][warning][10711][DeviceBase.cpp:230] Device is deactivated or disconnected while there are still sensors streaming!
+[12/27 16:01:22.390820][info][10711][DeviceManager.cpp:25] Removed device(s) list: (1)
+[12/27 16:01:22.390822][info][10711][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 16:01:22.390825][info][10711][DeviceManager.cpp:25] Current device(s) list: (0)
+[12/27 16:01:22.390874][error][10591][ObLibuvcDevicePort.cpp:152] UVC transfer queue exhausted while stream is running usb_path=4-2-4.0
+[12/27 16:01:22.391096][error][10591][ObLibuvcDevicePort.cpp:152] UVC transfer queue exhausted while stream is running usb_path=4-2-4.4
+[12/27 16:01:22.909246][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:23.034041][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:23.134232][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:23.234401][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:23.271064][warning][10585][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000
+[12/27 16:01:23.335045][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:23.435217][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:24.435387][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:24.535556][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:24.635723][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:24.735874][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:24.836026][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:24.936289][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:25.936418][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:26.036581][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:26.136723][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:26.236923][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:26.277503][warning][10585][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**3 logs in 3006ms**]
+[12/27 16:01:26.337119][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:26.437280][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:27.437804][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:27.538041][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:27.638217][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:27.738333][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:27.838480][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:27.938604][warning][10637][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:01:36.240597][info][10843][HostTimestampProvider.cpp:36] Update clock type to: realtime(0)
+[12/27 16:01:36.241657][info][10843][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[12/27 16:01:36.241665][info][10843][DeviceManager.cpp:25] Current found device(s): (1)
+[12/27 16:01:36.241667][info][10843][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 16:01:36.241668][info][10843][DeviceManager.cpp:488] Enable net device enumeration: true
+[12/27 16:01:37.246324][info][10843][DeviceManager.cpp:25] Current device(s) list: (1)
+[12/27 16:01:37.246342][info][10843][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 16:01:37.248829][info][10843][G305Device.cpp:648] UVCAutoRebootOnFault=true for device: Gemini 305
+[12/27 16:01:37.255040][info][10843][DeviceBase.cpp:840] key: AppSlot,value:1
+[12/27 16:01:37.255047][info][10843][DeviceBase.cpp:840] key: HwType,value:S1
+[12/27 16:01:37.255048][info][10843][DeviceBase.cpp:840] key: HwVer,value:V1.3
+[12/27 16:01:37.255048][info][10843][DeviceBase.cpp:840] key: IspFwVer,value:20260424
+[12/27 16:01:37.255049][info][10843][DeviceBase.cpp:840] key: IspNeedVer,value:20250920
+[12/27 16:01:37.255049][info][10843][DeviceBase.cpp:840] key: PresetVer,value:0.0.9
+[12/27 16:01:37.449019][info][10843][DeviceManager.cpp:200] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET FW: 1.0.70
+[12/27 16:01:37.449047][info][10843][Pipeline.cpp:61] [CV27864000ET] Pipeline created with device: {name: Gemini 305, sn: CV27864000ET}, @0x5C278AE96140
+[12/27 16:01:37.562485][info][10843][Pipeline.cpp:271] [CV27864000ET] Check and set config done!
+[12/27 16:01:37.562495][info][10843][Pipeline.cpp:309] [CV27864000ET] Try to start streams!
+[12/27 16:01:37.562502][info][10843][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 16:01:37.562514][info][10843][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Color
+[12/27 16:01:37.562517][info][10843][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 16:01:37.564800][info][10843][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Depth, format: Y16, width: 848, height: 530, fps: 30}
+[12/27 16:01:37.584872][info][10843][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Depth
+[12/27 16:01:37.584884][info][10843][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Depth, format: Z16, width: 848, height: 530, fps: 30}
+[12/27 16:01:37.586969][info][10843][Pipeline.cpp:336] [CV27864000ET] Start streams done!
+[12/27 16:01:37.586973][info][10843][Pipeline.cpp:293] [CV27864000ET] Pipeline start done!
+[12/27 16:01:37.991093][info][10907][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STARTING to STREAMING@Depth
+[12/27 16:01:38.223419][info][10905][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STARTING to STREAMING@Color
+[12/27 16:01:43.020984][info][10907][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.224697fps
+[12/27 16:01:43.021351][info][10928][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.242737fps
+[12/27 16:01:43.252862][info][10905][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.224697fps
+[12/27 16:01:43.253137][info][10935][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.224697fps
+[12/27 16:01:46.777906][info][10991][HostTimestampProvider.cpp:36] Update clock type to: realtime(0)
+[12/27 16:01:46.854477][info][10991][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[12/27 16:01:46.854494][info][10991][DeviceManager.cpp:25] Current found device(s): (1)
+[12/27 16:01:46.854496][info][10991][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 16:01:46.854499][info][10991][DeviceManager.cpp:488] Enable net device enumeration: true
+[12/27 16:01:47.859152][info][10991][DeviceManager.cpp:25] Current device(s) list: (1)
+[12/27 16:01:47.859173][info][10991][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 16:01:47.860701][info][10991][G305Device.cpp:648] UVCAutoRebootOnFault=true for device: Gemini 305
+[12/27 16:01:47.867880][info][10991][DeviceBase.cpp:840] key: AppSlot,value:1
+[12/27 16:01:47.867888][info][10991][DeviceBase.cpp:840] key: HwType,value:S1
+[12/27 16:01:47.867889][info][10991][DeviceBase.cpp:840] key: HwVer,value:V1.3
+[12/27 16:01:47.867890][info][10991][DeviceBase.cpp:840] key: IspFwVer,value:20260424
+[12/27 16:01:47.867891][info][10991][DeviceBase.cpp:840] key: IspNeedVer,value:20250920
+[12/27 16:01:47.867892][info][10991][DeviceBase.cpp:840] key: PresetVer,value:0.0.9
+[12/27 16:01:48.067120][info][10991][DeviceManager.cpp:200] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET FW: 1.0.70
+[12/27 16:01:48.067152][info][10991][Pipeline.cpp:61] [CV27864000ET] Pipeline created with device: {name: Gemini 305, sn: CV27864000ET}, @0x564463EDD170
+[12/27 16:01:48.212263][info][10991][Pipeline.cpp:271] [CV27864000ET] Check and set config done!
+[12/27 16:01:48.212270][info][10991][Pipeline.cpp:309] [CV27864000ET] Try to start streams!
+[12/27 16:01:48.212275][info][10991][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 16:01:48.212283][info][10991][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Color
+[12/27 16:01:48.212284][info][10991][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 16:01:48.214678][info][10991][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Depth, format: Y16, width: 848, height: 530, fps: 30}
+[12/27 16:01:48.216109][info][10991][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Depth
+[12/27 16:01:48.216119][info][10991][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Depth, format: Z16, width: 848, height: 530, fps: 30}
+[12/27 16:01:48.217366][info][10991][Pipeline.cpp:336] [CV27864000ET] Start streams done!
+[12/27 16:01:48.217368][info][10991][Pipeline.cpp:293] [CV27864000ET] Pipeline start done!
+[12/27 16:01:49.249311][warning][10991][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000
+[12/27 16:01:52.265119][warning][10991][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**3 logs in 3015ms**]
+[12/27 16:02:27.887179][info][11274][HostTimestampProvider.cpp:36] Update clock type to: realtime(0)
+[12/27 16:02:27.963689][info][11274][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[12/27 16:02:27.963703][info][11274][DeviceManager.cpp:25] Current found device(s): (1)
+[12/27 16:02:27.963704][info][11274][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 16:02:27.963706][info][11274][DeviceManager.cpp:488] Enable net device enumeration: true
+[12/27 16:02:28.967682][info][11274][DeviceManager.cpp:25] Current device(s) list: (1)
+[12/27 16:02:28.967699][info][11274][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 16:02:28.968856][info][11274][G305Device.cpp:648] UVCAutoRebootOnFault=true for device: Gemini 305
+[12/27 16:02:28.975027][info][11274][DeviceBase.cpp:840] key: AppSlot,value:1
+[12/27 16:02:28.975035][info][11274][DeviceBase.cpp:840] key: HwType,value:S1
+[12/27 16:02:28.975036][info][11274][DeviceBase.cpp:840] key: HwVer,value:V1.3
+[12/27 16:02:28.975036][info][11274][DeviceBase.cpp:840] key: IspFwVer,value:20260424
+[12/27 16:02:28.975037][info][11274][DeviceBase.cpp:840] key: IspNeedVer,value:20250920
+[12/27 16:02:28.975037][info][11274][DeviceBase.cpp:840] key: PresetVer,value:0.0.9
+[12/27 16:02:29.168230][info][11274][DeviceManager.cpp:200] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET FW: 1.0.70
+[12/27 16:02:29.168264][info][11274][Pipeline.cpp:61] [CV27864000ET] Pipeline created with device: {name: Gemini 305, sn: CV27864000ET}, @0x5E289E703140
+[12/27 16:02:29.278132][info][11274][Pipeline.cpp:271] [CV27864000ET] Check and set config done!
+[12/27 16:02:29.278136][info][11274][Pipeline.cpp:309] [CV27864000ET] Try to start streams!
+[12/27 16:02:29.278139][info][11274][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 16:02:29.278144][info][11274][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Color
+[12/27 16:02:29.278146][info][11274][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 16:02:29.280033][info][11274][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Depth, format: Y16, width: 848, height: 530, fps: 30}
+[12/27 16:02:29.295890][info][11274][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Depth
+[12/27 16:02:29.295903][info][11274][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Depth, format: Z16, width: 848, height: 530, fps: 30}
+[12/27 16:02:29.297908][info][11274][Pipeline.cpp:336] [CV27864000ET] Start streams done!
+[12/27 16:02:29.297910][info][11274][Pipeline.cpp:293] [CV27864000ET] Pipeline start done!
+[12/27 16:02:29.885867][info][11346][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STARTING to STREAMING@Depth
+[12/27 16:02:29.950061][info][11344][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STARTING to STREAMING@Color
+[12/27 16:07:56.731742][info][11959][HostTimestampProvider.cpp:36] Update clock type to: realtime(0)
+[12/27 16:07:56.807656][info][11959][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[12/27 16:07:56.807669][info][11959][DeviceManager.cpp:25] Current found device(s): (1)
+[12/27 16:07:56.807670][info][11959][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 16:07:56.807672][info][11959][DeviceManager.cpp:488] Enable net device enumeration: true
+[12/27 16:07:57.812170][info][11959][DeviceManager.cpp:25] Current device(s) list: (1)
+[12/27 16:07:57.812184][info][11959][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 16:07:57.813101][info][11959][G305Device.cpp:648] UVCAutoRebootOnFault=true for device: Gemini 305
+[12/27 16:07:57.819729][info][11959][DeviceBase.cpp:840] key: AppSlot,value:1
+[12/27 16:07:57.819733][info][11959][DeviceBase.cpp:840] key: HwType,value:S1
+[12/27 16:07:57.819733][info][11959][DeviceBase.cpp:840] key: HwVer,value:V1.3
+[12/27 16:07:57.819734][info][11959][DeviceBase.cpp:840] key: IspFwVer,value:20260424
+[12/27 16:07:57.819734][info][11959][DeviceBase.cpp:840] key: IspNeedVer,value:20250920
+[12/27 16:07:57.819734][info][11959][DeviceBase.cpp:840] key: PresetVer,value:0.0.9
+[12/27 16:07:58.012971][info][11959][DeviceManager.cpp:200] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET FW: 1.0.70
+[12/27 16:07:58.012989][info][11959][Pipeline.cpp:61] [CV27864000ET] Pipeline created with device: {name: Gemini 305, sn: CV27864000ET}, @0x60D74F698170
+[12/27 16:07:58.125429][info][11959][Pipeline.cpp:271] [CV27864000ET] Check and set config done!
+[12/27 16:07:58.125439][info][11959][Pipeline.cpp:309] [CV27864000ET] Try to start streams!
+[12/27 16:07:58.125446][info][11959][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 16:07:58.125459][info][11959][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Color
+[12/27 16:07:58.125462][info][11959][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 16:07:58.127983][info][11959][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Depth, format: Y16, width: 848, height: 530, fps: 30}
+[12/27 16:07:58.130504][info][11959][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Depth
+[12/27 16:07:58.130517][info][11959][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Depth, format: Z16, width: 848, height: 530, fps: 30}
+[12/27 16:07:58.131673][info][11959][Pipeline.cpp:336] [CV27864000ET] Start streams done!
+[12/27 16:07:58.131674][info][11959][Pipeline.cpp:293] [CV27864000ET] Pipeline start done!
+[12/27 16:07:59.164098][warning][11959][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000
+[12/27 16:08:01.908765][info][12055][DeviceManager.cpp:354] Device changed! removed: 1, added: 0
+[12/27 16:08:01.908777][error][11968][ObLibuvcDevicePort.cpp:152] UVC transfer queue exhausted while stream is running usb_path=4-2-6.0
+[12/27 16:08:01.908808][warning][12055][DeviceBase.cpp:230] Device is deactivated or disconnected while there are still sensors streaming!
+[12/27 16:08:01.908938][error][11968][ObLibuvcDevicePort.cpp:152] UVC transfer queue exhausted while stream is running usb_path=4-2-6.4
+[12/27 16:08:01.908947][info][12055][DeviceManager.cpp:25] Removed device(s) list: (1)
+[12/27 16:08:01.908949][info][12055][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 16:08:01.908952][info][12055][DeviceManager.cpp:25] Current device(s) list: (0)
+[12/27 16:08:01.981831][warning][12005][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:08:02.081997][warning][12005][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:08:02.173889][warning][11959][Pipeline.cpp:378] [CV27864000ET] Wait for frame timeout, you can try to increase the wait time! current timeout=1000 [**3 logs in 3009ms**]
+[12/27 16:08:02.182141][warning][12005][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:08:02.282295][warning][12005][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:08:02.382450][warning][12005][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:08:02.482560][warning][12005][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:08:03.482688][warning][12005][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:08:03.582835][warning][12005][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:08:03.683031][warning][12005][ObException.cpp:26] A recoverable_exception has occurred!
+ - where: DeviceBase.cpp(404)
+ - msg: Device is deactivated/disconnected! DeviceComponentId:0
+ - type: WRONG_API_CALL_SEQUENCE
+ - status: 108
+[12/27 16:08:09.629741][info][12108][HostTimestampProvider.cpp:36] Update clock type to: realtime(0)
+[12/27 16:08:09.629978][info][12108][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[12/27 16:08:09.629983][info][12108][DeviceManager.cpp:25] Current found device(s): (0)
+[12/27 16:08:09.629984][info][12108][DeviceManager.cpp:488] Enable net device enumeration: true
+[12/27 16:08:10.635388][info][12108][DeviceManager.cpp:25] Current device(s) list: (0)
+[12/27 16:08:10.635417][warning][12108][ObException.cpp:32] A unrecoverable_exception has occurred!
+ - where: Pipeline.cpp(22)
+ - msg: No device found
+ - type: CAMERA_DISCONNECTED
+ - status: 112
+[12/27 16:08:20.989814][info][12248][HostTimestampProvider.cpp:36] Update clock type to: realtime(0)
+[12/27 16:08:20.991117][info][12248][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[12/27 16:08:20.991124][info][12248][DeviceManager.cpp:25] Current found device(s): (1)
+[12/27 16:08:20.991126][info][12248][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 16:08:20.991128][info][12248][DeviceManager.cpp:488] Enable net device enumeration: true
+[12/27 16:08:21.995888][info][12248][DeviceManager.cpp:25] Current device(s) list: (1)
+[12/27 16:08:21.995915][info][12248][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/27 16:08:21.998166][info][12248][G305Device.cpp:648] UVCAutoRebootOnFault=true for device: Gemini 305
+[12/27 16:08:22.004475][info][12248][DeviceBase.cpp:840] key: AppSlot,value:1
+[12/27 16:08:22.004490][info][12248][DeviceBase.cpp:840] key: HwType,value:S1
+[12/27 16:08:22.004491][info][12248][DeviceBase.cpp:840] key: HwVer,value:V1.3
+[12/27 16:08:22.004492][info][12248][DeviceBase.cpp:840] key: IspFwVer,value:20260424
+[12/27 16:08:22.004493][info][12248][DeviceBase.cpp:840] key: IspNeedVer,value:20250920
+[12/27 16:08:22.004494][info][12248][DeviceBase.cpp:840] key: PresetVer,value:0.0.9
+[12/27 16:08:22.201697][info][12248][DeviceManager.cpp:200] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET FW: 1.0.70
+[12/27 16:08:22.201725][info][12248][Pipeline.cpp:61] [CV27864000ET] Pipeline created with device: {name: Gemini 305, sn: CV27864000ET}, @0x57E5D4C47140
+[12/27 16:08:22.334703][info][12248][Pipeline.cpp:271] [CV27864000ET] Check and set config done!
+[12/27 16:08:22.334711][info][12248][Pipeline.cpp:309] [CV27864000ET] Try to start streams!
+[12/27 16:08:22.334715][info][12248][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 16:08:22.334724][info][12248][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Color
+[12/27 16:08:22.334725][info][12248][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/27 16:08:22.336782][info][12248][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Depth, format: Y16, width: 848, height: 530, fps: 30}
+[12/27 16:08:22.352159][info][12248][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Depth
+[12/27 16:08:22.352170][info][12248][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Depth, format: Z16, width: 848, height: 530, fps: 30}
+[12/27 16:08:22.353524][info][12248][Pipeline.cpp:336] [CV27864000ET] Start streams done!
+[12/27 16:08:22.353526][info][12248][Pipeline.cpp:293] [CV27864000ET] Pipeline start done!
+[12/27 16:08:22.880173][info][12309][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STARTING to STREAMING@Depth
+[12/27 16:08:22.945446][info][12305][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STARTING to STREAMING@Color
+[12/27 16:08:27.909675][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.224697fps
+[12/27 16:08:27.909971][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.248756fps
+[12/27 16:08:27.974865][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.218687fps
+[12/27 16:08:27.974906][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.224697fps
+[12/27 16:08:32.939299][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:08:32.939653][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:08:33.004893][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:08:33.004950][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:08:37.969278][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:08:37.969615][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:08:38.034544][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:08:38.034640][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:08:42.998937][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:08:42.999215][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:08:43.064272][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:08:43.064465][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:08:48.029071][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:08:48.029323][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:08:48.094170][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:08:48.094252][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:08:53.058443][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:08:53.058764][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:08:53.123925][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:08:53.124118][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:08:58.088233][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:08:58.088519][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:08:58.153744][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:08:58.153853][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:09:03.117985][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:09:03.118301][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:09:03.183683][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:09:03.183734][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:09:08.147735][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:09:08.147987][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:09:08.213201][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:09:08.213296][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:09:13.177575][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:09:13.177911][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:09:13.243094][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:09:13.243295][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:09:18.207361][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:09:18.207661][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:09:18.272776][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:09:18.272821][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:09:23.237153][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:09:23.237396][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:09:23.302601][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:09:23.302716][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:09:28.266891][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:09:28.267180][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:09:28.332406][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:09:28.332551][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:09:33.297140][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:09:33.297614][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:09:33.363316][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.013912fps
+[12/27 16:09:33.363367][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.013912fps
+[12/27 16:09:38.326810][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:09:38.327202][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:09:38.392373][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:09:38.392463][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:09:43.356270][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:09:43.356590][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:09:43.421949][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:09:43.422069][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:09:48.386187][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:09:48.386450][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:09:48.451553][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:09:48.451803][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:09:53.415943][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:09:53.416330][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:09:53.481306][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:09:53.481353][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:09:58.445622][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:09:58.445916][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:09:58.511200][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:09:58.511288][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:10:03.475463][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:10:03.476055][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:10:03.541060][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:10:03.541223][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:10:08.505312][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:10:08.505589][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:10:08.570652][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:10:08.570788][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:10:13.534953][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:10:13.535175][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:10:13.600585][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:10:13.600631][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:10:18.565277][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:10:18.565525][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:10:18.630292][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:10:18.630398][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:10:23.594823][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:10:23.595231][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:10:23.660044][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:10:23.660261][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:10:28.624397][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:10:28.624640][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:10:28.689823][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:10:28.689862][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:10:33.654226][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:10:33.654528][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:10:33.719692][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:10:33.719758][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:10:38.683958][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:10:38.684203][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:10:38.749426][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:10:38.749477][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:10:43.713780][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:10:43.714079][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:10:43.779346][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:10:43.779392][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:10:48.743639][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:10:48.744179][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:10:48.809090][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:10:48.809216][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:10:53.774298][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:10:53.774571][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:10:53.838873][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:10:53.838923][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:10:58.803314][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:10:58.803550][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:10:58.868559][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:10:58.868800][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:11:03.833009][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:11:03.833264][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:11:03.898490][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:11:03.898667][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:11:08.862851][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:11:08.863407][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:11:08.928791][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:11:08.928866][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:11:13.892479][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:11:13.892741][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:11:13.958051][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:11:13.958189][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:11:18.922275][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:11:18.922542][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:11:18.987850][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:11:18.987943][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:11:23.952065][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:11:23.952328][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:11:24.017658][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:11:24.017870][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:11:28.981828][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:11:28.982123][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:11:29.047295][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:11:29.047376][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:11:34.011665][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:11:34.011977][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:11:34.078591][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.013912fps
+[12/27 16:11:34.078693][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.013912fps
+[12/27 16:11:39.041452][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:11:39.041851][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:11:39.107089][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:11:39.107184][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:11:44.071336][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:11:44.071594][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:11:44.136678][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:11:44.136740][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:11:49.101091][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:11:49.101323][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:11:49.166815][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:11:49.166858][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:11:54.130792][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:11:54.131122][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:11:54.196419][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:11:54.196486][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:11:59.160632][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:11:59.160982][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:11:59.226450][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:11:59.226620][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:12:04.190544][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:12:04.190774][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:12:04.256121][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:12:04.256278][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:12:09.220270][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:12:09.220916][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:12:09.285677][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:12:09.285762][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:12:14.250108][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:12:14.250328][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:12:14.315610][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:12:14.315905][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:12:19.279960][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:12:19.280783][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:12:19.345377][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:12:19.345425][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:12:24.309637][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:12:24.309913][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:12:24.375173][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:12:24.375238][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:12:29.341288][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.013912fps
+[12/27 16:12:29.341532][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.007948fps
+[12/27 16:12:29.404907][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:12:29.405106][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:12:34.369376][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.031822fps
+[12/27 16:12:34.369645][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.037796fps
+[12/27 16:12:34.434673][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:12:34.434771][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:12:39.398999][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:12:39.399329][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:12:39.464466][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:12:39.464515][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:12:44.428931][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:12:44.429278][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:12:44.494295][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:12:44.494346][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:12:49.458584][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:12:49.458788][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:12:49.524129][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:12:49.524297][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:12:54.488385][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:12:54.488635][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:12:54.553815][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:12:54.553863][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:12:59.518231][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:12:59.518897][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:12:59.583715][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:12:59.583857][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:13:04.547959][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:13:04.548251][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:13:04.613642][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:13:04.613933][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:13:09.577919][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:13:09.578289][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:13:09.643349][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:13:09.643453][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:13:14.607782][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:13:14.608200][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:13:14.673382][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:13:14.673483][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:13:19.637401][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:13:19.637695][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:13:19.702814][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:13:19.702952][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:13:24.667232][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:13:24.667444][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:13:24.732706][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:13:24.732871][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:13:29.696930][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:13:29.697260][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:13:29.762384][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:13:29.762475][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:13:34.726843][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:13:34.727083][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:13:34.792135][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:13:34.792333][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:13:39.756478][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:13:39.756666][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:13:39.822014][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:13:39.822247][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:13:44.786295][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:13:44.786753][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:13:44.851872][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:13:44.851912][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:13:49.816022][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:13:49.816192][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:13:49.881661][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:13:49.881762][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:13:54.845876][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:13:54.846165][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:13:54.911428][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:13:54.911538][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:13:59.875646][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:13:59.876072][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:13:59.941282][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:13:59.941513][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:14:04.906432][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.013912fps
+[12/27 16:14:04.906692][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:14:04.970896][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:14:04.970976][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:14:09.936351][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:14:09.936659][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:14:10.000704][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:14:10.000803][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:14:14.965112][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.031822fps
+[12/27 16:14:14.965513][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.031822fps
+[12/27 16:14:15.030516][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:14:15.030692][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:14:19.994829][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:14:19.995088][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:14:20.060320][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:14:20.060440][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:14:25.024791][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:14:25.025047][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:14:25.090092][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:14:25.090244][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:14:30.054467][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:14:30.054705][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:14:30.120006][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:14:30.120084][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:14:35.084268][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:14:35.084640][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:14:35.149789][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:14:35.149877][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:14:40.114089][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:14:40.114385][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:14:40.179501][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:14:40.179547][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:14:45.143830][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:14:45.144170][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:14:45.209368][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:14:45.209468][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:14:50.173665][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:14:50.173901][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:14:50.239100][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:14:50.239149][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:14:55.203538][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:14:55.203781][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:14:55.268977][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:14:55.269070][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:15:00.233284][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:15:00.233560][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:15:00.298741][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:15:00.298958][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:15:05.263092][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:15:05.263469][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:15:05.328427][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:15:05.328464][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:15:10.292979][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:15:10.293253][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:15:10.358373][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:15:10.358438][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:15:15.322632][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:15:15.323046][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:15:15.388092][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:15:15.388181][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:15:20.352734][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:15:20.352988][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:15:20.418142][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:15:20.418309][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:15:25.382246][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:15:25.382578][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:15:25.449343][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.013912fps
+[12/27 16:15:25.449394][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.013912fps
+[12/27 16:15:30.412198][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:15:30.412522][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:15:30.477643][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.031822fps
+[12/27 16:15:30.477695][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.031822fps
+[12/27 16:15:35.441890][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:15:35.442148][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:15:35.507289][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:15:35.507336][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:15:40.471793][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:15:40.472005][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:15:40.537145][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:15:40.537188][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:15:45.502206][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:15:45.502435][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:15:45.566931][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:15:45.566972][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:15:50.531285][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:15:50.531654][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:15:50.596617][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:15:50.596706][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:15:55.561023][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:15:55.561284][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:15:55.627374][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:15:55.627451][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.013912fps
+[12/27 16:16:00.590773][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:16:00.591012][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:16:00.656289][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:16:00.656338][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.031822fps
+[12/27 16:16:05.620667][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:16:05.620983][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:16:05.686152][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:16:05.686322][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:16:10.650517][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:16:10.650824][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:16:10.715929][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:16:10.715975][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:16:15.680250][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:16:15.680433][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:16:15.745678][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:16:15.745760][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:16:20.710134][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:16:20.710495][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:16:20.775758][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:16:20.775828][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:16:25.739850][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:16:25.740153][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:16:25.805280][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:16:25.805410][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:16:30.769532][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:16:30.769927][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:16:30.835164][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:16:30.835257][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:16:35.799481][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:16:35.799910][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:16:35.864815][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:16:35.864866][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:16:40.829169][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:16:40.829451][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:16:40.894680][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:16:40.894722][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:16:45.859175][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:16:45.859686][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:16:45.924495][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:16:45.924542][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:16:50.888858][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:16:50.889283][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:16:50.954292][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:16:50.954381][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:16:55.918711][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:16:55.919017][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:16:55.984028][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:16:55.984118][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:17:00.948301][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:17:00.948561][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:17:01.013802][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:17:01.013960][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:17:05.978231][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:17:05.978500][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:17:06.043647][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:17:06.043809][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:17:11.007919][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:17:11.008169][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:17:11.073487][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:17:11.073581][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:17:16.037953][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:17:16.038233][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:17:16.103162][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:17:16.103206][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:17:21.067726][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:17:21.068403][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:17:21.133004][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:17:21.133100][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:17:26.097534][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:17:26.097897][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:17:26.162923][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:17:26.162969][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:17:31.127349][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:17:31.127673][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:17:31.192609][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:17:31.192660][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:17:36.157107][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:17:36.157515][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:17:36.222446][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:17:36.222494][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:17:41.186850][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:17:41.187207][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:17:41.252401][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:17:41.252471][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:17:46.216683][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:17:46.217034][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:17:46.281993][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:17:46.282166][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:17:51.246444][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:17:51.246653][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:17:51.312197][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:17:51.312494][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:17:56.276274][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:17:56.276582][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:17:56.341606][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:17:56.341696][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:18:01.305949][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:18:01.306153][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:18:01.371431][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:18:01.371482][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:18:06.335905][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:18:06.336327][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:18:06.401268][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:18:06.401415][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:18:11.365604][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:18:11.365855][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:18:11.430983][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:18:11.431028][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:18:16.395392][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:18:16.395598][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:18:16.460856][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:18:16.461013][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:18:21.425325][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:18:21.425671][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:18:21.490795][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:18:21.491058][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:18:26.455090][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:18:26.455329][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:18:26.520474][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:18:26.520572][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:18:31.484722][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:18:31.485145][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:18:31.550239][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:18:31.550287][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:18:36.514679][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:18:36.514868][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:18:36.580204][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:18:36.580267][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:18:41.544722][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:18:41.545368][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:18:41.611435][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.013912fps
+[12/27 16:18:41.611491][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.013912fps
+[12/27 16:18:46.574147][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:18:46.574495][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:18:46.639580][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.031822fps
+[12/27 16:18:46.639722][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.031822fps
+[12/27 16:18:51.604010][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:18:51.604344][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:18:51.669497][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:18:51.669625][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:18:56.633812][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:18:56.634402][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:18:56.699278][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:18:56.699367][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:19:01.663563][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:19:01.663780][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:19:01.729244][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:19:01.729348][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:19:06.693313][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:19:06.693631][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:19:06.758852][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:19:06.758925][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:19:11.723252][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:19:11.723621][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:19:11.788636][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:19:11.788676][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:19:16.753085][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:19:16.753461][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:19:16.818425][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:19:16.818512][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:19:21.782884][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:19:21.783115][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:19:21.848254][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:19:21.848344][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:19:26.812618][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:19:26.812913][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:19:26.878046][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:19:26.878142][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:19:31.842387][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:19:31.842573][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:19:31.907762][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:19:31.907836][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:19:36.872265][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:19:36.872471][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:19:36.937779][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:19:36.937873][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:19:41.901943][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:19:41.902201][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:19:41.967434][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:19:41.967528][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:19:46.931781][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:19:46.932045][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:19:46.997422][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:19:46.997627][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:19:51.961661][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:19:51.962054][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:19:52.027145][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:19:52.027339][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:19:56.991360][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:19:56.991641][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:19:57.056861][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:19:57.057144][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:20:02.021185][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:20:02.021419][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:20:02.086722][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:20:02.086771][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:20:07.050957][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:20:07.051251][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:20:07.116530][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:20:07.116625][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:20:12.080826][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:20:12.081478][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:20:12.146296][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:20:12.146461][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:20:17.110548][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:20:17.110849][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:20:17.176136][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:20:17.176216][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:20:22.140387][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:20:22.140588][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:20:22.205826][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:20:22.205929][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:20:27.170311][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:20:27.170559][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:20:27.235666][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:20:27.235742][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/27 16:20:32.199934][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/27 16:20:32.200133][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/27 16:20:32.265402][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/27 16:20:32.265446][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/27 16:20:37.229820][info][12309][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/27 16:20:37.230227][info][12330][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/27 16:20:37.295252][info][12305][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/27 16:20:37.295298][info][12333][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/28 10:26:44.604342][info][83685][HostTimestampProvider.cpp:36] Update clock type to: realtime(0)
+[12/28 10:26:44.605725][info][83685][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[12/28 10:26:44.605734][info][83685][DeviceManager.cpp:25] Current found device(s): (1)
+[12/28 10:26:44.605736][info][83685][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/28 10:26:44.605738][info][83685][DeviceManager.cpp:488] Enable net device enumeration: true
+[12/28 10:26:45.612346][info][83685][DeviceManager.cpp:25] Current device(s) list: (1)
+[12/28 10:26:45.612373][info][83685][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/28 10:26:45.614408][info][83685][G305Device.cpp:648] UVCAutoRebootOnFault=true for device: Gemini 305
+[12/28 10:26:45.620551][info][83685][DeviceBase.cpp:840] key: AppSlot,value:1
+[12/28 10:26:45.620559][info][83685][DeviceBase.cpp:840] key: HwType,value:S1
+[12/28 10:26:45.620561][info][83685][DeviceBase.cpp:840] key: HwVer,value:V1.3
+[12/28 10:26:45.620562][info][83685][DeviceBase.cpp:840] key: IspFwVer,value:20260424
+[12/28 10:26:45.620563][info][83685][DeviceBase.cpp:840] key: IspNeedVer,value:20250920
+[12/28 10:26:45.620565][info][83685][DeviceBase.cpp:840] key: PresetVer,value:0.0.9
+[12/28 10:26:45.817075][info][83685][DeviceManager.cpp:200] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET FW: 1.0.70
+[12/28 10:26:45.817091][info][83685][Pipeline.cpp:61] [CV27864000ET] Pipeline created with device: {name: Gemini 305, sn: CV27864000ET}, @0x5872988100E0
+[12/28 10:26:45.929650][info][83685][Pipeline.cpp:271] [CV27864000ET] Check and set config done!
+[12/28 10:26:45.929659][info][83685][Pipeline.cpp:309] [CV27864000ET] Try to start streams!
+[12/28 10:26:45.929663][info][83685][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/28 10:26:45.929672][info][83685][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Color
+[12/28 10:26:45.929674][info][83685][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/28 10:26:45.931718][info][83685][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Depth, format: Y16, width: 848, height: 530, fps: 30}
+[12/28 10:26:45.947303][info][83685][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Depth
+[12/28 10:26:45.947315][info][83685][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Depth, format: Z16, width: 848, height: 530, fps: 30}
+[12/28 10:26:45.948858][info][83685][Pipeline.cpp:336] [CV27864000ET] Start streams done!
+[12/28 10:26:45.948860][info][83685][Pipeline.cpp:293] [CV27864000ET] Pipeline start done!
+[12/28 10:26:46.526219][info][83746][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STARTING to STREAMING@Depth
+[12/28 10:26:46.591561][info][83744][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STARTING to STREAMING@Color
+[12/28 10:26:51.555921][info][83746][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.224697fps
+[12/28 10:26:51.556169][info][83769][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.242737fps
+[12/28 10:26:51.621302][info][83744][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.218687fps
+[12/28 10:26:51.621499][info][83776][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.218687fps
+[12/28 10:26:56.585452][info][83746][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/28 10:26:56.585852][info][83769][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/28 10:26:56.651160][info][83744][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/28 10:26:56.651359][info][83776][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/29 19:57:49.365672][info][9058][HostTimestampProvider.cpp:36] Update clock type to: realtime(0)
+[12/29 19:57:49.367478][info][9058][LinuxUsbPal.cpp:334] Create PollingDeviceWatcher!
+[12/29 19:57:49.367564][info][9058][DeviceManager.cpp:25] Current found device(s): (1)
+[12/29 19:57:49.367568][info][9058][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/29 19:57:49.367573][info][9058][DeviceManager.cpp:488] Enable net device enumeration: true
+[12/29 19:57:50.372067][info][9058][DeviceManager.cpp:25] Current device(s) list: (1)
+[12/29 19:57:50.372082][info][9058][DeviceManager.cpp:34] 	- Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET, Connection: USB3.2
+[12/29 19:57:50.378180][info][9058][G305Device.cpp:648] UVCAutoRebootOnFault=true for device: Gemini 305
+[12/29 19:57:50.384780][info][9058][DeviceBase.cpp:840] key: AppSlot,value:1
+[12/29 19:57:50.384791][info][9058][DeviceBase.cpp:840] key: HwType,value:S1
+[12/29 19:57:50.384792][info][9058][DeviceBase.cpp:840] key: HwVer,value:V1.3
+[12/29 19:57:50.384793][info][9058][DeviceBase.cpp:840] key: IspFwVer,value:20260424
+[12/29 19:57:50.384794][info][9058][DeviceBase.cpp:840] key: IspNeedVer,value:20250920
+[12/29 19:57:50.384795][info][9058][DeviceBase.cpp:840] key: PresetVer,value:0.0.9
+[12/29 19:57:50.583886][info][9058][DeviceManager.cpp:200] Device created successfully! Name: Gemini 305, PID: 0x0840, SN/ID: CV27864000ET FW: 1.0.70
+[12/29 19:57:50.584128][info][9058][Pipeline.cpp:61] [CV27864000ET] Pipeline created with device: {name: Gemini 305, sn: CV27864000ET}, @0x61196F6015E0
+[12/29 19:57:50.686763][info][9058][Pipeline.cpp:271] [CV27864000ET] Check and set config done!
+[12/29 19:57:50.686772][info][9058][Pipeline.cpp:309] [CV27864000ET] Try to start streams!
+[12/29 19:57:50.687717][info][9058][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/29 19:57:50.687738][info][9058][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Color
+[12/29 19:57:50.687740][info][9058][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Color, format: YUYV, width: 848, height: 530, fps: 30}
+[12/29 19:57:50.689409][info][9058][VideoSensor.cpp:62] [CV27864000ET] Try to start stream: {type: Depth, format: Y16, width: 848, height: 530, fps: 30}
+[12/29 19:57:50.704830][info][9058][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STOPPED to STARTING@Depth
+[12/29 19:57:50.704853][info][9058][VideoSensor.cpp:131] [CV27864000ET] Start backend stream: {type: Depth, format: Z16, width: 848, height: 530, fps: 30}
+[12/29 19:57:50.706524][info][9058][Pipeline.cpp:336] [CV27864000ET] Start streams done!
+[12/29 19:57:50.706527][info][9058][Pipeline.cpp:293] [CV27864000ET] Pipeline start done!
+[12/29 19:57:51.246084][info][9114][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STARTING to STREAMING@Depth
+[12/29 19:57:51.308242][info][9112][SensorBase.cpp:228] [CV27864000ET] Stream state changed from STARTING to STREAMING@Color
+[12/29 19:57:56.272074][info][9114][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.242737fps
+[12/29 19:57:56.273061][info][9140][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.260801fps
+[12/29 19:57:56.337498][info][9112][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.224697fps
+[12/29 19:57:56.337613][info][9142][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.224697fps
+[12/29 19:58:01.301632][info][9114][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/29 19:58:01.301805][info][9140][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.031822fps
+[12/29 19:58:01.367097][info][9112][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/29 19:58:01.367173][info][9142][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/29 19:58:06.331304][info][9114][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/29 19:58:06.331541][info][9140][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/29 19:58:06.396711][info][9112][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/29 19:58:06.396797][info][9142][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/29 19:58:11.360832][info][9114][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/29 19:58:11.361065][info][9140][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/29 19:58:11.426246][info][9112][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/29 19:58:11.426323][info][9142][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/29 19:58:16.390417][info][9114][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/29 19:58:16.390645][info][9140][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/29 19:58:16.455889][info][9112][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/29 19:58:16.456050][info][9142][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/29 19:58:21.421569][info][9114][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.013912fps
+[12/29 19:58:21.421799][info][9140][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.013912fps
+[12/29 19:58:21.486265][info][9112][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/29 19:58:21.486349][info][9142][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/29 19:58:26.449604][info][9114][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.031822fps
+[12/29 19:58:26.449820][info][9140][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.031822fps
+[12/29 19:58:26.515006][info][9112][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/29 19:58:26.515105][info][9142][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/29 19:58:31.479175][info][9114][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/29 19:58:31.479422][info][9140][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/29 19:58:31.544633][info][9112][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/29 19:58:31.544726][info][9142][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/29 19:58:36.508828][info][9114][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/29 19:58:36.509050][info][9140][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/29 19:58:36.574244][info][9112][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/29 19:58:36.574328][info][9142][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/29 19:58:41.538420][info][9114][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/29 19:58:41.538640][info][9140][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/29 19:58:41.603941][info][9112][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/29 19:58:41.604103][info][9142][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/29 19:58:46.568096][info][9114][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/29 19:58:46.568298][info][9140][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/29 19:58:46.633478][info][9112][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/29 19:58:46.633581][info][9142][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps
+[12/29 19:58:51.598151][info][9114][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.019880fps
+[12/29 19:58:51.598426][info][9140][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/29 19:58:51.663076][info][9112][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/29 19:58:51.663172][info][9142][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/29 19:58:56.627383][info][9114][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/29 19:58:56.627613][info][9140][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.025850fps
+[12/29 19:58:56.693137][info][9112][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.019880fps
+[12/29 19:58:56.693236][info][9142][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.019880fps
+[12/29 19:59:01.656837][info][9114][VideoSensor.cpp:181] [CV27864000ET] Depth backend frame callback, frameRate=30.025850fps
+[12/29 19:59:01.657081][info][9140][SensorBase.cpp:419] [CV27864000ET] Depth Streaming... frameRate=30.019880fps
+[12/29 19:59:01.722200][info][9112][VideoSensor.cpp:181] [CV27864000ET] Color backend frame callback, frameRate=30.025850fps
+[12/29 19:59:01.722258][info][9142][SensorBase.cpp:419] [CV27864000ET] Color Streaming... frameRate=30.025850fps

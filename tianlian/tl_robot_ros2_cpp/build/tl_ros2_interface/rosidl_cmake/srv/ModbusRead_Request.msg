@@ -1,0 +1,5 @@
+# 读Modbus
+int32 master_id                              # 主站编号
+int32 addr                                   # 寄存器起始地址
+int32 quantity                               # 读取寄存器数量
+tl_ros2_interface/ModbusMasterParam master_param   # 主站参数

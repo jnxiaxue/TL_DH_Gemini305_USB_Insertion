@@ -1,0 +1,384 @@
+[0.108s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'test', '--packages-select', 'tl_driver']
+[0.108s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='test', build_base='build', install_base='install', merge_install=False, test_result_base=None, retest_until_fail=0, retest_until_pass=0, abort_on_error=False, return_code_on_test_failure=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['tl_driver'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], ctest_args=None, python_testing=None, pytest_args=None, pytest_with_coverage=False, unittest_args=None, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x775b8ec9e3e0>, verb_extension=<colcon_core.verb.test.TestVerb object at 0x775b8ed832b0>, main=<bound method TestVerb.main of <colcon_core.verb.test.TestVerb object at 0x775b8ed832b0>>)
+[0.196s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.196s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.196s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.196s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.196s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.196s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.196s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['ignore', 'ignore_ament_install']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'ignore'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'ignore_ament_install'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['colcon_pkg']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'colcon_pkg'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['colcon_meta']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'colcon_meta'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['ros']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'ros'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['cmake', 'python']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'cmake'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'python'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['python_setup_py']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'python_setup_py'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extensions ['ignore', 'ignore_ament_install']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extension 'ignore'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extension 'ignore_ament_install'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extensions ['colcon_pkg']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extension 'colcon_pkg'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extensions ['colcon_meta']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extension 'colcon_meta'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extensions ['ros']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extension 'ros'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extensions ['cmake', 'python']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extension 'cmake'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extension 'python'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extensions ['python_setup_py']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/workspace_measure) by extension 'python_setup_py'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_bringup) by extension 'ignore'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_bringup) by extension 'ignore_ament_install'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_bringup) by extensions ['colcon_pkg']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_bringup) by extension 'colcon_pkg'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_bringup) by extensions ['colcon_meta']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_bringup) by extension 'colcon_meta'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_bringup) by extensions ['ros']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_bringup) by extension 'ros'
+[0.210s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_bringup' with type 'ros.ament_cmake' and name 'tl_bringup'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_description) by extensions ['ignore', 'ignore_ament_install']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_description) by extension 'ignore'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_description) by extension 'ignore_ament_install'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_description) by extensions ['colcon_pkg']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_description) by extension 'colcon_pkg'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_description) by extensions ['colcon_meta']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_description) by extension 'colcon_meta'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_description) by extensions ['ros']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_description) by extension 'ros'
+[0.210s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_description' with type 'ros.ament_cmake' and name 'tl_description'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_driver) by extensions ['ignore', 'ignore_ament_install']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_driver) by extension 'ignore'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_driver) by extension 'ignore_ament_install'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_driver) by extensions ['colcon_pkg']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_driver) by extension 'colcon_pkg'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_driver) by extensions ['colcon_meta']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_driver) by extension 'colcon_meta'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_driver) by extensions ['ros']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_driver) by extension 'ros'
+[0.211s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_driver' with type 'ros.ament_cmake' and name 'tl_driver'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_example) by extensions ['ignore', 'ignore_ament_install']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_example) by extension 'ignore'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_example) by extension 'ignore_ament_install'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_example) by extensions ['colcon_pkg']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_example) by extension 'colcon_pkg'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_example) by extensions ['colcon_meta']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_example) by extension 'colcon_meta'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_example) by extensions ['ros']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_example) by extension 'ros'
+[0.211s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_example' with type 'ros.ament_cmake' and name 'tl_example'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_gazebo) by extension 'ignore'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_gazebo) by extension 'ignore_ament_install'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_gazebo) by extensions ['colcon_pkg']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_gazebo) by extension 'colcon_pkg'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_gazebo) by extensions ['colcon_meta']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_gazebo) by extension 'colcon_meta'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_gazebo) by extensions ['ros']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_gazebo) by extension 'ros'
+[0.212s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_gazebo' with type 'ros.ament_cmake' and name 'tl_gazebo'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_hardware) by extensions ['ignore', 'ignore_ament_install']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_hardware) by extension 'ignore'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_hardware) by extension 'ignore_ament_install'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_hardware) by extensions ['colcon_pkg']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_hardware) by extension 'colcon_pkg'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_hardware) by extensions ['colcon_meta']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_hardware) by extension 'colcon_meta'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_hardware) by extensions ['ros']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_hardware) by extension 'ros'
+[0.212s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_hardware' with type 'ros.ament_cmake' and name 'tl_hardware'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extensions ['ignore', 'ignore_ament_install']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extension 'ignore'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extension 'ignore_ament_install'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extensions ['colcon_pkg']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extension 'colcon_pkg'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extensions ['colcon_meta']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extension 'colcon_meta'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extensions ['ros']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extension 'ros'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extensions ['cmake', 'python']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extension 'cmake'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extension 'python'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extensions ['python_setup_py']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config) by extension 'python_setup_py'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extensions ['ignore', 'ignore_ament_install']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extension 'ignore'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extension 'ignore_ament_install'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extensions ['colcon_pkg']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extension 'colcon_pkg'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extensions ['colcon_meta']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extension 'colcon_meta'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extensions ['ros']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extension 'ros'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extensions ['cmake', 'python']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extension 'cmake'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extension 'python'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extensions ['python_setup_py']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/doc) by extension 'python_setup_py'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605_config) by extensions ['ignore', 'ignore_ament_install']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605_config) by extension 'ignore'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605_config) by extension 'ignore_ament_install'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605_config) by extensions ['colcon_pkg']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605_config) by extension 'colcon_pkg'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605_config) by extensions ['colcon_meta']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605_config) by extension 'colcon_meta'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605_config) by extensions ['ros']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605_config) by extension 'ros'
+[0.213s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb605_config' with type 'ros.ament_cmake' and name 'tl_tcb605_config'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605f_config) by extensions ['ignore', 'ignore_ament_install']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605f_config) by extension 'ignore'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605f_config) by extension 'ignore_ament_install'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605f_config) by extensions ['colcon_pkg']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605f_config) by extension 'colcon_pkg'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605f_config) by extensions ['colcon_meta']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605f_config) by extension 'colcon_meta'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605f_config) by extensions ['ros']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605f_config) by extension 'ros'
+[0.214s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb605f_config' with type 'ros.ament_cmake' and name 'tl_tcb605f_config'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605l_config) by extensions ['ignore', 'ignore_ament_install']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605l_config) by extension 'ignore'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605l_config) by extension 'ignore_ament_install'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605l_config) by extensions ['colcon_pkg']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605l_config) by extension 'colcon_pkg'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605l_config) by extensions ['colcon_meta']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605l_config) by extension 'colcon_meta'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605l_config) by extensions ['ros']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605l_config) by extension 'ros'
+[0.214s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb605l_config' with type 'ros.ament_cmake' and name 'tl_tcb605l_config'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605lv_config) by extensions ['ignore', 'ignore_ament_install']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605lv_config) by extension 'ignore'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605lv_config) by extension 'ignore_ament_install'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605lv_config) by extensions ['colcon_pkg']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605lv_config) by extension 'colcon_pkg'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605lv_config) by extensions ['colcon_meta']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605lv_config) by extension 'colcon_meta'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605lv_config) by extensions ['ros']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605lv_config) by extension 'ros'
+[0.215s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb605lv_config' with type 'ros.ament_cmake' and name 'tl_tcb605lv_config'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605v_config) by extensions ['ignore', 'ignore_ament_install']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605v_config) by extension 'ignore'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605v_config) by extension 'ignore_ament_install'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605v_config) by extensions ['colcon_pkg']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605v_config) by extension 'colcon_pkg'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605v_config) by extensions ['colcon_meta']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605v_config) by extension 'colcon_meta'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605v_config) by extensions ['ros']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb605v_config) by extension 'ros'
+[0.216s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb605v_config' with type 'ros.ament_cmake' and name 'tl_tcb605v_config'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610_config) by extensions ['ignore', 'ignore_ament_install']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610_config) by extension 'ignore'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610_config) by extension 'ignore_ament_install'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610_config) by extensions ['colcon_pkg']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610_config) by extension 'colcon_pkg'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610_config) by extensions ['colcon_meta']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610_config) by extension 'colcon_meta'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610_config) by extensions ['ros']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610_config) by extension 'ros'
+[0.216s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb610_config' with type 'ros.ament_cmake' and name 'tl_tcb610_config'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610v_config) by extensions ['ignore', 'ignore_ament_install']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610v_config) by extension 'ignore'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610v_config) by extension 'ignore_ament_install'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610v_config) by extensions ['colcon_pkg']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610v_config) by extension 'colcon_pkg'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610v_config) by extensions ['colcon_meta']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610v_config) by extension 'colcon_meta'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610v_config) by extensions ['ros']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb610v_config) by extension 'ros'
+[0.217s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb610v_config' with type 'ros.ament_cmake' and name 'tl_tcb610v_config'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705_config) by extensions ['ignore', 'ignore_ament_install']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705_config) by extension 'ignore'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705_config) by extension 'ignore_ament_install'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705_config) by extensions ['colcon_pkg']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705_config) by extension 'colcon_pkg'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705_config) by extensions ['colcon_meta']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705_config) by extension 'colcon_meta'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705_config) by extensions ['ros']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705_config) by extension 'ros'
+[0.217s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb705_config' with type 'ros.ament_cmake' and name 'tl_tcb705_config'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705f_config) by extensions ['ignore', 'ignore_ament_install']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705f_config) by extension 'ignore'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705f_config) by extension 'ignore_ament_install'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705f_config) by extensions ['colcon_pkg']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705f_config) by extension 'colcon_pkg'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705f_config) by extensions ['colcon_meta']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705f_config) by extension 'colcon_meta'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705f_config) by extensions ['ros']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705f_config) by extension 'ros'
+[0.218s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb705f_config' with type 'ros.ament_cmake' and name 'tl_tcb705f_config'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705l_config) by extensions ['ignore', 'ignore_ament_install']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705l_config) by extension 'ignore'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705l_config) by extension 'ignore_ament_install'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705l_config) by extensions ['colcon_pkg']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705l_config) by extension 'colcon_pkg'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705l_config) by extensions ['colcon_meta']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705l_config) by extension 'colcon_meta'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705l_config) by extensions ['ros']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705l_config) by extension 'ros'
+[0.218s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb705l_config' with type 'ros.ament_cmake' and name 'tl_tcb705l_config'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705lv_config) by extensions ['ignore', 'ignore_ament_install']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705lv_config) by extension 'ignore'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705lv_config) by extension 'ignore_ament_install'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705lv_config) by extensions ['colcon_pkg']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705lv_config) by extension 'colcon_pkg'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705lv_config) by extensions ['colcon_meta']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705lv_config) by extension 'colcon_meta'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705lv_config) by extensions ['ros']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705lv_config) by extension 'ros'
+[0.219s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb705lv_config' with type 'ros.ament_cmake' and name 'tl_tcb705lv_config'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705v_config) by extensions ['ignore', 'ignore_ament_install']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705v_config) by extension 'ignore'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705v_config) by extension 'ignore_ament_install'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705v_config) by extensions ['colcon_pkg']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705v_config) by extension 'colcon_pkg'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705v_config) by extensions ['colcon_meta']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705v_config) by extension 'colcon_meta'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705v_config) by extensions ['ros']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb705v_config) by extension 'ros'
+[0.219s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb705v_config' with type 'ros.ament_cmake' and name 'tl_tcb705v_config'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710_config) by extensions ['ignore', 'ignore_ament_install']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710_config) by extension 'ignore'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710_config) by extension 'ignore_ament_install'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710_config) by extensions ['colcon_pkg']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710_config) by extension 'colcon_pkg'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710_config) by extensions ['colcon_meta']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710_config) by extension 'colcon_meta'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710_config) by extensions ['ros']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710_config) by extension 'ros'
+[0.220s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb710_config' with type 'ros.ament_cmake' and name 'tl_tcb710_config'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710v_config) by extensions ['ignore', 'ignore_ament_install']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710v_config) by extension 'ignore'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710v_config) by extension 'ignore_ament_install'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710v_config) by extensions ['colcon_pkg']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710v_config) by extension 'colcon_pkg'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710v_config) by extensions ['colcon_meta']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710v_config) by extension 'colcon_meta'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710v_config) by extensions ['ros']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_moveit2_config/tl_tcb710v_config) by extension 'ros'
+[0.221s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_moveit2_config/tl_tcb710v_config' with type 'ros.ament_cmake' and name 'tl_tcb710v_config'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_ros2_interface) by extensions ['ignore', 'ignore_ament_install']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_ros2_interface) by extension 'ignore'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_ros2_interface) by extension 'ignore_ament_install'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_ros2_interface) by extensions ['colcon_pkg']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_ros2_interface) by extension 'colcon_pkg'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_ros2_interface) by extensions ['colcon_meta']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_ros2_interface) by extension 'colcon_meta'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_ros2_interface) by extensions ['ros']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_ros2_interface) by extension 'ros'
+[0.221s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_ros2_interface' with type 'ros.ament_cmake' and name 'tl_ros2_interface'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop) by extensions ['ignore', 'ignore_ament_install']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop) by extension 'ignore'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop) by extension 'ignore_ament_install'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop) by extensions ['colcon_pkg']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop) by extension 'colcon_pkg'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop) by extensions ['colcon_meta']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop) by extension 'colcon_meta'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop) by extensions ['ros']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop) by extension 'ros'
+[0.221s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_teleop' with type 'ros.ament_cmake' and name 'tl_teleop'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop_f710) by extensions ['ignore', 'ignore_ament_install']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop_f710) by extension 'ignore'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop_f710) by extension 'ignore_ament_install'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop_f710) by extensions ['colcon_pkg']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop_f710) by extension 'colcon_pkg'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop_f710) by extensions ['colcon_meta']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop_f710) by extension 'colcon_meta'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop_f710) by extensions ['ros']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/tl_teleop_f710) by extension 'ros'
+[0.222s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tl_teleop_f710' with type 'ros.ament_cmake' and name 'tl_teleop_f710'
+[0.222s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.222s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.222s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.222s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.222s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_bringup' in 'src/tl_bringup'
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_description' in 'src/tl_description'
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_ros2_interface' in 'src/tl_ros2_interface'
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_example' in 'src/tl_example'
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_gazebo' in 'src/tl_gazebo'
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_hardware' in 'src/tl_hardware'
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_teleop' in 'src/tl_teleop'
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_teleop_f710' in 'src/tl_teleop_f710'
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_tcb605_config' in 'src/tl_moveit2_config/tl_tcb605_config'
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_tcb605f_config' in 'src/tl_moveit2_config/tl_tcb605f_config'
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_tcb605l_config' in 'src/tl_moveit2_config/tl_tcb605l_config'
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_tcb605lv_config' in 'src/tl_moveit2_config/tl_tcb605lv_config'
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_tcb605v_config' in 'src/tl_moveit2_config/tl_tcb605v_config'
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_tcb610_config' in 'src/tl_moveit2_config/tl_tcb610_config'
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_tcb610v_config' in 'src/tl_moveit2_config/tl_tcb610v_config'
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_tcb705_config' in 'src/tl_moveit2_config/tl_tcb705_config'
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_tcb705f_config' in 'src/tl_moveit2_config/tl_tcb705f_config'
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_tcb705l_config' in 'src/tl_moveit2_config/tl_tcb705l_config'
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_tcb705lv_config' in 'src/tl_moveit2_config/tl_tcb705lv_config'
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_tcb705v_config' in 'src/tl_moveit2_config/tl_tcb705v_config'
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_tcb710_config' in 'src/tl_moveit2_config/tl_tcb710_config'
+[0.226s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tl_tcb710v_config' in 'src/tl_moveit2_config/tl_tcb710v_config'
+[0.226s] Level 5:colcon.colcon_core.verb:set package 'tl_driver' test argument 'ctest_args' from command line to 'None'
+[0.226s] Level 5:colcon.colcon_core.verb:set package 'tl_driver' test argument 'python_testing' from command line to 'None'
+[0.226s] Level 5:colcon.colcon_core.verb:set package 'tl_driver' test argument 'pytest_args' from command line to 'None'
+[0.226s] Level 5:colcon.colcon_core.verb:set package 'tl_driver' test argument 'pytest_with_coverage' from command line to 'False'
+[0.226s] Level 5:colcon.colcon_core.verb:set package 'tl_driver' test argument 'unittest_args' from command line to 'None'
+[0.226s] Level 5:colcon.colcon_core.verb:set package 'tl_driver' test argument 'retest_until_pass' from command line to '0'
+[0.226s] Level 5:colcon.colcon_core.verb:set package 'tl_driver' test argument 'retest_until_fail' from command line to '0'
+[0.227s] DEBUG:colcon.colcon_core.verb.test:Testing package 'tl_driver' with the following arguments: {'build_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver', 'ctest_args': None, 'install_base': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver', 'path': '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_driver', 'pytest_args': None, 'pytest_with_coverage': False, 'python_testing': None, 'retest_until_fail': 0, 'retest_until_pass': 0, 'test_result_base': None, 'unittest_args': None}
+[0.227s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.227s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.227s] INFO:colcon.colcon_ros.task.ament_cmake.test:Testing ROS package in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_driver' with build type 'ament_cmake'
+[0.227s] INFO:colcon.colcon_cmake.task.cmake.test:Testing CMake package in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/src/tl_driver'
+[0.229s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.229s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.229s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.260s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver': CMAKE_PREFIX_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_teleop_f710:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_teleop:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb710v_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb710_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb705v_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb705lv_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb705l_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb705f_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb705_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb610v_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb610_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb605v_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb605lv_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb605l_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb605f_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb605_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_hardware:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_example:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup:/home/robot/learn_ws/install/learning_topic_cpp:/home/robot/learn_ws/install/learning_tf_cpp:/home/robot/learn_ws/install/learning_service_cpp:/home/robot/learn_ws/install/learning_pkg_c:/home/robot/learn_ws/install/learning_parameter_cpp:/home/robot/learn_ws/install/learning_node_cpp:/home/robot/learn_ws/install/learning_action_cpp:/home/robot/learn_ws/install/learning_interface LD_LIBRARY_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/lib:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_hardware/lib:/home/robot/learn_ws/install/learning_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[0.500s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[0.501s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver' returned '0': CMAKE_PREFIX_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_driver:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_teleop_f710:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_teleop:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb710v_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb710_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb705v_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb705lv_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb705l_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb705f_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb705_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb610v_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb610_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb605v_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb605lv_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb605l_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb605f_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_tcb605_config:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_hardware:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_example:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_gazebo:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_description:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_bringup:/home/robot/learn_ws/install/learning_topic_cpp:/home/robot/learn_ws/install/learning_tf_cpp:/home/robot/learn_ws/install/learning_service_cpp:/home/robot/learn_ws/install/learning_pkg_c:/home/robot/learn_ws/install/learning_parameter_cpp:/home/robot/learn_ws/install/learning_node_cpp:/home/robot/learn_ws/install/learning_action_cpp:/home/robot/learn_ws/install/learning_interface LD_LIBRARY_PATH=/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_ros2_interface/lib:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/install/tl_hardware/lib:/home/robot/learn_ws/install/learning_interface/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/ctest -C Release -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[0.501s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[0.501s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[0.501s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[0.506s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[0.506s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[0.506s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[0.518s] DEBUG:colcon.colcon_core.event_reactor:joined thread

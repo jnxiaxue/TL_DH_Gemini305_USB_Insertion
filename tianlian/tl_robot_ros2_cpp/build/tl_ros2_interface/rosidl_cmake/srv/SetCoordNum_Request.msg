@@ -1,0 +1,3 @@
+# 设置坐标系编号
+int32 tool_num   # 工具坐标系编号
+int32 user_num   # 用户坐标系编号

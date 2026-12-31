@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/TrackPlayback.srv
+// generated code does not contain a copyright notice
+
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "轨迹回放")
+    struct TrackPlayback_Request {
+      @verbatim (language="comment", text=
+        "回放速度（SDK 头 track_record_playback 仅写「速度」，未标注单位）")
+      int32 vel;
+    };
+    struct TrackPlayback_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

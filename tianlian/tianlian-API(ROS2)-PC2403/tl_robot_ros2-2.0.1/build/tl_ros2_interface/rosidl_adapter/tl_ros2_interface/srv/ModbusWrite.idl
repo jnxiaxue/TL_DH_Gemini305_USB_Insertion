@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/ModbusWrite.srv
+// generated code does not contain a copyright notice
+
+#include "tl_ros2_interface/msg/ModbusMasterParam.idl"
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "写Modbus")
+    struct ModbusWrite_Request {
+      int32 master_id;
+
+      int32 addr;
+
+      sequence<int32> data;
+
+      tl_ros2_interface::msg::ModbusMasterParam master_param;
+    };
+    struct ModbusWrite_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

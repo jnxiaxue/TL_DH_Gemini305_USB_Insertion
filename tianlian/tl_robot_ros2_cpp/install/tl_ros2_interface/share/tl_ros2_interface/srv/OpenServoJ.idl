@@ -1,0 +1,32 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from tl_ros2_interface/srv/OpenServoJ.srv
+// generated code does not contain a copyright notice
+
+
+module tl_ros2_interface {
+  module srv {
+    @verbatim (language="comment", text=
+      "打开ServoJ" "\n"
+      "单位遵循 REP 103：rad/s、rad/s²、rad/s³；驱动在边界换算到 SDK 的度制。" "\n"
+      "三个约束向量必须固定 7 元素：6 轴机器人在第 7 元素补 0，7 轴机器人第 7 元素为真实 J7 约束值。" "\n"
+      "传 6 元素会导致控制器协议解析错乱并断开 7000 端口连接（SDK 警告）。")
+    struct OpenServoJ_Request {
+      @verbatim (language="comment", text=
+        "各轴最大速度，固定 7 元素，单位：rad/s")
+      sequence<double> vmax;
+
+      @verbatim (language="comment", text=
+        "各轴最大加速度，固定 7 元素，单位：rad/s²")
+      sequence<double> amax;
+
+      @verbatim (language="comment", text=
+        "各轴最大加加速度，固定 7 元素，单位：rad/s³")
+      sequence<double> jmax;
+    };
+    struct OpenServoJ_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

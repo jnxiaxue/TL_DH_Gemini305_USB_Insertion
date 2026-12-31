@@ -1,0 +1,158 @@
+UpdateCTestConfiguration  from :/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/CTestConfiguration.ini
+Parse Config file:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/CTestConfiguration.ini
+   Site: robot
+   Build name: (empty)
+ Add coverage exclude regular expressions.
+Create new tag: 20261229-0522 - Experimental
+UpdateCTestConfiguration  from :/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/CTestConfiguration.ini
+Parse Config file:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/CTestConfiguration.ini
+Test project /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: test_units
+
+1: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_units.gtest.xml" "--package-name" "tl_driver" "--output-file" "/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/ament_cmake_gtest/test_units.txt" "--command" "/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_units" "--gtest_output=xml:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_units.gtest.xml"
+1: Test timeout computed to be: 60
+1: -- run_test.py: invoking following command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver':
+1:  - /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_units --gtest_output=xml:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_units.gtest.xml
+1: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+1: [==========] Running 5 tests from 1 test suite.
+1: [----------] Global test environment set-up.
+1: [----------] 5 tests from Units
+1: [ RUN      ] Units.LengthRoundTrip
+1: [       OK ] Units.LengthRoundTrip (0 ms)
+1: [ RUN      ] Units.AngleRoundTrip
+1: [       OK ] Units.AngleRoundTrip (0 ms)
+1: [ RUN      ] Units.LinearSpeedRoundTrip
+1: [       OK ] Units.LinearSpeedRoundTrip (0 ms)
+1: [ RUN      ] Units.RpmToRadPerSec
+1: [       OK ] Units.RpmToRadPerSec (0 ms)
+1: [ RUN      ] Units.JointVectorConversionHonorsCount
+1: [       OK ] Units.JointVectorConversionHonorsCount (0 ms)
+1: [----------] 5 tests from Units (0 ms total)
+1: 
+1: [----------] Global test environment tear-down
+1: [==========] 5 tests from 1 test suite ran. (0 ms total)
+1: [  PASSED  ] 5 tests.
+1: -- run_test.py: return code 0
+1: -- run_test.py: inject classname prefix into gtest result file '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_units.gtest.xml'
+1: -- run_test.py: verify result file '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_units.gtest.xml'
+1/4 Test #1: test_units .......................   Passed    0.05 sec
+test 2
+    Start 2: test_msg_convert
+
+2: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_msg_convert.gtest.xml" "--package-name" "tl_driver" "--output-file" "/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/ament_cmake_gtest/test_msg_convert.txt" "--command" "/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_msg_convert" "--gtest_output=xml:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_msg_convert.gtest.xml"
+2: Test timeout computed to be: 60
+2: -- run_test.py: invoking following command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver':
+2:  - /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_msg_convert --gtest_output=xml:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_msg_convert.gtest.xml
+2: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+2: [==========] Running 8 tests from 1 test suite.
+2: [----------] Global test environment set-up.
+2: [----------] 8 tests from MsgConvert
+2: [ RUN      ] MsgConvert.ToMoveCmdMapsAllFields
+2: [       OK ] MsgConvert.ToMoveCmdMapsAllFields (0 ms)
+2: [ RUN      ] MsgConvert.ToMoveCmdConvertsJointRadiansToDegrees
+2: [       OK ] MsgConvert.ToMoveCmdConvertsJointRadiansToDegrees (0 ms)
+2: [ RUN      ] MsgConvert.ToMoveCmdOnDefaultMessageKeepsZeroTarget
+2: [       OK ] MsgConvert.ToMoveCmdOnDefaultMessageKeepsZeroTarget (0 ms)
+2: [ RUN      ] MsgConvert.ModbusTcpTypeIsUpperCasedAndMapped
+2: [       OK ] MsgConvert.ModbusTcpTypeIsUpperCasedAndMapped (0 ms)
+2: [ RUN      ] MsgConvert.ModbusRtuTypeIsUpperCasedAndMapped
+2: [       OK ] MsgConvert.ModbusRtuTypeIsUpperCasedAndMapped (0 ms)
+2: [ RUN      ] MsgConvert.ModbusUnknownTypeIsRejected
+2: [       OK ] MsgConvert.ModbusUnknownTypeIsRejected (0 ms)
+2: [ RUN      ] MsgConvert.DhParamRoundTripKeepsSixJointsAndAngles
+2: [       OK ] MsgConvert.DhParamRoundTripKeepsSixJointsAndAngles (0 ms)
+2: [ RUN      ] MsgConvert.DhParamIgnoresJointsBeyondSixth
+2: [       OK ] MsgConvert.DhParamIgnoresJointsBeyondSixth (0 ms)
+2: [----------] 8 tests from MsgConvert (0 ms total)
+2: 
+2: [----------] Global test environment tear-down
+2: [==========] 8 tests from 1 test suite ran. (0 ms total)
+2: [  PASSED  ] 8 tests.
+2: -- run_test.py: return code 0
+2: -- run_test.py: inject classname prefix into gtest result file '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_msg_convert.gtest.xml'
+2: -- run_test.py: verify result file '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_msg_convert.gtest.xml'
+2/4 Test #2: test_msg_convert .................   Passed    0.06 sec
+test 3
+    Start 3: test_state_frame
+
+3: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_state_frame.gtest.xml" "--package-name" "tl_driver" "--output-file" "/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/ament_cmake_gtest/test_state_frame.txt" "--command" "/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_state_frame" "--gtest_output=xml:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_state_frame.gtest.xml"
+3: Test timeout computed to be: 60
+3: -- run_test.py: invoking following command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver':
+3:  - /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_state_frame --gtest_output=xml:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_state_frame.gtest.xml
+3: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+3: [==========] Running 13 tests from 1 test suite.
+3: [----------] Global test environment set-up.
+3: [----------] 13 tests from StateFrame
+3: [ RUN      ] StateFrame.ParsesTopLevelAcs
+3: [       OK ] StateFrame.ParsesTopLevelAcs (0 ms)
+3: [ RUN      ] StateFrame.ParsesNestedReplyDataMcs
+3: [       OK ] StateFrame.ParsesNestedReplyDataMcs (0 ms)
+3: [ RUN      ] StateFrame.AcceptsStringNumbers
+3: [       OK ] StateFrame.AcceptsStringNumbers (0 ms)
+3: [ RUN      ] StateFrame.AcceptsSevenAxes
+3: [       OK ] StateFrame.AcceptsSevenAxes (0 ms)
+3: [ RUN      ] StateFrame.AcceptsMcsWithRedundantArmAngle
+3: [       OK ] StateFrame.AcceptsMcsWithRedundantArmAngle (0 ms)
+3: [ RUN      ] StateFrame.RejectsMcsBeyondSevenAxes
+3: [       OK ] StateFrame.RejectsMcsBeyondSevenAxes (0 ms)
+3: [ RUN      ] StateFrame.RejectsInvalidChannel
+3: [       OK ] StateFrame.RejectsInvalidChannel (0 ms)
+3: [ RUN      ] StateFrame.RejectsMalformedOrIrrelevantPayload
+3: [       OK ] StateFrame.RejectsMalformedOrIrrelevantPayload (0 ms)
+3: [ RUN      ] StateFrame.RejectsChannelPayloadMismatch
+3: [       OK ] StateFrame.RejectsChannelPayloadMismatch (0 ms)
+3: [ RUN      ] StateFrame.KeepsOnlyMatchingChannelPayload
+3: [       OK ] StateFrame.KeepsOnlyMatchingChannelPayload (0 ms)
+3: [ RUN      ] StateFrame.ParsesJointVelAndTorque
+3: [       OK ] StateFrame.ParsesJointVelAndTorque (0 ms)
+3: [ RUN      ] StateFrame.MissingAuxiliaryFieldsLeaveCountsZero
+3: [       OK ] StateFrame.MissingAuxiliaryFieldsLeaveCountsZero (0 ms)
+3: [ RUN      ] StateFrame.MalformedAuxiliaryFieldsKeepPositionFrame
+3: [       OK ] StateFrame.MalformedAuxiliaryFieldsKeepPositionFrame (1 ms)
+3: [----------] 13 tests from StateFrame (1 ms total)
+3: 
+3: [----------] Global test environment tear-down
+3: [==========] 13 tests from 1 test suite ran. (1 ms total)
+3: [  PASSED  ] 13 tests.
+3: -- run_test.py: return code 0
+3: -- run_test.py: inject classname prefix into gtest result file '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_state_frame.gtest.xml'
+3: -- run_test.py: verify result file '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_state_frame.gtest.xml'
+3/4 Test #3: test_state_frame .................   Passed    0.07 sec
+test 4
+    Start 4: test_kinematics_status
+
+4: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_kinematics_status.gtest.xml" "--package-name" "tl_driver" "--output-file" "/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/ament_cmake_gtest/test_kinematics_status.txt" "--command" "/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_kinematics_status" "--gtest_output=xml:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_kinematics_status.gtest.xml"
+4: Test timeout computed to be: 60
+4: -- run_test.py: invoking following command in '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver':
+4:  - /home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_kinematics_status --gtest_output=xml:/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_kinematics_status.gtest.xml
+4: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+4: [==========] Running 2 tests from 1 test suite.
+4: [----------] Global test environment set-up.
+4: [----------] 2 tests from KinematicsStatus
+4: [ RUN      ] KinematicsStatus.EnumValuesMatchRosContract
+4: [       OK ] KinematicsStatus.EnumValuesMatchRosContract (0 ms)
+4: [ RUN      ] KinematicsStatus.StatusTextIsDistinct
+4: [       OK ] KinematicsStatus.StatusTextIsDistinct (0 ms)
+4: [----------] 2 tests from KinematicsStatus (0 ms total)
+4: 
+4: [----------] Global test environment tear-down
+4: [==========] 2 tests from 1 test suite ran. (0 ms total)
+4: [  PASSED  ] 2 tests.
+4: -- run_test.py: return code 0
+4: -- run_test.py: inject classname prefix into gtest result file '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_kinematics_status.gtest.xml'
+4: -- run_test.py: verify result file '/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_driver/test_results/tl_driver/test_kinematics_status.gtest.xml'
+4/4 Test #4: test_kinematics_status ...........   Passed    0.05 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Label Time Summary:
+gtest    =   0.23 sec*proc (4 tests)
+
+Total Test time (real) =   0.23 sec

@@ -1,0 +1,80 @@
+// generated from rosidl_typesupport_fastrtps_cpp/resource/idl__rosidl_typesupport_fastrtps_cpp.hpp.em
+// with input from tl_ros2_interface:msg/ErrorInfo.idl
+// generated code does not contain a copyright notice
+
+#ifndef TL_ROS2_INTERFACE__MSG__DETAIL__ERROR_INFO__ROSIDL_TYPESUPPORT_FASTRTPS_CPP_HPP_
+#define TL_ROS2_INTERFACE__MSG__DETAIL__ERROR_INFO__ROSIDL_TYPESUPPORT_FASTRTPS_CPP_HPP_
+
+#include "rosidl_runtime_c/message_type_support_struct.h"
+#include "rosidl_typesupport_interface/macros.h"
+#include "tl_ros2_interface/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h"
+#include "tl_ros2_interface/msg/detail/error_info__struct.hpp"
+
+#ifndef _WIN32
+# pragma GCC diagnostic push
+# pragma GCC diagnostic ignored "-Wunused-parameter"
+# ifdef __clang__
+#  pragma clang diagnostic ignored "-Wdeprecated-register"
+#  pragma clang diagnostic ignored "-Wreturn-type-c-linkage"
+# endif
+#endif
+#ifndef _WIN32
+# pragma GCC diagnostic pop
+#endif
+
+#include "fastcdr/Cdr.h"
+
+namespace tl_ros2_interface
+{
+
+namespace msg
+{
+
+namespace typesupport_fastrtps_cpp
+{
+
+bool
+ROSIDL_TYPESUPPORT_FASTRTPS_CPP_PUBLIC_tl_ros2_interface
+cdr_serialize(
+  const tl_ros2_interface::msg::ErrorInfo & ros_message,
+  eprosima::fastcdr::Cdr & cdr);
+
+bool
+ROSIDL_TYPESUPPORT_FASTRTPS_CPP_PUBLIC_tl_ros2_interface
+cdr_deserialize(
+  eprosima::fastcdr::Cdr & cdr,
+  tl_ros2_interface::msg::ErrorInfo & ros_message);
+
+size_t
+ROSIDL_TYPESUPPORT_FASTRTPS_CPP_PUBLIC_tl_ros2_interface
+get_serialized_size(
+  const tl_ros2_interface::msg::ErrorInfo & ros_message,
+  size_t current_alignment);
+
+size_t
+ROSIDL_TYPESUPPORT_FASTRTPS_CPP_PUBLIC_tl_ros2_interface
+max_serialized_size_ErrorInfo(
+  bool & full_bounded,
+  bool & is_plain,
+  size_t current_alignment);
+
+}  // namespace typesupport_fastrtps_cpp
+
+}  // namespace msg
+
+}  // namespace tl_ros2_interface
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+ROSIDL_TYPESUPPORT_FASTRTPS_CPP_PUBLIC_tl_ros2_interface
+const rosidl_message_type_support_t *
+  ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_fastrtps_cpp, tl_ros2_interface, msg, ErrorInfo)();
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif  // TL_ROS2_INTERFACE__MSG__DETAIL__ERROR_INFO__ROSIDL_TYPESUPPORT_FASTRTPS_CPP_HPP_

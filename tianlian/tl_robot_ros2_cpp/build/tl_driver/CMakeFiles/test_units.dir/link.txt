@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/test_units.dir/test/test_units.cpp.o -o test_units  gtest/libgtest_main.a gtest/libgtest.a -pthread 

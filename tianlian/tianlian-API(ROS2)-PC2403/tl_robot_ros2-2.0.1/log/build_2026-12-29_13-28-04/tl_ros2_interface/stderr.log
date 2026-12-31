@@ -1,0 +1,5 @@
+/bin/sh: 1: Syntax error: "(" unexpected
+gmake[2]: *** [CMakeFiles/ament_cmake_python_copy_tl_ros2_interface.dir/build.make:70：CMakeFiles/ament_cmake_python_copy_tl_ros2_interface] 错误 2
+gmake[1]: *** [CMakeFiles/Makefile2:440：CMakeFiles/ament_cmake_python_copy_tl_ros2_interface.dir/all] 错误 2
+gmake[1]: *** 正在等待未完成的任务....
+gmake: *** [Makefile:146：all] 错误 2
