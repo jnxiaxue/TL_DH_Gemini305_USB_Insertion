@@ -1,3 +1,0 @@
-# 点动
-int32 axis        # 关节轴序号
-bool direction    # true=正方向，false=负方向

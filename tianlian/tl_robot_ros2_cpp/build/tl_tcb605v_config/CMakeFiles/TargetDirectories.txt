@@ -1,9 +1,0 @@
-/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb605v_config/CMakeFiles/uninstall.dir
-/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb605v_config/CMakeFiles/tl_tcb605v_config_uninstall.dir
-/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb605v_config/CMakeFiles/test.dir
-/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb605v_config/CMakeFiles/edit_cache.dir
-/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb605v_config/CMakeFiles/rebuild_cache.dir
-/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb605v_config/CMakeFiles/list_install_components.dir
-/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb605v_config/CMakeFiles/install.dir
-/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb605v_config/CMakeFiles/install/local.dir
-/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_tcb605v_config/CMakeFiles/install/strip.dir

@@ -1,5 +1,0 @@
-# 写Modbus
-int32 master_id
-int32 addr
-int32[] data
-tl_ros2_interface/ModbusMasterParam master_param

@@ -1,9 +1,0 @@
-/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_bringup/CMakeFiles/uninstall.dir
-/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_bringup/CMakeFiles/tl_bringup_uninstall.dir
-/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_bringup/CMakeFiles/test.dir
-/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_bringup/CMakeFiles/edit_cache.dir
-/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_bringup/CMakeFiles/rebuild_cache.dir
-/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_bringup/CMakeFiles/list_install_components.dir
-/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_bringup/CMakeFiles/install.dir
-/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_bringup/CMakeFiles/install/local.dir
-/home/robot/TL_DH_Gemini305_USB_Insertion/tianlian/tl_robot_ros2_cpp/build/tl_bringup/CMakeFiles/install/strip.dir

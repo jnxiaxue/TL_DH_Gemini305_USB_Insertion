@@ -1,1 +1,0 @@
-/usr/bin/c++ CMakeFiles/test_state_frame.dir/test/test_state_frame.cpp.o CMakeFiles/test_state_frame.dir/src/convert/state_frame.cpp.o -o test_state_frame  gtest/libgtest_main.a gtest/libgtest.a -pthread 

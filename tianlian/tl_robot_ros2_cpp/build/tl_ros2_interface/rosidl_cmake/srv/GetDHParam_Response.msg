@@ -1,4 +1,0 @@
-
-bool success
-string message
-tl_ros2_interface/RobotDHParam param   # DH 参数（单位见 RobotDHParam.msg）
